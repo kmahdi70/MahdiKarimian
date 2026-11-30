@@ -1,5 +1,10 @@
 <?php
 
+/**
+ * نقشهٔ سایت بخش ژاپنی — با .htaccess در آدرس /jp/sitemap.xml سرو می‌شود.
+ * برای هر صفحه هم نسخهٔ فارسی و هم نسخهٔ انگلیسی (?lang=en) فهرست می‌شود.
+ */
+
 require_once __DIR__ . '/seo.php';
 
 header('Content-Type: application/xml; charset=UTF-8');
@@ -32,15 +37,19 @@ foreach ($pages as $path => $meta) {
         'x-default' => seo_url($path),
     ];
 
-    echo '  <url>', "\n";
-    echo '    <loc>', seo_e(seo_url($path)), '</loc>', "\n";
-    foreach ($alternates as $hreflang => $href) {
-        echo '    <xhtml:link rel="alternate" hreflang="', $hreflang, '" href="', seo_e($href), '"/>', "\n";
+    /* هر نسخهٔ زبانی یک <url> جدا می‌گیرد و هر کدام همهٔ نسخه‌ها را معرفی می‌کند؛
+       وگرنه نسخهٔ انگلیسی فقط به‌عنوان hreflang داخل رکورد فارسی دیده می‌شود. */
+    foreach (['fa' => $alternates['fa'], 'en' => $alternates['en']] as $loc) {
+        echo '  <url>', "\n";
+        echo '    <loc>', seo_e($loc), '</loc>', "\n";
+        foreach ($alternates as $hreflang => $href) {
+            echo '    <xhtml:link rel="alternate" hreflang="', $hreflang, '" href="', seo_e($href), '"/>', "\n";
+        }
+        echo '    <lastmod>', date('Y-m-d', $time), '</lastmod>', "\n";
+        echo '    <changefreq>', $meta[1], '</changefreq>', "\n";
+        echo '    <priority>', $meta[0], '</priority>', "\n";
+        echo '  </url>', "\n";
     }
-    echo '    <lastmod>', date('Y-m-d', $time), '</lastmod>', "\n";
-    echo '    <changefreq>', $meta[1], '</changefreq>', "\n";
-    echo '    <priority>', $meta[0], '</priority>', "\n";
-    echo '  </url>', "\n";
 }
 
 echo '</urlset>', "\n";
