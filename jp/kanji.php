@@ -129,7 +129,7 @@ if (($_GET['chunk'] ?? '') === 'kanji') {
     <!-- Theme CSS -->
     <link rel="stylesheet" href="assets/plugins/simplelightbox/simple-lightbox.min.css">
     <link id="theme-style" rel="stylesheet" href="assets/css/theme.css">
-    <link rel="stylesheet" href="css/global.css?20261130b">
+    <link rel="stylesheet" href="css/global.css?20261130c">
     <link rel="stylesheet" href="css/kanji.css?20261130a">
 </head>
 
@@ -413,7 +413,7 @@ if (($_GET['chunk'] ?? '') === 'kanji') {
     <script src="assets/js/docs.js?20261130b"></script>
     <script src="js/functions.js"></script>
     <script src="js/chunks.js?20261121h"></script>
-    <script src="js/search-clear.js"></script>
+    <script src="js/search-clear.js?20261130a"></script>
     <script src="js/jquery-3.5.1.min.js"></script>
     <script>
         /* ترتیب نوشتن: برای هر کاراکتر GIF مربوط را از پوشهٔ kanji/media نشان می‌دهد

@@ -507,7 +507,7 @@ video[data-src]:hover {
 }
 
 /* ---------- دکمهٔ پاک‌کردن کادر جست‌وجو (js/search-clear.js) ---------- */
-/* فقط موبایل: در کادر جست‌وجو، وقتی متنی هست، آیکون × می‌آید و متن را پاک می‌کند */
+/* در کادر جست‌وجو، وقتی متنی هست، آیکون × می‌آید و متن را پاک می‌کند (همهٔ اندازه‌ها) */
 .jp-clear-host {
     position: relative;
 }
@@ -554,15 +554,13 @@ video[data-src]:hover {
     outline-offset: 1px;
 }
 
-@media (max-width: 767.98px) {
-    .jp-clear-host.has-value > .search-clear {
-        display: inline-flex;
-    }
+.jp-clear-host.has-value > .search-clear {
+    display: inline-flex;
+}
 
-    /* جا برای آیکون در انتهای کادر، تا متن زیرش نرود */
-    .jp-clear-host.has-value > .form-control {
-        padding-left: 2.4rem;
-    }
+/* جا برای آیکون در انتهای کادر، تا متن زیرش نرود */
+.jp-clear-host.has-value > .form-control {
+    padding-left: 2.4rem;
 }
 
 /* فضای انتهای صفحه: آخرین بخش‌ها هم باید بتوانند تا زیر هدر ثابت بالا

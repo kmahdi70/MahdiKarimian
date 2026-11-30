@@ -1,12 +1,10 @@
 /*
  * jp/js/search-clear.js — دکمهٔ پاک‌کردن کادر جست‌وجو.
  *
- * در موبایل، به‌محض اینکه در کادر جست‌وجو متنی باشد، یک آیکون × داخل خود کادر
- * می‌آید؛ زدنش متن را پاک می‌کند و همان رویداد input را می‌فرستد تا فیلترهای
- * صفحه (شمارنده‌ها، پنهان‌شدن بخش‌ها و…) هم به حالت اول برگردند.
- *
- * دکمه فقط روی موبایل دیده می‌شود (قاعده در css/global.css)؛ روی دسکتاپ کلید
- * Escape همان کار را می‌کند.
+ * به‌محض اینکه در کادر جست‌وجو متنی باشد، یک آیکون × داخل خود کادر می‌آید؛
+ * زدنش متن را پاک می‌کند و همان رویداد input را می‌فرستد تا فیلترهای صفحه
+ * (شمارنده‌ها، پنهان‌شدن بخش‌ها و…) هم به حالت اول برگردند. کلید Escape هم
+ * دقیقاً همین کار را می‌کند. روی موبایل و دسکتاپ یکسان است.
  */
 (function () {
     'use strict';
@@ -16,9 +14,42 @@
     var INPUTS = 'input.form-control, input.search-input';
     var HOST_CLASS = 'jp-clear-host';
 
+    /* کادرهای مجهزشده، برای هم‌گام‌کردن وضعیت دکمه با محتوای کادر */
+    var records = [];
+
     function label() {
         var lang = (document.documentElement.lang || '').toLowerCase();
         return lang.indexOf('en') === 0 ? 'Clear search' : 'پاک کردن جست‌وجو';
+    }
+
+    function recordOf(input) {
+        for (var i = 0; i < records.length; i++) {
+            if (records[i].input === input) {
+                return records[i];
+            }
+        }
+        return null;
+    }
+
+    /* پاک‌کردن کادر و بازگرداندن نتیجهٔ جست‌وجو به حالت اول */
+    function clearSearch(input) {
+        if (!input) {
+            return;
+        }
+        input.value = '';
+        var record = recordOf(input);
+        if (record) {
+            record.sync();
+        }
+        /* همان رویدادی که تایپ می‌فرستد؛ فیلتر صفحه خودش به حالت اول برمی‌گردد */
+        input.dispatchEvent(new Event('input', { bubbles: true }));
+
+        /* صفحهٔ اصلی نتایج را سمت سرور می‌سازد؛ همان بستنِ نتایج را صدا می‌زنیم */
+        if (typeof window.CloseSearchResults === 'function' && input.closest('.main-search-box')) {
+            window.CloseSearchResults();
+        }
+
+        input.focus();
     }
 
     function attach(input) {
@@ -39,24 +70,45 @@
             '</svg>';
         host.appendChild(btn);
 
-        function sync() {
-            host.classList.toggle('has-value', input.value !== '');
-        }
+        var record = {
+            input: input,
+            sync: function () {
+                host.classList.toggle('has-value', input.value !== '');
+            }
+        };
+        records.push(record);
 
-        input.addEventListener('input', sync);
-        input.addEventListener('change', sync);
-        input.addEventListener('search', sync);
+        input.addEventListener('input', record.sync);
+        input.addEventListener('change', record.sync);
+        input.addEventListener('search', record.sync);
 
         btn.addEventListener('click', function () {
-            input.value = '';
-            sync();
-            /* همان رویدادی که تایپ می‌فرستد؛ فیلتر صفحه خودش به حالت اول برمی‌گردد */
-            input.dispatchEvent(new Event('input', { bubbles: true }));
-            input.focus();
+            clearSearch(input);
         });
 
-        sync();
+        record.sync();
     }
+
+    /* Escape داخل کادر جست‌وجو (یا هر جای جعبهٔ جست‌وجو) همان پاک‌کردن است */
+    document.addEventListener('keydown', function (event) {
+        if (event.key !== 'Escape' && event.key !== 'Esc') {
+            return;
+        }
+        var target = event.target;
+        if (!target || !target.closest) {
+            return;
+        }
+        var input = target.closest(INPUTS);
+        if (!input) {
+            var host = target.closest(HOSTS);
+            input = host ? host.querySelector(INPUTS) : null;
+        }
+        if (!input || !recordOf(input) || input.value === '') {
+            return;
+        }
+        event.preventDefault();
+        clearSearch(input);
+    });
 
     function init() {
         var hosts = document.querySelectorAll(HOSTS);

@@ -88,7 +88,7 @@ if (($_GET['chunk'] ?? '') === 'words') {
     <script defer src="assets/fontawesome/js/all.min.js"></script>
     <link rel="stylesheet" href="assets/plugins/simplelightbox/simple-lightbox.min.css">
     <link id="theme-style" rel="stylesheet" href="assets/css/theme.css">
-    <link rel="stylesheet" href="css/global.css?20261130b">
+    <link rel="stylesheet" href="css/global.css?20261130c">
     <link rel="stylesheet" href="css/words.css?20261120a">
 </head>
 
@@ -302,7 +302,7 @@ if (($_GET['chunk'] ?? '') === 'words') {
     <script src="assets/js/docs.js?20261130b"></script>
     <script src="js/functions.js"></script>
     <script src="js/chunks.js?20261121h"></script>
-    <script src="js/search-clear.js"></script>
+    <script src="js/search-clear.js?20261130a"></script>
     <script>
 
 
