@@ -234,7 +234,7 @@ function jp_header_actions(string $backHref = './'): string
 
 /**
  * کمبوباکس انتخاب زبان (سمت راست هدر، پس از دکمهٔ بازگشت).
- * متن دیده‌شدهٔ خود کادر به زبان جاری صفحه است: «Select language» یا «انتخاب زبان».
+ * خود کادر زبان جاری صفحه را نشان می‌دهد: «فارسی» یا «English».
  */
 function jp_lang_switch(): string
 {
@@ -242,15 +242,12 @@ function jp_lang_switch(): string
     $html = '<form method="get" action="" class="jp-lang-form">'
         . '<label class="sr-only" for="jp-lang">' . $label . '</label>'
         . '<select name="lang" id="jp-lang" class="form-select form-select-sm jp-lang-select"'
-        . ' aria-label="' . $label . '" title="' . $label . '" onchange="this.form.submit();">'
-        . '<option value="" selected>' . $label . '</option>';
-    /* زبان جاری صفحه در فهرست نمی‌آید؛ فقط زبان‌های دیگر برای انتخاب می‌مانند */
+        . ' aria-label="' . $label . '" title="' . $label . '" onchange="this.form.submit();">';
+    /* زبان جاری صفحه گزینهٔ انتخاب‌شده است؛ زبان‌های دیگر برای تغییر زبان می‌مانند */
     $current_lang = jp_lang();
     foreach (JP_LANGS as $code => $name) {
-        if ($code === $current_lang) {
-            continue;
-        }
-        $html .= '<option value="' . $code . '">'
+        $html .= '<option value="' . $code . '"'
+            . ($code === $current_lang ? ' selected' : '') . '>'
             . htmlspecialchars($name, ENT_QUOTES, 'UTF-8') . '</option>';
     }
     /* کوکی زبان را سمت کاربر می‌نویسیم تا پاسخ‌های عمومی هدر Set-Cookie نداشته باشند
