@@ -87,7 +87,7 @@ function podcast_fa_num($value)
     <script defer src="assets/fontawesome/js/all.min.js"></script>
     <link rel="stylesheet" href="assets/plugins/simplelightbox/simple-lightbox.min.css">
     <link id="theme-style" rel="stylesheet" href="assets/css/theme.css">
-    <link rel="stylesheet" href="css/global.css?20261130a">
+    <link rel="stylesheet" href="css/global.css?20261130b">
     <link rel="stylesheet" href="css/podcasts.css?1795050000">
 </head>
 

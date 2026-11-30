@@ -43,7 +43,7 @@ $search_results = $search_q !== '' ? jp_sr_search($search_q) : null;
 
     <!-- Theme CSS -->
     <link id="theme-style" rel="stylesheet" href="assets/css/theme.css">
-    <link rel="stylesheet" href="css/global.css?20261130a">
+    <link rel="stylesheet" href="css/global.css?20261130b">
 
 </head>
 
@@ -223,13 +223,6 @@ $search_results = $search_q !== '' ? jp_sr_search($search_q) : null;
                             </div><!--//card-body-->
                         </div><!--//card-->
                     </div><!--//col-->
-                </div><!--//row-->
-                <div class="row justify-content-center pb-3">
-                    <div class="col-12 text-center V rtl">
-                        <p class="mb-0">
-                            <a href="words-all.php">فهرست کامل واژه‌ها</a>
-                        </p>
-                    </div>
                 </div><!--//row-->
             </div><!--//container-->
         </div><!--//container-->

@@ -88,7 +88,7 @@ if (($_GET['chunk'] ?? '') === 'words') {
     <script defer src="assets/fontawesome/js/all.min.js"></script>
     <link rel="stylesheet" href="assets/plugins/simplelightbox/simple-lightbox.min.css">
     <link id="theme-style" rel="stylesheet" href="assets/css/theme.css">
-    <link rel="stylesheet" href="css/global.css?20261130a">
+    <link rel="stylesheet" href="css/global.css?20261130b">
     <link rel="stylesheet" href="css/words.css?20261120a">
 </head>
 
@@ -120,7 +120,6 @@ if (($_GET['chunk'] ?? '') === 'words') {
                     <li class="nav-item"><a class="nav-link scrollto" href="#item-1-2">Word Classes</a></li>
                     <li class="nav-item"><a class="nav-link scrollto" href="#item-1-3">Order Of Words</a></li>
                     <li class="nav-item"><a class="nav-link scrollto" href="#search-all"><i class="fas fa-search me-2"></i>Search</a></li>
-                    <li class="nav-item"><a class="nav-link" href="words-all.php">فهرست کامل واژه‌ها</a></li>
                     <li class="nav-item section-title mt-3"><a class="nav-link scrollto" href="#item-2-1"><span class="theme-icon-holder me-2"><i class="fas fa-users"></i></span>People & Family <span class="badge bg-success ms-2">164</span></a></li>
                     <li class="nav-item section-title mt-3"><a class="nav-link scrollto" href="#item-2-2"><span class="theme-icon-holder me-2"><i class="fas fa-clock"></i></span>Time &amp; Date <span class="badge bg-success ms-2">165</span></a></li>
                     <li class="nav-item section-title mt-3"><a class="nav-link scrollto" href="#item-2-3"><span class="theme-icon-holder me-2"><i class="fas fa-utensils"></i></span>Food &amp; Drink <span class="badge bg-success ms-2">100</span></a></li>
@@ -148,7 +147,6 @@ if (($_GET['chunk'] ?? '') === 'words') {
                         </h1>
                     </header>
                     <section class="docs-intro V docs-section rtl">
-                        <p class="text-justify">همهٔ واژه‌ها یک‌جا: <a href="words-all.php">فهرست کامل واژه‌ها</a></p>
                         <p class="text-justify">این صفحه فهرستی از پرتکرارترین واژه‌های گفتار روزمرهٔ ژاپنی است: ۵۰۰۰ واژه، بر پایهٔ بسامد واقعی کاربرد در مکالمه، گروه‌بندی‌شده در پانزده بخش. ساختار هر سطر همانند صفحهٔ گرامر است: کانجی و کانا در چپ، سپس روماجی و در انتهای سمت راست معنی فارسی.</p>
                         <div class="callout-block callout-block-info rtl">
                             <div class="content">
@@ -282,14 +280,9 @@ if (($_GET['chunk'] ?? '') === 'words') {
                                 $word_items_init = min($n, jp_words_chunk_size(0));
                                 echo jp_word_rows(array_slice($sec['words'], 0, $word_items_init));
                                 if ($n > $word_items_init): ?>
-                                    <li class="jp-chunk-sentinel" data-endpoint="words.php" data-kind="words" data-group="<?= $wi ?>" data-from="<?= $word_items_init ?>" data-total="<?= $n ?>"><button type="button" class="jp-chunk-more" hidden>نمایش بیشتر</button><a class="jp-chunk-note" href="words-all.php#item-2-<?= $wi ?>" aria-label="فهرست کامل واژه‌ها" title="فهرست کامل واژه‌ها">…</a></li>
+                                    <li class="jp-chunk-sentinel" data-endpoint="words.php" data-kind="words" data-group="<?= $wi ?>" data-from="<?= $word_items_init ?>" data-total="<?= $n ?>"><button type="button" class="jp-chunk-more" hidden>نمایش بیشتر</button></li>
                                 <?php endif; ?>
                             </ul>
-                            <?php if ($n > $word_items_init): ?>
-                                <noscript>
-                                    <p class="jp-noscript-note">جاوااسکریپت خاموش است؛ بقیهٔ واژه‌های این بخش یک‌جا در این صفحه هست: <a href="words-all.php#item-2-<?= $wi ?>">فهرست کامل واژه‌ها</a></p>
-                                </noscript>
-                            <?php endif; ?>
                         </section>
                     <?php
                     }

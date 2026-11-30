@@ -441,31 +441,7 @@ tr.jp-chunk-sentinel td.jp-chunk-cell {
     border-bottom: none;
 }
 
-.jp-chunk-note {
-    display: inline-block;
-    color: #8a94a6;
-    font-size: 1.1rem;
-    line-height: 1;
-    letter-spacing: 0.1em;
-}
-
-.jp-chunk-sentinel[data-failed="1"] .jp-chunk-note {
-    color: #c0392b;
-}
-
-/* زیر همان «…» یک لینک به فهرست کامل است: بدون جاوااسکریپت و برای خزنده‌ها،
-   بقیهٔ ردیف‌های همان جدول/بخش از همین‌جا در دسترس است. */
-a.jp-chunk-note {
-    text-decoration: none;
-}
-
-a.jp-chunk-note:hover,
-a.jp-chunk-note:focus-visible {
-    color: #28b76b;
-    text-decoration: underline;
-}
-
-/* همان لینک، این بار به‌صورت نوشتهٔ خوانا و فقط وقتی جاوااسکریپت خاموش است */
+/* راهنمای جاوااسکریپت خاموش، زیر جدول‌های تکه‌ای */
 .jp-noscript-note {
     margin: 0.5rem 0 0;
     font-size: 0.9rem;
@@ -506,17 +482,8 @@ a.jp-chunk-note:focus-visible {
     cursor: progress;
 }
 
-.jp-chunk-cell .jp-chunk-note {
-    margin-inline-start: 0.6rem;
-}
-
 .docs-article .word-list li.jp-chunk-sentinel {
     gap: 0.5rem;
-}
-
-/* در فایل واژه‌ها دکمه و «…» با فاصله کنار هم می‌نشینند */
-.docs-article .word-list li.jp-chunk-sentinel .jp-chunk-note {
-    margin-inline-start: 0;
 }
 
 /* ویدیوهای هیراگانا تا کلیک کاربر دانلود نمی‌شوند (js/video-defer.js).

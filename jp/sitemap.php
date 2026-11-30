@@ -11,8 +11,6 @@ $pages = [
     'katakana.php'         => ['0.9', 'weekly'],
     'kanji.php'            => ['0.9', 'weekly'],
     'words.php'            => ['0.9', 'weekly'],
-    /* فهرست کامل واژه‌ها در یک صفحه، برای ایندکس شدن */
-    'words-all.php'        => ['0.8', 'monthly'],
     'grammar.php'          => ['0.9', 'weekly'],
     'podcasts.php'         => ['0.8', 'weekly'],
     'hiragana_summary.php' => ['0.6', 'monthly'],

@@ -27,6 +27,9 @@
     # صفحهٔ حذف‌شدهٔ «فهرست کامل کانجی» → صفحهٔ کانجی (نه ۴۰۴ برای لینک‌های قدیمی)
     RewriteRule ^kanji-all\.php$ /jp/kanji.php [R=301,L]
 
+    # صفحهٔ حذف‌شدهٔ «فهرست کامل واژه‌ها» → صفحهٔ واژه‌ها
+    RewriteRule ^words-all\.php$ /jp/words.php [R=301,L]
+
     # index.php تکراری → آدرس اصلی صفحه؛ فقط وقتی کوئری ندارد تا جست‌وجو نشکند
     RewriteCond %{QUERY_STRING} ^$
     RewriteRule ^index\.php$ /jp/ [R=301,L]
