@@ -112,8 +112,12 @@ if (isset($_POST['mailme'])) {
                                 aria-label="<?= htmlspecialchars(t('lang_select')) ?>"
                                 title="<?= htmlspecialchars(t('lang_select')) ?>"
                                 onchange="this.form.submit();">
-                                <option value="" selected><?= htmlspecialchars(t('lang_select')) ?></option>
+                                <?php /* The current language is only displayed in the closed
+                                         box; it is disabled and hidden so the drop-down list
+                                         offers only the other languages. */ ?>
+                                <option value="" selected disabled hidden><?= htmlspecialchars($LANG_NAMES[$lang]) ?></option>
                                 <?php foreach ($AVAILABLE_LANGS as $code): ?>
+                                    <?php if ($code === $lang) { continue; } ?>
                                     <option value="<?= $code ?>" lang="<?= $code ?>"><?= htmlspecialchars($LANG_NAMES[$code]) ?></option>
                                 <?php endforeach; ?>
                             </select>
