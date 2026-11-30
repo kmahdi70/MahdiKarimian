@@ -1,0 +1,22 @@
+# robots.txt سایت mahdikarimian.ir
+# robots.txt فقط در ریشهٔ دامنه خوانده می‌شود و برای همهٔ زیرشاخه‌ها از جمله /jp معتبر است.
+
+User-agent: *
+Allow: /
+
+# آمار بازدید (Matomo) و فایل‌های داخلی فرم‌ها نباید ایندکس شوند
+Disallow: /stat/
+Disallow: /forms/
+Disallow: /fm/
+Disallow: /finance/
+Disallow: /cv/
+Disallow: /book/
+Disallow: /site/
+
+# صفحه‌های نتیجهٔ جست‌وجوی داخلی /jp
+Disallow: /jp/search/
+Disallow: /*?q=
+
+# نقشهٔ سایت سایت اصلی و بخش آموزش زبان ژاپنی
+Sitemap: https://mahdikarimian.ir/sitemap.xml
+Sitemap: https://mahdikarimian.ir/jp/sitemap.xml

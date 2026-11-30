@@ -1,0 +1,7 @@
+.freebuff/
+stat/
+.git-jp-tmp/
+*.log
+.env
+Thumbs.db
+Desktop.ini

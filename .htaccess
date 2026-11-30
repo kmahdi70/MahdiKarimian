@@ -1,0 +1,65 @@
+# --- آدرس رسمی سایت: https و بدون www (جلوگیری از محتوای تکراری) ---
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # www → بدون www
+    RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+    RewriteRule ^ https://%1%{REQUEST_URI} [L,R=301]
+
+    # http → https
+    # پشت CDN مقدار %{HTTPS} همیشه on است، پس پروتکل واقعی از X-Forwarded-Proto خوانده می‌شود.
+    RewriteCond %{HTTP:X-Forwarded-Proto} ^http$ [NC]
+    RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+    # همین قاعده برای وقتی که سرور مستقیم (بدون پروکسی) سرو می‌کند
+    RewriteCond %{HTTPS} !=on
+    RewriteCond %{HTTP:X-Forwarded-Proto} !^https$ [NC]
+    RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+    # نقشهٔ سایت پویا
+    RewriteRule ^sitemap\.xml$ sitemap.php [L]
+
+    # نسخهٔ تکراری sitemap.php → آدرس رسمی نقشهٔ سایت
+    RewriteRule ^sitemap\.php$ /sitemap.xml [R=301,L]
+
+    # index.php تکراری → آدرس اصلی؛ فقط وقتی کوئری ندارد
+    RewriteCond %{QUERY_STRING} ^$
+    RewriteRule ^index\.php$ / [R=301,L]
+</IfModule>
+
+DirectoryIndex index.php index.html
+
+ErrorDocument 404 /404.php
+
+# --- فشرده‌سازی ---
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/plain text/css text/xml application/xml application/rss+xml application/javascript text/javascript application/json image/svg+xml
+</IfModule>
+
+# --- کش مرورگر برای فایل‌های ثابت ---
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType text/css "access plus 1 month"
+    ExpiresByType application/javascript "access plus 1 month"
+    ExpiresByType text/javascript "access plus 1 month"
+    ExpiresByType image/jpeg "access plus 6 months"
+    ExpiresByType image/png "access plus 6 months"
+    ExpiresByType image/svg+xml "access plus 6 months"
+    ExpiresByType image/webp "access plus 6 months"
+    ExpiresByType image/x-icon "access plus 6 months"
+    ExpiresByType font/ttf "access plus 6 months"
+    ExpiresByType font/woff2 "access plus 6 months"
+</IfModule>
+
+# --- هدرهای امنیتی/سئو ---
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header always set Strict-Transport-Security "max-age=31536000"
+</IfModule>
+
+# php -- BEGIN cPanel-generated handler, do not edit
+# Set the “ea-php81” package as the default “PHP” programming language.
+<IfModule mime_module>
+  AddHandler application/x-httpd-ea-php81 .php .php8 .phtml
+</IfModule>
+# php -- END cPanel-generated handler, do not edit
