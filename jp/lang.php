@@ -244,7 +244,12 @@ function jp_lang_switch(): string
         . '<select name="lang" id="jp-lang" class="form-select form-select-sm jp-lang-select"'
         . ' aria-label="' . $label . '" title="' . $label . '" onchange="this.form.submit();">'
         . '<option value="" selected>' . $label . '</option>';
+    /* زبان جاری صفحه در فهرست نمی‌آید؛ فقط زبان‌های دیگر برای انتخاب می‌مانند */
+    $current_lang = jp_lang();
     foreach (JP_LANGS as $code => $name) {
+        if ($code === $current_lang) {
+            continue;
+        }
         $html .= '<option value="' . $code . '">'
             . htmlspecialchars($name, ENT_QUOTES, 'UTF-8') . '</option>';
     }
