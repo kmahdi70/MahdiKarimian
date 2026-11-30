@@ -12,6 +12,9 @@ desktop.ini
 *.log
 .env
 
+# ویدیوهای حجیم کاتاکانا فقط روی هاست می‌مانند
+katakana/media/*.mp4
+
 # کش زمان اجرای جست‌وجو (خودکار بازسازی می‌شود؛ نباید منتشر شود)
 search/cache.jsonl
 search/en-map.tsv

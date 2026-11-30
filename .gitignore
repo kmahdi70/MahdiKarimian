@@ -1,5 +1,7 @@
 .freebuff/
 stat/
+# ویدیوهای حجیم کاتاکانا فقط روی هاست می‌مانند
+jp/katakana/media/*.mp4
 .git-jp-tmp/
 *.log
 .env
