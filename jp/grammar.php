@@ -32,7 +32,7 @@ foreach (['data-n5', 'data-n4', 'data-ref'] as $grammar_data) {
     ]); ?>
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="author" content="Mahdi Karimian 09123238133">
+    <meta name="author" content="Mahdi Karimian">
     <link rel="icon" type="image/png" href="grammar/favicon/favicon-96x96.png" sizes="96x96">
     <link rel="icon" type="image/svg+xml" href="grammar/favicon/favicon.svg">
     <link rel="shortcut icon" href="grammar/favicon/favicon.ico">
