@@ -1,6 +1,7 @@
 <?php
 require_once __DIR__ . '/lang.php';
 require_once __DIR__ . '/seo.php';
+require_once __DIR__ . '/partials.php';
 require_once __DIR__ . '/kanji/prepare.php';
 
 /* ─────────────────────────────────────────────────────────────
@@ -97,12 +98,8 @@ if (($_GET['chunk'] ?? '') === 'kanji') {
     exit;
 }
 ?>
-<!DOCTYPE html>
-<html lang="fa">
-
-<head>
-    <meta charset="utf-8">
-    <?php seo_head([
+<?php jp_page_head([
+    'seo' => [
         'title' => 'آموزش کانجی ژویو با معنی فارسی، خوانش و روماجی',
         'description' => 'کانجی‌های ژویو با معنی فارسی، خوانش آنی و کونی، روماجی، دستهٔ دستوری، واژه‌های نمونه و جست‌وجوی سراسری در صفحه.',
         'path' => 'kanji.php',
@@ -114,63 +111,30 @@ if (($_GET['chunk'] ?? '') === 'kanji') {
             'learningResourceType' => 'درس',
             'educationalLevel' => 'intermediate',
         ],
-    ]); ?>
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="author" content="Mahdi Karimian">
-    <link rel="icon" type="image/png" href="kanji/favicon/favicon-96x96.png" sizes="96x96">
-    <link rel="icon" type="image/svg+xml" href="kanji/favicon/favicon.svg">
-    <link rel="shortcut icon" href="kanji/favicon/favicon.ico">
-    <link rel="apple-touch-icon" sizes="180x180" href="kanji/favicon/apple-touch-icon.png">
-    <meta name="apple-mobile-web-app-title" content="MyWebSite">
-    <link rel="manifest" href="kanji/favicon/site.webmanifest">
-    <!-- FontAwesome JS-->
-    <script defer src="assets/fontawesome/js/all.min.js"></script>
-    <!-- Theme CSS -->
-    <link rel="stylesheet" href="assets/plugins/simplelightbox/simple-lightbox.min.css">
-    <link id="theme-style" rel="stylesheet" href="assets/css/theme.css">
-    <link rel="stylesheet" href="css/global.css?20261130c">
-    <link rel="stylesheet" href="css/kanji.css?20261130a">
-</head>
+    ],
+    'icons' => ['dir' => 'kanji/favicon', 'set' => 'web'],
+    'manifest' => 'kanji/favicon/site.webmanifest',
+    'app_title' => 'MyWebSite',
+    'css' => ['0' => 'css/kanji.css?20261130a'],
+]); ?>
 
-<body class="docs-page">
-    <header class="header fixed-top">
-        <div class="branding docs-branding">
-            <div class="container-fluid position-relative py-2">
-                <div class="docs-logo-wrapper">
-                    <button id="docs-sidebar-toggler" class="docs-sidebar-toggler docs-sidebar-visible me-2 d-xl-none" type="button">
-                        <span></span>
-                        <span></span>
-                        <span></span>
-                    </button>
-                    <div class="site-logo"><a class="navbar-brand" href="./"><img class="logo-icon me-2" src="assets/images/coderdocs-logo.svg" alt="logo"><span class="logo-text">Japan<span class="text-alt">Docs</span></span></a></div>
-                </div>
-                <div class="docs-top-utilities d-flex justify-content-end align-items-center">
-                    <?= jp_header_actions() ?>
+<?php jp_page_header(); ?>
 
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <div class="docs-wrapper">
-        <div id="docs-sidebar" class="docs-sidebar">
-            <nav id="docs-nav" class="docs-nav navbar">
-                <ul class="section-items list-unstyled nav flex-column pb-3">
-                    <li class="nav-item section-title"><a class="nav-link scrollto" href="#section-1"><span class="theme-icon-holder me-2"><i class="fas fa-school"></i></span>Concepts</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-1-1">What is Kanji?</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-1-2">Kunyomi &amp; Onyomi</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-1-3">Table Guide</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#search-all"><i class="fas fa-search me-2"></i>Search</a></li>
-                    <?php $i = 2;
-                    foreach ($kanji_categories as $cat) { ?>
-                        <li class="nav-item section-title mt-3"><a class="nav-link scrollto" href="#section-<?= $i ?>"><span class="theme-icon-holder me-2"><i class="fas <?= $cat['icon'] ?>"></i></span><?= !empty($cat['school_grade']) ? 'Grade ' . $cat['school_grade'] . ' School' : $cat['title_en'] ?> <span class="badge bg-success ms-2"><?= count($cat['items']) ?></span></a></li>
-                        <?php $i++; ?>
-                    <?php } ?>
-                </ul>
-            </nav>
-        </div>
-        <div class="docs-content">
+    <?php
+    $nav = jp_nav('kanji');
+    $sectionNo = 2;
+    foreach ($kanji_categories as $cat) {
+        $catLabel = !empty($cat['school_grade']) ? 'Grade ' . $cat['school_grade'] . ' School' : $cat['title_en'];
+        $nav[] = [
+            'cls' => 'nav-item section-title mt-3',
+            'a' => '<a class="nav-link scrollto" href="#section-' . $sectionNo . '">'
+                . '<span class="theme-icon-holder me-2"><i class="fas ' . $cat['icon'] . '"></i></span>'
+                . $catLabel . ' <span class="badge bg-success ms-2">' . count($cat['items']) . '</span></a>',
+        ];
+        $sectionNo++;
+    }
+    jp_sidebar($nav);
+    ?>
             <div class="container">
                 <article class="docs-article" id="section-1">
                     <header class="docs-header">

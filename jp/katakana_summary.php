@@ -1,10 +1,7 @@
 <?php require_once __DIR__ . '/lang.php';
-require_once __DIR__ . '/seo.php'; ?><!DOCTYPE html>
-<html lang="fa">
-
-<head>
-    <meta charset="UTF-8">
-    <?php seo_head([
+require_once __DIR__ . '/seo.php';
+require_once __DIR__ . '/partials.php'; ?><?php jp_page_head([
+    'seo' => [
         'title' => 'جدول خلاصهٔ کاتاکانا — مرور سریع همهٔ صداها',
         'description' => 'جدول فشردهٔ کاتاکانا برای مرور سریع: صداهای پایه، داکوتن، هانداکوتن و ترکیب‌ها در یک صفحه.',
         'path' => 'katakana_summary.php',
@@ -15,31 +12,25 @@ require_once __DIR__ . '/seo.php'; ?><!DOCTYPE html>
             'description' => 'جدول فشردهٔ همهٔ صداهای کاتاکانا برای مرور سریع.',
             'learningResourceType' => 'مرجع',
         ],
-    ]); ?>
-    <meta name="viewport" content="width=device-width,user-scalable=yes,initial-scale=1">
-    <link rel="apple-touch-icon" sizes="57x57" href="katakana/favicon/apple-icon-57x57.png">
-    <link rel="apple-touch-icon" sizes="60x60" href="katakana/favicon/apple-icon-60x60.png">
-    <link rel="apple-touch-icon" sizes="72x72" href="katakana/favicon/apple-icon-72x72.png">
-    <link rel="apple-touch-icon" sizes="76x76" href="katakana/favicon/apple-icon-76x76.png">
-    <link rel="apple-touch-icon" sizes="114x114" href="katakana/favicon/apple-icon-114x114.png">
-    <link rel="apple-touch-icon" sizes="120x120" href="katakana/favicon/apple-icon-120x120.png">
-    <link rel="apple-touch-icon" sizes="144x144" href="katakana/favicon/apple-icon-144x144.png">
-    <link rel="apple-touch-icon" sizes="152x152" href="katakana/favicon/apple-icon-152x152.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="katakana/favicon/apple-icon-180x180.png">
-    <link rel="icon" type="image/png" sizes="192x192" href="katakana/favicon/android-icon-192x192.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="katakana/favicon/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="96x96" href="katakana/favicon/favicon-96x96.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="katakana/favicon/favicon-16x16.png">
-    <link rel="stylesheet" href="css/bootstrap.min.css">
-    <link rel="stylesheet" href="css/common.css?v6">
-    <link rel="stylesheet" href="css/kana.css">
-    <style>
+    ],
+    'charset' => 'UTF-8',
+    'xua' => false,
+    'author' => false,
+    'viewport' => 'width=device-width,user-scalable=yes,initial-scale=1',
+    'icons' => ['dir' => 'katakana/favicon', 'set' => 'legacy'],
+    'fontawesome' => false,
+    'lightbox' => false,
+    'theme' => false,
+    'global_css' => null,
+    'css' => ['0' => 'css/bootstrap.min.css', '1' => 'css/common.css?v6', '2' => 'css/kana.css'],
+    'inline_style' => '    <style>
         .summary-title { direction: rtl; text-align: right; margin-bottom: 10px; }
         .summary-intro { direction: rtl; text-align: right; max-width: 900px; margin: 0 auto 22px; padding: 0 15px; line-height: 1.9; color: #444; }
         html[lang="en"] .summary-title,
         html[lang="en"] .summary-intro { direction: ltr; text-align: left; }
     </style>
-</head>
+',
+]); ?>
 
 <body>
     <section>

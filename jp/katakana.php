@@ -1,14 +1,11 @@
 <?php
 require_once __DIR__ . '/lang.php';
 require_once __DIR__ . '/seo.php';
+require_once __DIR__ . '/partials.php';
 include("katakana/data.php");
 ?>
-<!DOCTYPE html>
-<html lang="fa">
-
-<head>
-    <meta charset="utf-8">
-    <?php seo_head([
+<?php jp_page_head([
+    'seo' => [
         'title' => 'آموزش کاتاکانا با تلفظ صوتی، فیلم و واژه‌های نمونه',
         'description' => 'تمام کاتاکاناهای پایه و ترکیب‌ها با تلفظ صوتی، کلیپ ویدیویی، روماجی و واژه‌های نمونهٔ فارسی؛ همراه جدول خلاصه و جست‌وجو.',
         'path' => 'katakana.php',
@@ -20,134 +17,16 @@ include("katakana/data.php");
             'learningResourceType' => 'درس',
             'educationalLevel' => 'beginner',
         ],
-    ]); ?>
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="author" content="Mahdi Karimian">
-    <link rel="apple-touch-icon" sizes="57x57" href="katakana/favicon/apple-icon-57x57.png">
-    <link rel="apple-touch-icon" sizes="60x60" href="katakana/favicon/apple-icon-60x60.png">
-    <link rel="apple-touch-icon" sizes="72x72" href="katakana/favicon/apple-icon-72x72.png">
-    <link rel="apple-touch-icon" sizes="76x76" href="katakana/favicon/apple-icon-76x76.png">
-    <link rel="apple-touch-icon" sizes="114x114" href="katakana/favicon/apple-icon-114x114.png">
-    <link rel="apple-touch-icon" sizes="120x120" href="katakana/favicon/apple-icon-120x120.png">
-    <link rel="apple-touch-icon" sizes="144x144" href="katakana/favicon/apple-icon-144x144.png">
-    <link rel="apple-touch-icon" sizes="152x152" href="katakana/favicon/apple-icon-152x152.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="katakana/favicon/apple-icon-180x180.png">
-    <link rel="icon" type="image/png" sizes="192x192" href="katakana/favicon/android-icon-192x192.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="katakana/favicon/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="96x96" href="katakana/favicon/favicon-96x96.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="katakana/favicon/favicon-16x16.png">
-    <link rel="manifest" href="katakana/favicon/manifest.json">
-    <meta name="msapplication-TileColor" content="#ffffff">
-    <meta name="msapplication-TileImage" content="katakana/favicon/ms-icon-144x144.png">
-    <meta name="theme-color" content="#ffffff">
+    ],
+    'icons' => ['dir' => 'katakana/favicon', 'set' => 'legacy'],
+    'manifest' => 'katakana/favicon/manifest.json',
+    'tile_image' => 'katakana/favicon/ms-icon-144x144.png',
+    'theme_color' => '#ffffff',
+]); ?>
 
-    <script defer src="assets/fontawesome/js/all.min.js"></script>
-    <link rel="stylesheet" href="assets/plugins/simplelightbox/simple-lightbox.min.css">
-    <link id="theme-style" rel="stylesheet" href="assets/css/theme.css">
-    <link rel="stylesheet" href="css/global.css?20261130c">
-</head>
+<?php jp_page_header(); ?>
 
-<body class="docs-page">
-    <header class="header fixed-top">
-        <div class="branding docs-branding">
-            <div class="container-fluid position-relative py-2">
-                <div class="docs-logo-wrapper">
-                    <button id="docs-sidebar-toggler" class="docs-sidebar-toggler docs-sidebar-visible me-2 d-xl-none" type="button">
-                        <span></span>
-                        <span></span>
-                        <span></span>
-                    </button>
-                    <div class="site-logo"><a class="navbar-brand" href="./"><img class="logo-icon me-2" src="assets/images/coderdocs-logo.svg" alt="logo"><span class="logo-text">Japan<span class="text-alt">Docs</span></span></a></div>
-                </div>
-                <div class="docs-top-utilities d-flex justify-content-end align-items-center">
-                    <?= jp_header_actions() ?>
-
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <div class="docs-wrapper">
-        <div id="docs-sidebar" class="docs-sidebar">
-            <nav id="docs-nav" class="docs-nav navbar">
-                <ul class="section-items list-unstyled nav flex-column pb-3">
-                    <li class="nav-item section-title"><a class="nav-link scrollto" href="#section-1"><span class="theme-icon-holder me-2"><i class="fas fa-school"></i></span>Concepts</a></li>
-                    <li class="nav-item"><a class="nav-link" href="katakana_summary.php">Katakana Summary</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-1-1">Introduction</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-1-2">Katakana Guide Video</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-1-3">Resources</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#search-all"><i class="fas fa-search me-2"></i>Search</a></li>
-                    <li class="nav-item section-title"><a class="nav-link scrollto" href="#section-2"><span class="theme-icon-holder me-2"><i class="fas fa-bullhorn"></i></span>Vowel Sounds</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-2-1">A (あ ア) ァ</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-2-2">I (い イ) ィ</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-2-3">U (う ウ,ヴ) ゥ</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-2-4">E (え エ) ェ</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-2-5">O (お オ) ォ</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-2-6">New Words</a></li>
-                    <li class="nav-item section-title mt-3"><a class="nav-link scrollto" href="#section-3"><span class="theme-icon-holder me-2"><i class="fas fa-book"></i></span>Consonant K, G</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-3-1">KA (か カ), GA (ガ)</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-3-2">KI (き キ), GI (ギ)</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-3-3">KU (く ク), GU (グ)</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-3-4">KE (け ケ), GE (ゲ)</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-3-5">KO (こ コ), GO (ゴ)</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-3-6">New Words</a></li>
-                    <li class="nav-item section-title mt-3"><a class="nav-link scrollto" href="#section-4"><span class="theme-icon-holder me-2"><i class="fas fa-book"></i></span>Consonant S, J</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-4-1">SA (さ サ), JA (ザ)</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-4-2">SHI (し シ), JI (ジ)</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-4-3">SU (す ス), JU (ズ)</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-4-4">SE (せ セ), JE (ゼ)</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-4-5">SO (そ ソ), JO (ゾ)</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-4-6">New Words</a></li>
-                    <li class="nav-item section-title mt-3"><a class="nav-link scrollto" href="#section-5"><span class="theme-icon-holder me-2"><i class="fas fa-book"></i></span>Consonant T, D</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-5-1">TA (た タ), DA (ダ)</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-5-2">CHI (ち チ), DJI (ヂ)</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-5-3">TSU (つ ツ), DJU (ヅ), ッ</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-5-4">TE (て テ), DE (デ)</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-5-5">TO (と ト), DO (ド)</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-5-6">New Words</a></li>
-                    <li class="nav-item section-title mt-3"><a class="nav-link scrollto" href="#section-6"><span class="theme-icon-holder me-2"><i class="fas fa-book"></i></span>Consonant N</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-6-1">NA (な ナ)</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-6-2">NI (に ニ)</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-6-3">NU (ぬ ヌ)</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-6-4">NE (ね ネ)</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-6-5">NO (の ノ)</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-6-6">New Words</a></li>
-                    <li class="nav-item section-title mt-3"><a class="nav-link scrollto" href="#section-7"><span class="theme-icon-holder me-2"><i class="fas fa-book"></i></span>Consonant H, B, P</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-7-1">HA (は ハ), BA (バ), PA (パ)</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-7-2">HI (ひ ヒ), BI (ビ), PI (ピ)</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-7-3">HU (ふ フ), BU (ブ), PU (プ)</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-7-4">HE (へ ヘ), BE (ベ), PE (ペ)</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-7-5">HO (ほ ホ), BO (ボ), PO (ポ)</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-7-6">New Words</a></li>
-                    <li class="nav-item section-title mt-3"><a class="nav-link scrollto" href="#section-8"><span class="theme-icon-holder me-2"><i class="fas fa-book"></i></span>Consonant M</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-8-1">MA (ま マ)</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-8-2">MI (み ミ)</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-8-3">MU (む ム)</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-8-4">ME (め メ)</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-8-5">MO (も モ)</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-8-6">New Words</a></li>
-                    <li class="nav-item section-title mt-3"><a class="nav-link scrollto" href="#section-9"><span class="theme-icon-holder me-2"><i class="fas fa-book"></i></span>Consonant R</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-9-1">RA (ら ラ)</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-9-2">RI (り リ)</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-9-3">RU (る ル)</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-9-4">RE (れ レ)</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-9-5">RO (ろ ロ)</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-9-6">New Words</a></li>
-                    <li class="nav-item section-title mt-3"><a class="nav-link scrollto" href="#section-10"><span class="theme-icon-holder me-2"><i class="fas fa-book"></i></span>Consonant Y</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-10-1">YA (や ヤ) ャ</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-10-2">YU (ゆ ユ) ュ</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-10-3">YO (よ ヨ) ョ</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-10-4">New Words</a></li>
-                    <li class="nav-item section-title mt-3"><a class="nav-link scrollto" href="#section-11"><span class="theme-icon-holder me-2"><i class="fas fa-book"></i></span>Consonant W</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-11-1">WA (わ ワ)</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-11-2">WO (を ヲ)</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-11-3">N (ん ン)</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-11-4">New Words</a></li>
-                </ul>
-            </nav>
-        </div>
-        <div class="docs-content">
+    <?php jp_sidebar(jp_nav('katakana')); ?>
             <div class="container">
                 <article class="docs-article" id="section-1">
                     <header class="docs-header">

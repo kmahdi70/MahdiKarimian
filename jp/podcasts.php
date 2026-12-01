@@ -1,6 +1,7 @@
 <?php
 require_once __DIR__ . '/lang.php';
 require_once __DIR__ . '/seo.php';
+require_once __DIR__ . '/partials.php';
 /* صفحهٔ مکالمات: هر فایل داخل podcasts/data/ یک بخش (موضوع) را برمی‌گرداند.
    [جملهٔ ژاپنی، روماجی، معنی فارسی] */
 $podcast_sections = [];
@@ -57,12 +58,8 @@ function podcast_fa_num($value)
     ]);
 }
 ?>
-<!DOCTYPE html>
-<html lang="fa">
-
-<head>
-    <meta charset="utf-8">
-    <?php seo_head([
+<?php jp_page_head([
+    'seo' => [
         'title' => 'مکالمات روزمرهٔ ژاپنی با ترجمهٔ فارسی و تلفظ صوتی',
         'description' => 'جمله‌های پرکاربرد ژاپنی در ۲۰ موقعیت روزمره (احوال‌پرسی، سفر، خرید، رستوران و…) با روماجی، معنی فارسی و پخش صدا.',
         'path' => 'podcasts.php',
@@ -74,60 +71,30 @@ function podcast_fa_num($value)
             'learningResourceType' => 'درس',
             'educationalLevel' => 'beginner',
         ],
-    ]); ?>
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="author" content="Mahdi Karimian">
-    <link rel="icon" type="image/png" href="podcasts/favicon/favicon-96x96.png" sizes="96x96">
-    <link rel="icon" type="image/svg+xml" href="podcasts/favicon/favicon.svg">
-    <link rel="shortcut icon" href="podcasts/favicon/favicon.ico">
-    <link rel="apple-touch-icon" sizes="180x180" href="podcasts/favicon/apple-touch-icon.png">
-    <meta name="apple-mobile-web-app-title" content="Podcast">
-    <link rel="manifest" href="podcasts/favicon/site.webmanifest">
-    <script defer src="assets/fontawesome/js/all.min.js"></script>
-    <link rel="stylesheet" href="assets/plugins/simplelightbox/simple-lightbox.min.css">
-    <link id="theme-style" rel="stylesheet" href="assets/css/theme.css">
-    <link rel="stylesheet" href="css/global.css?20261130c">
-    <link rel="stylesheet" href="css/podcasts.css?1795050000">
-</head>
+    ],
+    'icons' => ['dir' => 'podcasts/favicon', 'set' => 'web'],
+    'manifest' => 'podcasts/favicon/site.webmanifest',
+    'app_title' => 'Podcast',
+    'css' => ['0' => 'css/podcasts.css?1795050000'],
+]); ?>
 
-<body class="docs-page">
-    <header class="header fixed-top">
-        <div class="branding docs-branding">
-            <div class="container-fluid position-relative py-2">
-                <div class="docs-logo-wrapper">
-                    <button id="docs-sidebar-toggler" class="docs-sidebar-toggler docs-sidebar-visible me-2 d-xl-none" type="button">
-                        <span></span>
-                        <span></span>
-                        <span></span>
-                    </button>
-                    <div class="site-logo"><a class="navbar-brand" href="./"><img class="logo-icon me-2" src="assets/images/coderdocs-logo.svg" alt="logo"><span class="logo-text">Japan<span class="text-alt">Docs</span></span></a></div>
-                </div>
-                <div class="docs-top-utilities d-flex justify-content-end align-items-center">
-                    <?= jp_header_actions() ?>
-                </div>
-            </div>
-        </div>
-    </header>
+<?php jp_page_header(); ?>
 
-    <div class="docs-wrapper">
-        <div id="docs-sidebar" class="docs-sidebar">
-            <nav id="docs-nav" class="docs-nav navbar">
-                <ul class="section-items list-unstyled nav flex-column pb-3">
-                    <li class="nav-item section-title"><a class="nav-link scrollto" href="#section-1"><span class="theme-icon-holder me-2"><i class="fas fa-comments"></i></span>Conversations</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-1-1">How To Read A Row</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-1-2">Audio &amp; Pronunciation</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-1-3">How To Practise</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#search-all"><i class="fas fa-search me-2"></i>Search</a></li>
-                    <?php $pi = 0;
-                    foreach ($podcast_sections as $sec) {
-                        $pi++; ?>
-                        <li class="nav-item section-title mt-3"><a class="nav-link scrollto" href="#item-2-<?= $pi ?>"><span class="theme-icon-holder me-2"><i class="fas <?= $sec['icon'] ?>"></i></span><?= htmlspecialchars($sec['menu'], ENT_QUOTES, 'UTF-8') ?> <span class="badge bg-success ms-2"><?= count($sec['items']) ?></span></a></li>
-                    <?php } ?>
-                </ul>
-            </nav>
-        </div>
-        <div class="docs-content">
+    <?php
+    $nav = jp_nav('podcasts');
+    $pi = 0;
+    foreach ($podcast_sections as $sec) {
+        $pi++;
+        $nav[] = [
+            'cls' => 'nav-item section-title mt-3',
+            'a' => '<a class="nav-link scrollto" href="#item-2-' . $pi . '">'
+                . '<span class="theme-icon-holder me-2"><i class="fas ' . $sec['icon'] . '"></i></span>'
+                . htmlspecialchars($sec['menu'], ENT_QUOTES, 'UTF-8')
+                . ' <span class="badge bg-success ms-2">' . count($sec['items']) . '</span></a>',
+        ];
+    }
+    jp_sidebar($nav);
+    ?>
             <div class="container">
                 <article class="docs-article" id="section-1">
                     <header class="docs-header">

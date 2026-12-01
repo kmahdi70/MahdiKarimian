@@ -1,6 +1,7 @@
 <?php
 require_once __DIR__ . '/lang.php';
 require_once __DIR__ . '/seo.php';
+require_once __DIR__ . '/partials.php';
 define('JP_GRAMMAR', true);
 require_once __DIR__ . '/grammar/render.php';
 
@@ -12,12 +13,8 @@ foreach (['data-n5', 'data-n4', 'data-ref'] as $grammar_data) {
         $grammar_parts = array_merge($grammar_parts, require $grammar_file);
     }
 }
-?><!DOCTYPE html>
-<html lang="fa">
-
-<head>
-    <meta charset="utf-8">
-    <?php seo_head([
+?><?php jp_page_head([
+    'seo' => [
         'title' => 'گرامر زبان ژاپنی از صفر تا N4: مرجع کامل با مثال فارسی',
         'description' => 'مرجع گرامر ژاپنی از は و です تا مجهول، شرطی و ادب: بیش از ۷۰ الگوی N5 و N4 با مثال دوزبانه، روماجی و جدول صفت و فعل.',
         'path' => 'grammar.php',
@@ -29,70 +26,23 @@ foreach (['data-n5', 'data-n4', 'data-ref'] as $grammar_data) {
             'learningResourceType' => 'درس',
             'educationalLevel' => 'beginner, intermediate',
         ],
-    ]); ?>
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="author" content="Mahdi Karimian">
-    <link rel="icon" type="image/png" href="grammar/favicon/favicon-96x96.png" sizes="96x96">
-    <link rel="icon" type="image/svg+xml" href="grammar/favicon/favicon.svg">
-    <link rel="shortcut icon" href="grammar/favicon/favicon.ico">
-    <link rel="apple-touch-icon" sizes="180x180" href="grammar/favicon/apple-touch-icon.png">
-    <meta name="apple-mobile-web-app-title" content="Jrammar">
-    <link rel="manifest" href="grammar/favicon/site.webmanifest"> <!-- FontAwesome JS-->
-    <script defer src="assets/fontawesome/js/all.min.js"></script>
-    <!-- Theme CSS -->
-    <link rel="stylesheet" href="assets/plugins/simplelightbox/simple-lightbox.min.css">
-    <link id="theme-style" rel="stylesheet" href="assets/css/theme.css">
-    <link rel="stylesheet" href="css/global.css?20261130b">
-    <link rel="stylesheet" href="css/grammar.css">
-</head>
+    ],
+    'icons' => ['dir' => 'grammar/favicon', 'set' => 'web'],
+    'manifest' => 'grammar/favicon/site.webmanifest',
+    'app_title' => 'Jrammar',
+    'global_css' => 'css/global.css?20261130b',
+    'css' => ['0' => 'css/grammar.css'],
+]); ?>
 
-<body class="docs-page">
-    <header class="header fixed-top">
-        <div class="branding docs-branding">
-            <div class="container-fluid position-relative py-2">
-                <div class="docs-logo-wrapper">
-                    <button id="docs-sidebar-toggler" class="docs-sidebar-toggler docs-sidebar-visible me-2 d-xl-none" type="button">
-                        <span></span>
-                        <span></span>
-                        <span></span>
-                    </button>
-                    <div class="site-logo"><a class="navbar-brand" href="./"><img class="logo-icon me-2" src="assets/images/coderdocs-logo.svg" alt="logo"><span class="logo-text">Japan<span class="text-alt">Docs</span></span></a></div>
-                </div>
-                <div class="docs-top-utilities d-flex justify-content-end align-items-center">
-                    <?= jp_header_actions() ?>
+<?php jp_page_header(); ?>
 
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <div class="docs-wrapper">
-        <div id="docs-sidebar" class="docs-sidebar">
-            <nav id="docs-nav" class="docs-nav navbar">
-                <ul class="section-items list-unstyled nav flex-column pb-3">
-                    <li class="nav-item section-title"><a class="nav-link scrollto" href="#section-1"><span class="theme-icon-holder me-2"><i class="fas fa-school"></i></span>Summary</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-1-1">Sentences &amp; Particles</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-1-2">Time, Place &amp; Direction</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-1-3">Nouns, です &amp; Possession</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-1-4">Polite Verbs &amp; Tense</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-1-5">Adjectives</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-1-6">Existence &amp; Counting</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-1-7">Wishes &amp; Ability</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-1-8">て-form &amp; Linking</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-1-9">Order of Events</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-1-10">Comparison &amp; Opinion</a></li>
-                    <li class="nav-item section-title"><a class="nav-link scrollto" href="#part-one"><span class="theme-icon-holder me-2"><i class="fas fa-book-open"></i></span>Part One</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-2-1">A は B です</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-2-2">の — Possession</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-2-3">これ・この・ここ</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-2-4">Questions &amp; Answers</a></li>
-                    <li class="nav-item"><a class="nav-link scrollto" href="#item-2-5">Numbers &amp; Everyday Questions</a></li>
-                    <?php jp_g_nav($grammar_parts); ?>
-                </ul>
-            </nav>
-        </div>
-        <div class="docs-content">
+    <?php
+    $nav = jp_nav('grammar');
+    ob_start();
+    jp_g_nav($grammar_parts);
+    $nav[] = ['raw' => ob_get_clean()];
+    jp_sidebar($nav);
+    ?>
             <div class="container">
                 <article class="docs-article" id="section-1">
                     <header class="docs-header">

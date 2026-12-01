@@ -1,18 +1,15 @@
 <?php
 require_once __DIR__ . '/lang.php';
 require_once __DIR__ . '/seo.php';
+require_once __DIR__ . '/partials.php';
 require_once __DIR__ . '/search/lib.php';
 
 /* جست‌وجوی سراسری صفحهٔ اصلی روی شش بخش سایت */
 $search_q = isset($_GET['q']) ? trim((string) $_GET['q']) : '';
 $search_results = $search_q !== '' ? jp_sr_search($search_q) : null;
 ?>
-<!DOCTYPE html>
-<html lang="fa">
-
-<head>
-    <meta charset="utf-8">
-    <?php seo_head([
+<?php jp_page_head([
+    'seo' => [
         'title' => $search_q !== ''
             ? jp_bi('نتایج جست‌وجو برای «' . $search_q . '» | JapanDocs', 'Search results for «' . $search_q . '» | JapanDocs')
             : 'آموزش زبان ژاپنی: هیراگانا، کاتاکانا، کانجی و گرامر',
@@ -25,43 +22,14 @@ $search_results = $search_q !== '' ? jp_sr_search($search_q) : null;
             'name' => 'آموزش زبان ژاپنی',
             'description' => 'آموزش کامل زبان ژاپنی به فارسی: هیراگانا و کاتاکانا با تلفظ صوتی و فیلم، کانجی با معنی فارسی، گرامر، ۵۰۰۰ واژهٔ پرکاربرد و مکالمات روزمره.',
         ],
-    ]); ?>
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="author" content="Mahdi Karimian">
-    <link rel="icon" type="image/png" href="favicon/favicon-96x96.png" sizes="96x96">
-    <link rel="icon" type="image/svg+xml" href="favicon/favicon.svg">
-    <link rel="shortcut icon" href="favicon/favicon.ico">
-    <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
-    <meta name="apple-mobile-web-app-title" content="JP">
-    <link rel="manifest" href="favicon/site.webmanifest">
-    <!-- Google Font -->
-    <!--    <link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700&display=swap" rel="stylesheet">
--->
-    <!-- FontAwesome JS-->
-    <script defer src="assets/fontawesome/js/all.min.js"></script>
+    ],
+    'icons' => ['dir' => 'favicon', 'set' => 'web'],
+    'manifest' => 'favicon/site.webmanifest',
+    'app_title' => 'JP',
+    'lightbox' => false,
+]); ?>
 
-    <!-- Theme CSS -->
-    <link id="theme-style" rel="stylesheet" href="assets/css/theme.css">
-    <link rel="stylesheet" href="css/global.css?20261130c">
-
-</head>
-
-<body>
-    <header class="header fixed-top">
-
-        <div class="branding docs-branding">
-            <div class="container-fluid position-relative py-2">
-                <div class="docs-logo-wrapper">
-                    <div class="site-logo"><a class="navbar-brand" href="./"><img class="logo-icon me-2" width="65" src="assets/images/logo.jpg" alt="logo"><span class="logo-text">Japan<span class="text-alt">Docs</span></span></a></div>
-                </div><!--//docs-logo-wrapper-->
-                <div class="docs-top-utilities d-flex justify-content-end align-items-center">
-                    <?= jp_header_actions('../') ?>
-                    <!-- <a href="https://themes.3rdwavemedia.com/bootstrap-templates/startup/coderdocs-free-bootstrap-5-documentation-template-for-software-projects/" class="btn btn-primary d-none d-lg-flex">Download</a> -->
-                </div><!--//docs-top-utilities-->
-            </div><!--//container-->
-        </div><!--//branding-->
-    </header><!--//header-->
+<?php jp_page_header(['body_class' => '', 'toggle' => false, 'logo' => 'assets/images/logo.jpg', 'logo_width' => 65, 'back' => '../']); ?><!--//header-->
 
 
     <div class="page-header theme-bg-dark py-5 text-center position-relative">
