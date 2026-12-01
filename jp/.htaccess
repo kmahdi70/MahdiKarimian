@@ -39,6 +39,9 @@
     RewriteRule ^index\.php$ /jp/?lang=%1 [R=301,L]
 </IfModule>
 
+# صفحهٔ ۴۰۴ اختصاصی همین بخش (فایل جفتشده در ریشه مال صفحه‌های سایت اصلی است)
+ErrorDocument 404 /jp/404.php
+
 DirectoryIndex index.php index.html
 
 # فشرده‌سازی: صفحهٔ واژه‌ها حدود ۳ مگابایت و صفحهٔ کانجی حدود ۵ مگابایت HTML دارند

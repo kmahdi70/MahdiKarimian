@@ -1,123 +1,120 @@
 <?php
-if (isset($_POST['mailme'])) {
-    include('jdatetime.class.php');
-    $date = new jDateTime(true, true, 'Asia/Tehran');
-    $Now = $date->date("Y-m-d H:i", false, false);
-    $headers = "MIME-Version: 1.0\r\n";
-    $headers .= "Content-Type: text/html; charset=UTF-8\r\n";
-    if(trim($_POST['from']) == "")
-        $_POST['from'] = "info@mysite.com";
-    $headers .= "From: Me<".$_POST['from'].">\r\n";
-    $Sent = mail(
-        $_POST['to'],$_POST['subject'],
-        "<div style='font-family: tahoma;font-size: 14px;direction: rtl;text-align: right;background-color: #bfd5b9;box-shadow: 0 0 5px #000000;border: 1px double #000000;border-radius: 8px;padding: 15px;margin: 15px'>
-               تاریخ: {$Now}<br>
-               عنوان: {$_POST['subject']}<br>
-               متن: {$_POST['message']}",
-        $headers
-    );
-    if ($Sent) {
-        header("location: ./mail_.php?Sent=1");
-        die();
+
+/**
+ * mail_.php — فرم تماس سایت.
+ *
+ * نسخهٔ قدیمی این فایل یک «فرستندهٔ باز» بود: گیرنده و فرستنده از $_POST خوانده
+ * می‌شد، پس هر کسی می‌توانست از این سرور به هر آدرسی ایمیل بفرستد. حالا گیرنده
+ * ثابت است و ارسال از mail_guard.php رد می‌شود: CSRF، هانی‌پات، محدودیت نرخ،
+ * اعتبارسنجی ایمیل/موبایل، سقف طول و escape کامل.
+ */
+
+require_once __DIR__ . '/mail_guard.php';
+
+$sent  = null;   /* null | true | false */
+$error = '';
+
+if (($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'POST') {
+    $result = mg_send($_POST);
+    if ($result['code'] === 'noform') {
+        /* درخواست بی‌ربط؛ فرم دوباره نمایش داده می‌شود */
+    } elseif ($result['ok']) {
+        $sent = true;
     } else {
-        header("location: ./mail_.php?Sent=0");
-        die();
+        $sent  = false;
+        $error = $result['error'] !== '' ? $result['error'] : 'خطا در ارسال پیام.';
     }
 }
 ?>
-
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fa" dir="rtl">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mail</title>
+    <meta name="robots" content="noindex, follow">
+    <title>تماس با ما | Mahdi Karimian</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <style>
-    #Msg_OK {
-        border: 1px solid #888888;
-        background-color: rgba(121, 194, 131, 0.7);
-        border-radius: 5px;
-        padding: 20px;
-        text-shadow: 1px 1px #ffffff;
-        box-shadow: 0 0 5px #000000;
-        text-align:center;
-    }
-    
-    #Msg_NotOK {
-        border: 1px solid #888888;
-        background-color: rgba(209, 94, 89, 0.7);
-        border-radius: 5px;
-        padding: 20px;
-        text-shadow: 1px 1px #ffffff;
-        box-shadow: 0 0 5px #000000;
-        text-align:center;
-    }
+        body {
+            font-family: Tahoma, Vazir, sans-serif;
+            background: #f7f8f9;
+            color: #22313f;
+        }
+
+        .card {
+            border-radius: 8px;
+            box-shadow: 0 0 8px rgba(0, 0, 0, .08);
+        }
+
+        .Msg_OK,
+        .Msg_NotOK {
+            border-radius: 5px;
+            padding: 14px 16px;
+            text-align: center;
+        }
+
+        .Msg_OK {
+            border: 1px solid #888;
+            background: rgba(121, 194, 131, .7);
+        }
+
+        .Msg_NotOK {
+            border: 1px solid #888;
+            background: rgba(209, 94, 89, .7);
+        }
     </style>
 </head>
 
 <body>
-    <div class="container mt-5">
-        <form action="./mail_.php" method="post" class="php-email-form">
-            <div class="row mb-1">
-                <div class="offset-4 col-12 col-sm-8 col-md-6 col-lg-4 col-xl-3">
-                <?php
-                if (isset($_GET['Sent'])) {
-                    if ($_GET['Sent'] == "1") {
-                        ?>
-                        <div id="Msg_OK">
-                            پیام شما با موفقیت ارسال گردید
+    <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-12 col-md-8 col-lg-6">
+                <div class="card p-4">
+                    <h1 class="h5 text-center mb-3">تماس با ما</h1>
+
+                    <?php if ($sent === true): ?>
+                        <div class="Msg_OK mb-3" id="Msg_OK">پیام شما با موفقیت ارسال گردید</div>
+                    <?php elseif ($sent === false): ?>
+                        <div class="Msg_NotOK mb-3" id="Msg_NotOK"><?= htmlspecialchars($error, ENT_QUOTES, 'UTF-8') ?></div>
+                    <?php endif; ?>
+
+                    <form action="./mail_.php" method="post" class="php-email-form">
+                        <?= mg_csrf_field() ?>
+                        <?= mg_honeypot_field() ?>
+
+                        <div class="mb-2">
+                            <input type="text" name="name" class="form-control" id="name" maxlength="120" placeholder="نام شما">
                         </div>
-                        <?php
-                    } else {
-                        ?>
-                        <div id="Msg_NotOK">
-                            خطا در ارسال پیام، لطفا مجدد تلاش بفرمایید
+                        <div class="mb-2">
+                            <input type="email" class="form-control" name="email" id="email" maxlength="160" placeholder="ایمیل شما">
                         </div>
-                        <?php
-                    }
-                }
-                ?>
+                        <div class="mb-2">
+                            <input type="text" class="form-control" name="mobile" id="mobile" maxlength="40" placeholder="موبایل (اختیاری)">
+                        </div>
+                        <div class="mb-2">
+                            <input type="text" class="form-control" name="subject" id="subject" maxlength="160" placeholder="موضوع">
+                        </div>
+                        <div class="mb-2">
+                            <textarea class="form-control" name="message" id="message" rows="5" maxlength="5000" placeholder="متن پیام" required></textarea>
+                        </div>
+                        <div class="text-center pt-2">
+                            <button type="submit" name="mailme" value="1" class="btn btn-success">ارسال</button>
+                        </div>
+                    </form>
                 </div>
             </div>
-            <div class="row mb-1">
-                <div class="offset-4 col-12 col-sm-8 col-md-6 col-lg-4 col-xl-3">
-                    <input type="email" name="to" class="form-control" id="to" placeholder="ایمیل گیرنده">
-                </div>
-            </div>
-            <div class="row mb-1">
-                <div class="offset-4 col-12 col-sm-8 col-md-6 col-lg-4 col-xl-3">
-                    <input type="email" class="form-control" name="from" id="from" placeholder="ایمیل فرستنده">
-                </div>
-            </div>
-            <div class="row mb-1">
-                <div class="offset-4 col-12 col-sm-8 col-md-6 col-lg-4 col-xl-3">
-                    <input type="text" class="form-control rtl" name="subject" id="subject" placeholder="موضوع">
-                </div>
-            </div>
-            <div class="row mb-1">
-                <div class="offset-4 col-12 col-sm-8 col-md-6 col-lg-4 col-xl-3">
-                    <textarea class="form-control rtl" name="message" id="message" rows="5" placeholder="متن پیام"></textarea>
-                </div>
-            </div>
-            <div class="row mb-1">
-                <div class="offset-4 col-12 col-sm-8 col-md-6 col-lg-4 col-xl-3">
-                    <div class="text-center pt-3">
-                        <button type="submit" class="btn btn-success form-control" name="mailme" value="1">ارسال</button>
-                    </div>
-                </div>
-            </div>
-        </form>
+        </div>
     </div>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-    <script src="https://code.jquery.com/jquery-3.7.1.js" integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
     <script>
-        $(document).ready(function() {
-            $("#Msg_OK").fadeOut(8000);
-            $("#Msg_NotOK").fadeOut(8000);
-        });
+        // پیام‌ها بعد از چند ثانیه محو می‌شوند؛ بدون وابستگی به jQuery
+        setTimeout(function () {
+            ['Msg_OK', 'Msg_NotOK'].forEach(function (id) {
+                var el = document.getElementById(id);
+                if (el) { el.style.transition = 'opacity .5s'; el.style.opacity = '0'; }
+            });
+        }, 8000);
     </script>
 </body>
 

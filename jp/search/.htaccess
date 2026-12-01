@@ -1,0 +1,9 @@
+# پوشهٔ داخلی جست‌وجو: فقط از داخل PHP خوانده می‌شود، نه از مرورگر.
+# cache.jsonl و en-map.tsv ایندکس کامل سایت‌اند و نباید دانلود شوند.
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+</IfModule>

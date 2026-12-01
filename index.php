@@ -2,30 +2,17 @@
 require_once('lang.php');
 require_once('seo.php');
 
+/*
+ * فرم تماس: هیچ سرآیند یا گیرنده‌ای از ورودی کاربر پذیرفته نمی‌شود؛ ارسال از
+ * mail_guard.php عبور می‌کند (توکن CSRF، هانی‌پات، محدودیت نرخ، اعتبارسنجی و escape).
+ */
+require_once __DIR__ . '/mail_guard.php';
+
 if (isset($_POST['mailme'])) {
-    include('jdatetime.class.php');
-    $date = new jDateTime(true, true, 'Asia/Tehran');
-    $Now = $date->date("Y-m-d H:i", false, false);
-    $headers = "MIME-Version: 1.0\r\n";
-    $headers .= "Content-Type: text/html; charset=UTF-8\r\n";
-    $headers .= "From: info@MahdiKarimian.ir\r\n";
-    $Sent = mail(
-        "expert70@gmail.com",
-        'پیام از سایت مهدی کریمیان',
-        "<div style='font-family: tahoma;font-size: 14px;direction: rtl;text-align: right;background-color: #bfd5b9;box-shadow: 0 0 5px #000000;border: 1px double #000000;border-radius: 8px;padding: 15px;margin: 15px'>
-               تاریخ: {$Now}<br>
-               نام: {$_POST['name']}<br>
-               عنوان: {$_POST['subject']}<br>
-               موبایل: {$_POST['mobile']}<br>
-               ایمیل: {$_POST['email']}<br>
-               متن: {$_POST['message']}",
-        $headers
-    );
-    if ($Sent) {
-        header("location: ./?lang={$lang}&Sent=1");
-        die();
-    } else {
-        header("location: ./?lang={$lang}&Sent=0");
+    $mail_result = mg_send($_POST);
+    /* درخواست بی‌فرم یا ربات، بی‌صدا رد می‌شود */
+    if (!isset($mail_result['code']) || $mail_result['code'] !== 'noform') {
+        header('location: ./?lang=' . rawurlencode($lang) . '&Sent=' . ($mail_result['ok'] ? '1' : '0'));
         die();
     }
 }
@@ -490,6 +477,8 @@ if (isset($_POST['mailme'])) {
                     </div>
                     <div class="col-lg-6">
                         <form action="./?lang=<?= $lang ?>" method="post" class="php-email-form">
+                            <?= mg_csrf_field() ?>
+                            <?= mg_honeypot_field() ?>
                             <div class="row">
                                 <div class="col-md-6 form-group">
                                     <input type="text" name="name" class="form-control" id="name" placeholder="<?= htmlspecialchars(t('form_name')) ?>">
