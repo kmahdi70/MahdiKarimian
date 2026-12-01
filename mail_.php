@@ -16,9 +16,7 @@ $error = '';
 
 if (($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'POST') {
     $result = mg_send($_POST);
-    if ($result['code'] === 'noform') {
-        /* درخواست بی‌ربط؛ فرم دوباره نمایش داده می‌شود */
-    } elseif ($result['ok']) {
+    if ($result['ok']) {
         $sent = true;
     } else {
         $sent  = false;

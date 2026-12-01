@@ -10,11 +10,8 @@ require_once __DIR__ . '/mail_guard.php';
 
 if (isset($_POST['mailme'])) {
     $mail_result = mg_send($_POST);
-    /* درخواست بی‌فرم یا ربات، بی‌صدا رد می‌شود */
-    if (!isset($mail_result['code']) || $mail_result['code'] !== 'noform') {
-        header('location: ./?lang=' . rawurlencode($lang) . '&Sent=' . ($mail_result['ok'] ? '1' : '0'));
-        die();
-    }
+    header('location: ./?lang=' . rawurlencode($lang) . '&Sent=' . ($mail_result['ok'] ? '1' : '0'));
+    die();
 }
 ?>
 <!DOCTYPE html>

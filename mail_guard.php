@@ -185,15 +185,15 @@ function mg_field(array $post, string $key, int $max = 300): string
  * پردازش و ارسال پیام فرم تماس.
  * $post باید شامل mg_token، name، email، mobile، subject، message و website (هانی‌پات) باشد.
  * خروجی: ['ok' => bool, 'error' => string, 'code' => string]
+ *
+ * ترتیب بررسی‌ها عمدی است: توکن، هانی‌پات و اعتبارسنجی فیلدها پیش از محدودیت نرخ
+ * اجرا می‌شوند تا یک اشتباه تایپی (مثل ایمیل نادرست) سهمیهٔ کاربر را مصرف نکند؛
+ * فقط پیام‌هایی که تا آستانهٔ ارسال می‌رسند شمرده می‌شوند.
  */
 function mg_send(array $post): array
 {
     if (($_SERVER['REQUEST_METHOD'] ?? 'GET') !== 'POST') {
         return ['ok' => false, 'error' => '', 'code' => 'method'];
-    }
-    /* کلید فرم موجود است تا درخواست‌های بدون فرم اینجا رد شوند */
-    if (empty($post['mailme'])) {
-        return ['ok' => false, 'error' => '', 'code' => 'noform'];
     }
     if (!empty($post['website'])) {
         /* ربات: بی‌صدا موفق نشان می‌دهیم */
@@ -201,9 +201,6 @@ function mg_send(array $post): array
     }
     if (!mg_csrf_ok($post['mg_token'] ?? '')) {
         return ['ok' => false, 'error' => 'نشست فرم منقضی شده است؛ صفحه را دوباره باز کنید.', 'code' => 'csrf'];
-    }
-    if (!mg_rate_ok()) {
-        return ['ok' => false, 'error' => 'تعداد پیام‌های شما زیاد بوده است؛ چند دقیقه بعد دوباره تلاش کنید.', 'code' => 'rate'];
     }
 
     $name    = mg_field($post, 'name', 120);
@@ -224,6 +221,10 @@ function mg_send(array $post): array
     /* پیام پر از لینک، نشانهٔ ربات است */
     if (preg_match_all('~https?://~i', $message) > 4) {
         return ['ok' => false, 'error' => 'پیام شامل لینک‌های زیاد است و ارسال نشد.', 'code' => 'links'];
+    }
+    /* محدودیت نرخ پس از اعتبارسنجی: فقط پیام‌های معتبر یک تلاش حساب می‌شوند */
+    if (!mg_rate_ok()) {
+        return ['ok' => false, 'error' => 'تعداد پیام‌های شما زیاد بوده است؛ چند دقیقه بعد دوباره تلاش کنید.', 'code' => 'rate'];
     }
 
     if ($subject === '') {
