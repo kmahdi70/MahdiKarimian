@@ -23,9 +23,7 @@ include("katakana/data.php");
     'tile_image' => 'katakana/favicon/ms-icon-144x144.png',
     'theme_color' => '#ffffff',
 ]); ?>
-
 <?php jp_page_header(); ?>
-
     <?php jp_sidebar(jp_nav('katakana')); ?>
             <div class="container">
                 <article class="docs-article" id="section-1">
@@ -1921,7 +1919,7 @@ include("katakana/data.php");
                         </div>
                     </header>
                     <section class="docs-section" id="item-7-1">
-                        <h2 class="section-heading"><span onclick="Copy(this)">HA,WA (ハ), BA (バ), PA (パ)</span></h2>
+                        <h2 class="section-heading"><span onclick="Copy(this)">HA (ハ), BA (バ), PA (パ)</span></h2>
                         <ul class="rtl V">
                             <li><strong class="me-1">تلفظ:</strong> بصورت ها یا وا تلفظ میشود</li>
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با داکوتن حرف با ساخته میشود</li>

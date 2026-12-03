@@ -954,13 +954,13 @@ include("hiragana/data.php");
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
-                                        <span onclick="ClickAudio(this)" class="CP">KE (こ)</span>
+                                        <span onclick="ClickAudio(this)" class="CP">KE (け)</span>
                                         <audio preload="none">
                                             <source src="hiragana/media/ke.mp3" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
-                                        <span onclick="ClickAudio(this)" class="CP">KO (け)</span>
+                                        <span onclick="ClickAudio(this)" class="CP">KO (こ)</span>
                                         <audio preload="none">
                                             <source src="hiragana/media/ko.mp3" type="audio/mpeg">
                                         </audio>
@@ -2263,7 +2263,7 @@ include("hiragana/data.php");
                         </div>
                     </header>
                     <section class="docs-section" id="item-7-1">
-                        <h2 class="section-heading"><span onclick="Copy(this)">HA,WA (は), BA (ば), PA (ぱ)</span></h2>
+                        <h2 class="section-heading"><span onclick="Copy(this)">HA(は), BA(ば), PA(ぱ)</span></h2>
                         <ul class="rtl V">
                             <li><strong class="me-1">تلفظ:</strong> بصورت ها یا وا تلفظ میشود</li>
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با داکوتن حرف با ساخته میشود</li>
