@@ -10,3 +10,4 @@
 require_once __DIR__ . '/partials/head.php';
 require_once __DIR__ . '/partials/header.php';
 require_once __DIR__ . '/partials/sidebar.php';
+require_once __DIR__ . '/partials/kana-summary.php';

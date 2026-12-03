@@ -21,7 +21,7 @@ require_once __DIR__ . '/seo.php';
   <link rel="mask-icon" href="pic/safari-pinned-tab.svg" color="#5bbad5">
   <meta name="msapplication-TileColor" content="#ffffff">
   <meta name="theme-color" content="#ffffff">
-  <link href="css/global.css" rel="stylesheet">
+  <link href="css/global_ml.css" rel="stylesheet">
 </head>
 
 <body>

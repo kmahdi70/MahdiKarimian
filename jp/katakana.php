@@ -2777,20 +2777,8 @@ include("katakana/data.php");
     <script src="js/functions.js"></script>
     <script src="js/search-clear.js?20261130a"></script>
     <script src="js/jquery-3.5.1.min.js"></script>
+    <script src="js/ui-common.js?20261203b"></script>
     <script>
-        function ClickAudio(obj) {
-            $(obj).next("audio")[0].play();
-        }
-
-        function AddAct(obj) {
-            $(obj).addClass("Act");
-            ClickAudio(obj);
-        }
-
-        function RemoveAct(obj) {
-            $(obj).removeClass("Act");
-        }
-
         function SpeakJa(obj, text) {
             if (!("speechSynthesis" in window)) return;
             window.speechSynthesis.cancel();
@@ -2806,66 +2794,8 @@ include("katakana/data.php");
             u.onerror = function () { obj.classList.remove("playing"); };
             window.speechSynthesis.speak(u);
         }
-
-        /* جست‌وجوی سراسری در واژه‌های همهٔ بخش‌ها */
-        function FilterAllKanaWords(input) {
-            var q = (input.value || '').trim().toLowerCase();
-            var articles = document.querySelectorAll('.docs-article[id^="section-"]');
-            var total = 0;
-            var shownTotal = 0;
-            for (var a = 0; a < articles.length; a++) {
-                var article = articles[a];
-                var tables = article.querySelectorAll('table.words-table');
-                if (!tables.length) continue;
-                var shown = 0;
-                var rowsTotal = 0;
-                for (var t = 0; t < tables.length; t++) {
-                    var rows = tables[t].querySelectorAll('tbody tr');
-                    rowsTotal += rows.length;
-                    for (var r = 0; r < rows.length; r++) {
-                        var hit = q === '' || rows[r].textContent.toLowerCase().indexOf(q) !== -1;
-                        rows[r].style.display = hit ? '' : 'none';
-                        if (hit) shown++;
-                    }
-                }
-                article.style.display = (q !== '' && shown === 0) ? 'none' : '';
-                total += rowsTotal;
-                shownTotal += shown;
-            }
-            var totalEl = document.getElementById('kanaCountAll');
-            if (totalEl) totalEl.textContent = shownTotal + ' / ' + total;
-            var emptyEl = document.getElementById('kanaEmptyAll');
-            if (emptyEl) emptyEl.style.display = (q !== '' && shownTotal === 0) ? 'block' : 'none';
-        }
-        function PlayMp3(btn) {
-            var audio = btn.nextElementSibling;
-            if (!audio || audio.tagName.toLowerCase() !== "audio") return;
-            var active = document.querySelectorAll(".kata-play.playing");
-            for (var i = 0; i < active.length; i++) active[i].classList.remove("playing");
-            document.querySelectorAll("audio").forEach(function (a) {
-                if (!a.paused) a.pause();
-            });
-            try { audio.currentTime = 0; } catch (e) { }
-            audio.onplaying = function () { btn.classList.add("playing"); };
-            audio.onended = function () { btn.classList.remove("playing"); };
-            audio.onerror = function () { btn.classList.remove("playing"); };
-            var p = audio.play();
-            if (p && typeof p.catch === "function") {
-                p.catch(function () { btn.classList.remove("playing"); });
-            }
-        }
-
-
-        document.addEventListener("keydown", function (event) {
-            if (event.key !== "Escape") return;
-            var input = event.target.closest(".kana-filter-all");
-            if (!input || input.value === "") return;
-            input.value = "";
-            input.dispatchEvent(new Event("input", {
-                bubbles: true
-            }));
-        });
     </script>
+
     <input type="text" id="Copy" size="2" style="visibility: hidden;">
 </body>
 

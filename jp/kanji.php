@@ -406,19 +406,6 @@ if (($_GET['chunk'] ?? '') === 'kanji') {
             });
         }
 
-        function ClickAudio(obj) {
-            $(obj).next("audio")[0].play();
-        }
-
-        function AddAct(obj) {
-            $(obj).addClass("Act");
-            ClickAudio(obj);
-        }
-
-        function RemoveAct(obj) {
-            $(obj).removeClass("Act");
-        }
-
 
 
         /* گروه‌های هر جدول: هر کانجی یک گروه است و ردیف‌های مثالش با هم می‌آیند */
