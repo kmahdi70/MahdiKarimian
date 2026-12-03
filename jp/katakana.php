@@ -92,31 +92,31 @@ include("katakana/data.php");
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">A (あ ア)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/a.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/a.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">I (い イ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/i.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/i.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">U (う ウ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/u.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/u.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">E (え エ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/e.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/e.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">O (お オ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/o.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/o.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                 </tr>
@@ -128,31 +128,31 @@ include("katakana/data.php");
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">KA (か カ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ka.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ka.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">KI (き キ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ki.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ki.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">KU (く ク)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ku.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ku.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">KE (け ケ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ke.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ke.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">KO (こ コ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ko.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ko.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                 </tr>
@@ -160,31 +160,31 @@ include("katakana/data.php");
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">GA (が ガ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ga.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ga.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">GI (ぎ ギ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/gi.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/gi.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">GU (ぐ グ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/gu.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/gu.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">GE (げ ゲ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ge.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ge.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">GO (ご ゴ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/go.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/go.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                 </tr>
@@ -196,31 +196,31 @@ include("katakana/data.php");
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">SA (さ サ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/sa.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/sa.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">SHI (し シ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/si.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/si.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">SU (す ス)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/su.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/su.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">SE (せ セ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/se.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/se.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">SO (そ ソ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/so.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/so.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                 </tr>
@@ -228,31 +228,31 @@ include("katakana/data.php");
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">JA (ざ ザ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ja.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ja.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">JI (じ ジ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ji.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ji.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">JU (ず ズ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ju.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ju.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">JE (ぜ ゼ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/je.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/je.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">JO (ぞ ゾ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/jo.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/jo.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                 </tr>
@@ -264,31 +264,31 @@ include("katakana/data.php");
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">TA (た タ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ta.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ta.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">CHI (ち チ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/chi.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/chi.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">TSU (つ ツ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/tsu.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/tsu.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">TE (て テ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/te.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/te.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">TO (と ト)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/to.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/to.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                 </tr>
@@ -296,31 +296,31 @@ include("katakana/data.php");
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">DA (だ ダ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/da.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/da.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">DJI (ぢ ヂ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/dji.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/dji.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">DJU (づ ヅ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/dju.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/dju.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">DE (で デ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/de.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/de.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">DO (ど ド)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/do.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/do.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                 </tr>
@@ -332,31 +332,31 @@ include("katakana/data.php");
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">NA (な ナ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/na.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/na.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">NI (に ニ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ni.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ni.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">NU (ぬ ヌ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/nu.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/nu.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">NE (ね ネ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ne.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ne.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">NO (の ノ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/no.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/no.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                 </tr>
@@ -368,31 +368,31 @@ include("katakana/data.php");
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">HA (は ハ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ha.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ha.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">HI (ひ ヒ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/hi.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/hi.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">HU (ふ フ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/hu.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/hu.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">HE (へ ヘ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/he.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/he.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">HO (ほ ホ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ho.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ho.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                 </tr>
@@ -400,31 +400,31 @@ include("katakana/data.php");
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">BA (ば バ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ba.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ba.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">BI (び ビ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/bi.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/bi.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">BU (ぶ ブ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/bu.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/bu.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">BE (べ ベ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/be.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/be.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">BO (ぼ ボ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/bo.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/bo.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                 </tr>
@@ -432,31 +432,31 @@ include("katakana/data.php");
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">PA (ぱ パ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/pa.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/pa.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">PI (ぴ ピ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/pi.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/pi.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">PU (ぷ プ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/pu.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/pu.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">PE (ぺ ペ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/pe.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/pe.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">PO (ぽ ポ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/po.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/po.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                 </tr>
@@ -468,31 +468,31 @@ include("katakana/data.php");
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">MA (ま マ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ma.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ma.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">MI (み ミ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/mi.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/mi.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">MU (む ム)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/mu.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/mu.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">ME (め メ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ne.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ne.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">MO (も モ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/mo.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/mo.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                 </tr>
@@ -504,31 +504,31 @@ include("katakana/data.php");
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">RA (ら ラ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ra.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ra.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">RI (り リ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ri.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ri.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">RU (る ル)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ru.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ru.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">RE (れ レ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/re.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/re.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">RO (ろ ロ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ro.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ro.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                 </tr>
@@ -540,19 +540,19 @@ include("katakana/data.php");
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">YA (や ヤ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ya.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ya.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">YU (ゆ ユ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/yu.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/yu.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">YO (よ ヨ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/yo.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/yo.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                 </tr>
@@ -564,19 +564,19 @@ include("katakana/data.php");
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">WA (わ ワ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/wa.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/wa.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">WO (を ヲ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/wo.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/wo.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">N (ん ン)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/n.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/n.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                 </tr>
@@ -710,31 +710,31 @@ include("katakana/data.php");
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">A (あ ア)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/a.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/a.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">I (い イ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/i.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/i.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">U (う ウ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/u.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/u.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">E (え エ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/e.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/e.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">O (お オ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/o.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/o.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                 </tr>
@@ -748,13 +748,13 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> Play
                                 <audio preload="none">
-                                    <source src="hiragana/media/a.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/a.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ア.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ア.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/a_font.jpg" class="img-thumbnail" alt="katakana">
@@ -768,13 +768,13 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> Play
                                 <audio preload="none">
-                                    <source src="hiragana/media/i.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/i.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/イ.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/イ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/i_font.jpg" class="img-thumbnail" alt="">
@@ -789,13 +789,13 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> Play
                                 <audio preload="none">
-                                    <source src="hiragana/media/u.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/u.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ウ.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ウ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/u_font.jpg" class="img-thumbnail" alt="">
@@ -809,13 +809,13 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> Play
                                 <audio preload="none">
-                                    <source src="hiragana/media/e.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/e.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/エ.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/エ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/e_font.jpg" class="img-thumbnail" alt="katakana">
@@ -830,13 +830,13 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> Play
                                 <audio preload="none">
-                                    <source src="hiragana/media/o.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/o.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/オ.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/オ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/o_font.jpg" class="img-thumbnail" alt="katakana">
@@ -893,31 +893,31 @@ include("katakana/data.php");
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">KA (か カ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ka.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ka.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">KI (き キ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ki.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ki.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">KU (く ク)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ku.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ku.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">KE (け ケ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ke.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ke.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">KO (こ コ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ko.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ko.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                 </tr>
@@ -925,31 +925,31 @@ include("katakana/data.php");
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">GA (が ガ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ga.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ga.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">GI (ぎ ギ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/gi.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/gi.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">GU (ぐ グ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/gu.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/gu.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">GE (げ ゲ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ge.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ge.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">GO (ご ゴ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/go.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/go.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                 </tr>
@@ -965,19 +965,19 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> カ
                                 <audio preload="none">
-                                    <source src="hiragana/media/ka.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/ka.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ガ
                                 <audio preload="none">
-                                    <source src="hiragana/media/ga.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/ga.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/カ.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/カ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/ka_font.jpg" class="img-thumbnail" alt="">
@@ -992,19 +992,19 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> キ
                                 <audio preload="none">
-                                    <source src="hiragana/media/ki.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/ki.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ギ
                                 <audio preload="none">
-                                    <source src="hiragana/media/gi.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/gi.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/キ.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/キ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/ki_font.jpg" class="img-thumbnail" alt="">
@@ -1019,19 +1019,19 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ク
                                 <audio preload="none">
-                                    <source src="hiragana/media/ku.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/ku.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> グ
                                 <audio preload="none">
-                                    <source src="hiragana/media/gu.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/gu.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ク.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ク.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/ku_font.jpg" class="img-thumbnail" alt="katakana">
@@ -1046,19 +1046,19 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ケ
                                 <audio preload="none">
-                                    <source src="hiragana/media/ke.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/ke.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ゲ
                                 <audio preload="none">
-                                    <source src="hiragana/media/ge.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/ge.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ケ.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ケ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/ke_font.jpg" class="img-thumbnail" alt="katakana">
@@ -1073,19 +1073,19 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> コ
                                 <audio preload="none">
-                                    <source src="hiragana/media/ko.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/ko.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ゴ
                                 <audio preload="none">
-                                    <source src="hiragana/media/go.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/go.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/コ.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/コ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/ko_font.jpg" class="img-thumbnail" alt="katakana">
@@ -1142,31 +1142,31 @@ include("katakana/data.php");
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">SA (さ サ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/sa.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/sa.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">SHI (し シ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/si.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/si.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">SU (す ス)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/su.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/su.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">SE (せ セ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/se.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/se.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">SO (そ ソ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/so.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/so.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                 </tr>
@@ -1174,31 +1174,31 @@ include("katakana/data.php");
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">JA (ざ ザ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ja.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ja.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">JI (じ ジ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ji.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ji.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">JU (ず ズ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ju.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ju.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">JE (ぜ ゼ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/je.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/je.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">JO (ぞ ゾ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/jo.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/jo.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                 </tr>
@@ -1213,19 +1213,19 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> サ
                                 <audio preload="none">
-                                    <source src="hiragana/media/sa.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/sa.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ザ
                                 <audio preload="none">
-                                    <source src="hiragana/media/ja.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/ja.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/サ.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/サ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/sa_font.jpg" class="img-thumbnail" alt="katakana">
@@ -1240,19 +1240,19 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> シ
                                 <audio preload="none">
-                                    <source src="hiragana/media/si.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/si.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ジ
                                 <audio preload="none">
-                                    <source src="hiragana/media/ji.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/ji.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/シ.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/シ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/si_font.jpg" class="img-thumbnail" alt="katakana">
@@ -1268,19 +1268,19 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ス
                                 <audio preload="none">
-                                    <source src="hiragana/media/su.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/su.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ズ
                                 <audio preload="none">
-                                    <source src="hiragana/media/ju.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/ju.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ス.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ス.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/su_font.jpg" class="img-thumbnail" alt="katakana">
@@ -1295,19 +1295,19 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> セ
                                 <audio preload="none">
-                                    <source src="hiragana/media/se.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/se.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ゼ
                                 <audio preload="none">
-                                    <source src="hiragana/media/je.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/je.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/セ.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/セ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/se_font.jpg" class="img-thumbnail" alt="katakana">
@@ -1322,19 +1322,19 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ソ
                                 <audio preload="none">
-                                    <source src="hiragana/media/so.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/so.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ゾ
                                 <audio preload="none">
-                                    <source src="hiragana/media/jo.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/jo.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ソ.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ソ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/so_font.jpg" class="img-thumbnail" alt="katakana">
@@ -1391,31 +1391,31 @@ include("katakana/data.php");
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">TA (た タ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ta.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ta.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">CHI (ち チ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/chi.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/chi.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">TSU (つ ツ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/tsu.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/tsu.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">TE (て テ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/te.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/te.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">TO (と ト)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/to.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/to.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                 </tr>
@@ -1423,31 +1423,31 @@ include("katakana/data.php");
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">DA (だ ダ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/da.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/da.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">DJI (ぢ ヂ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/dji.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/dji.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">DJU (づ ヅ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/dju.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/dju.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">DE (で デ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/de.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/de.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">DO (ど ド)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/do.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/do.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                 </tr>
@@ -1462,19 +1462,19 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> タ
                                 <audio preload="none">
-                                    <source src="hiragana/media/ta.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/ta.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ダ
                                 <audio preload="none">
-                                    <source src="hiragana/media/da.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/da.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/タ.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/タ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/ta_font.jpg" class="img-thumbnail" alt="katakana">
@@ -1489,19 +1489,19 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> チ
                                 <audio preload="none">
-                                    <source src="hiragana/media/chi.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/chi.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ヂ
                                 <audio preload="none">
-                                    <source src="hiragana/media/dji.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/dji.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/チ.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/チ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/chi_font.jpg" class="img-thumbnail" alt="katakana">
@@ -1516,19 +1516,19 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ツ
                                 <audio preload="none">
-                                    <source src="hiragana/media/tsu.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/tsu.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ヅ
                                 <audio preload="none">
-                                    <source src="hiragana/media/dju.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/dju.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ツ.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ツ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-7 mb-3">
                                 <img loading="lazy" decoding="async" src="katakana/pic/tsu-shi.jpg" class="img-thumbnail w-100" alt="katakana">
@@ -1546,19 +1546,19 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> テ
                                 <audio preload="none">
-                                    <source src="hiragana/media/te.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/te.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> デ
                                 <audio preload="none">
-                                    <source src="hiragana/media/de.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/de.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/テ.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/テ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/te_font.jpg" class="img-thumbnail" alt="katakana">
@@ -1573,19 +1573,19 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ト
                                 <audio preload="none">
-                                    <source src="hiragana/media/to.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/to.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ド
                                 <audio preload="none">
-                                    <source src="hiragana/media/do.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/do.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ト.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ト.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/to_font.jpg" class="img-thumbnail" alt="katakana">
@@ -1642,31 +1642,31 @@ include("katakana/data.php");
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">NA (な ナ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/na.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/na.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">NI (に ニ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ni.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ni.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">NU (ぬ ヌ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/nu.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/nu.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">NE (ね ネ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ne.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ne.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">NO (の ノ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/no.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/no.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                 </tr>
@@ -1680,13 +1680,13 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ナ
                                 <audio preload="none">
-                                    <source src="hiragana/media/na.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/na.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ナ.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ナ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/na_font.jpg" class="img-thumbnail" alt="katakana">
@@ -1700,13 +1700,13 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ニ
                                 <audio preload="none">
-                                    <source src="hiragana/media/ni.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/ni.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ニ.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ニ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/ni_font.jpg" class="img-thumbnail" alt="katakana">
@@ -1720,13 +1720,13 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ヌ
                                 <audio preload="none">
-                                    <source src="hiragana/media/nu.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/nu.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ヌ.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ヌ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/nu_font.jpg" class="img-thumbnail" alt="katakana">
@@ -1740,13 +1740,13 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ネ
                                 <audio preload="none">
-                                    <source src="hiragana/media/ne.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/ne.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ネ.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ネ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/ne_font.jpg" class="img-thumbnail" alt="katakana">
@@ -1760,13 +1760,13 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ノ
                                 <audio preload="none">
-                                    <source src="hiragana/media/no.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/no.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ノ.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ノ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/no_font.jpg" class="img-thumbnail" alt="katakana">
@@ -1823,31 +1823,31 @@ include("katakana/data.php");
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">HA (は ハ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ha.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ha.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">HI (ひ ヒ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/hi.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/hi.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">HU (ふ フ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/hu.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/hu.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">HE (へ ヘ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/he.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/he.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">HO (ほ ホ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ho.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ho.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                 </tr>
@@ -1855,31 +1855,31 @@ include("katakana/data.php");
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">BA (ば バ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ba.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ba.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">BI (び ビ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/bi.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/bi.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">BU (ぶ ブ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/bu.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/bu.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">BE (べ ベ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/be.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/be.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">BO (ぼ ボ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/bo.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/bo.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                 </tr>
@@ -1887,31 +1887,31 @@ include("katakana/data.php");
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">PA (ぱ パ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/pa.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/pa.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">PI (ぴ ピ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/pi.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/pi.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">PU (ぷ プ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/pu.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/pu.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">PE (ぺ ペ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/pe.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/pe.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">PO (ぽ ポ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/po.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/po.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                 </tr>
@@ -1927,25 +1927,25 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ハ
                                 <audio preload="none">
-                                    <source src="hiragana/media/ha.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/ha.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> バ
                                 <audio preload="none">
-                                    <source src="hiragana/media/ba.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/ba.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> パ
                                 <audio preload="none">
-                                    <source src="hiragana/media/pa.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/pa.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ハ.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ハ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/ha_font.jpg" class="img-thumbnail" alt="katakana">
@@ -1961,25 +1961,25 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ヒ
                                 <audio preload="none">
-                                    <source src="hiragana/media/hi.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/hi.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ビ
                                 <audio preload="none">
-                                    <source src="hiragana/media/bi.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/bi.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ピ
                                 <audio preload="none">
-                                    <source src="hiragana/media/pi.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/pi.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ヒ.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ヒ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/hi_font.jpg" class="img-thumbnail" alt="katakana">
@@ -1995,25 +1995,25 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> フ
                                 <audio preload="none">
-                                    <source src="hiragana/media/hu.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/hu.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ブ
                                 <audio preload="none">
-                                    <source src="hiragana/media/bu.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/bu.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> プ
                                 <audio preload="none">
-                                    <source src="hiragana/media/pu.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/pu.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/フ.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/フ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/hu_font.jpg" class="img-thumbnail" alt="katakana">
@@ -2030,25 +2030,25 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> へ
                                 <audio preload="none">
-                                    <source src="hiragana/media/he.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/he.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> べ
                                 <audio preload="none">
-                                    <source src="hiragana/media/be.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/be.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ぺ
                                 <audio preload="none">
-                                    <source src="hiragana/media/pe.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/pe.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ヘ.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ヘ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/he_font.jpg" class="img-thumbnail" alt="katakana">
@@ -2064,25 +2064,25 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ホ
                                 <audio preload="none">
-                                    <source src="hiragana/media/ho.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/ho.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ボ
                                 <audio preload="none">
-                                    <source src="hiragana/media/bo.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/bo.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ポ
                                 <audio preload="none">
-                                    <source src="hiragana/media/po.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/po.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ホ.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ホ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/ho_font.jpg" class="img-thumbnail" alt="katakana">
@@ -2139,31 +2139,31 @@ include("katakana/data.php");
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">MA (ま マ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ma.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ma.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">MI (み ミ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/mi.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/mi.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">MU (む ム)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/mu.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/mu.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">ME (め メ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ne.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ne.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">MO (も モ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/mo.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/mo.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                 </tr>
@@ -2177,13 +2177,13 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> マ
                                 <audio preload="none">
-                                    <source src="hiragana/media/ma.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/ma.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/マ.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/マ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/ma_font.jpg" class="img-thumbnail" alt="katakana">
@@ -2197,13 +2197,13 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ミ
                                 <audio preload="none">
-                                    <source src="hiragana/media/mi.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/mi.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ミ.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ミ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/mi_font.jpg" class="img-thumbnail" alt="katakana">
@@ -2217,13 +2217,13 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ム
                                 <audio preload="none">
-                                    <source src="hiragana/media/mu.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/mu.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ム.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ム.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/mu_font.jpg" class="img-thumbnail" alt="katakana">
@@ -2237,13 +2237,13 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> メ
                                 <audio preload="none">
-                                    <source src="hiragana/media/me.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/me.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/メ.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/メ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/me_font.jpg" class="img-thumbnail" alt="katakana">
@@ -2257,13 +2257,13 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> モ
                                 <audio preload="none">
-                                    <source src="hiragana/media/mo.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/mo.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/モ.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/モ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/mo_font.jpg" class="img-thumbnail" alt="katakana">
@@ -2320,31 +2320,31 @@ include("katakana/data.php");
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">RA (ら ラ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ra.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ra.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">RI (り リ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ri.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ri.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">RU (る ル)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ru.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ru.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">RE (れ レ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/re.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/re.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">RO (ろ ロ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ro.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ro.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                 </tr>
@@ -2358,13 +2358,13 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ラ
                                 <audio preload="none">
-                                    <source src="hiragana/media/ra.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/ra.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ラ.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ラ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/ra_font.jpg" class="img-thumbnail" alt="katakana">
@@ -2379,13 +2379,13 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> リ
                                 <audio preload="none">
-                                    <source src="hiragana/media/ri.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/ri.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/リ.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/リ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/ri_font.jpg" class="img-thumbnail" alt="katakana">
@@ -2399,13 +2399,13 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ル
                                 <audio preload="none">
-                                    <source src="hiragana/media/ru.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/ru.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ル.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ル.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/ru_font.jpg" class="img-thumbnail" alt="katakana">
@@ -2419,13 +2419,13 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> レ
                                 <audio preload="none">
-                                    <source src="hiragana/media/re.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/re.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/レ.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/レ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/re_font.jpg" class="img-thumbnail" alt="katakana">
@@ -2439,13 +2439,13 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ロ
                                 <audio preload="none">
-                                    <source src="hiragana/media/ro.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/ro.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ロ.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ロ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/ro_font.jpg" class="img-thumbnail" alt="katakana">
@@ -2502,19 +2502,19 @@ include("katakana/data.php");
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">YA (や ヤ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/ya.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/ya.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">YU (ゆ ユ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/yu.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/yu.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">YO (よ ヨ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/yo.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/yo.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                 </tr>
@@ -2529,13 +2529,13 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ヤ
                                 <audio preload="none">
-                                    <source src="hiragana/media/ya.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/ya.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ヤ.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ヤ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/ya_font.jpg" class="img-thumbnail" alt="katakana">
@@ -2550,13 +2550,13 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ユ
                                 <audio preload="none">
-                                    <source src="hiragana/media/yu.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/yu.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ユ.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ユ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/yu_font.jpg" class="img-thumbnail" alt="katakana">
@@ -2571,13 +2571,13 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> よ
                                 <audio preload="none">
-                                    <source src="hiragana/media/yo.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/yo.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ヨ.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ヨ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/yo_font.jpg" class="img-thumbnail" alt="katakana">
@@ -2637,19 +2637,19 @@ include("katakana/data.php");
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">WA (わ ワ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/wa.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/wa.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">WO (を ヲ)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/wo.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/wo.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                     <td class="bg-transparent">
                                         <span onclick="ClickAudio(this)" class="CP">N (ん ン)</span>
                                         <audio preload="none">
-                                            <source src="hiragana/media/n.mp3" type="audio/mpeg">
+                                            <source src="hiragana/media/n.mp3?v=2" type="audio/mpeg">
                                         </audio>
                                     </td>
                                 </tr>
@@ -2663,13 +2663,13 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ワ
                                 <audio preload="none">
-                                    <source src="hiragana/media/wa.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/wa.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ワ.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ワ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/wa_font.jpg" class="img-thumbnail" alt="katakana">
@@ -2683,13 +2683,13 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ヲ
                                 <audio preload="none">
-                                    <source src="hiragana/media/wo.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/wo.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ヲ.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ヲ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/wo_font.jpg" class="img-thumbnail" alt="">
@@ -2704,13 +2704,13 @@ include("katakana/data.php");
                             <li>
                                 <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ン
                                 <audio preload="none">
-                                    <source src="hiragana/media/n.mp3" type="audio/mpeg">
+                                    <source src="hiragana/media/n.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ン.gif" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ン.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-7 mb-3">
                                 <img loading="lazy" decoding="async" src="katakana/pic/dakuten.jpg" class="img-thumbnail w-100" alt="katakana">
