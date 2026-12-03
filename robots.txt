@@ -4,9 +4,8 @@
 User-agent: *
 Allow: /
 
-# آمار بازدید (Matomo) و فایل‌های داخلی فرم‌ها نباید ایندکس شوند
+# آمار بازدید (Matomo) و بخش‌های خصوصی سایت نباید ایندکس شوند
 Disallow: /stat/
-Disallow: /forms/
 Disallow: /fm/
 Disallow: /finance/
 Disallow: /cv/
