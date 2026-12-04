@@ -29,7 +29,7 @@ $search_results = $search_q !== '' ? jp_sr_search($search_q) : null;
     'lightbox' => false,
 ]); ?>
 
-<?php jp_page_header(['body_class' => '', 'toggle' => false, 'logo' => 'assets/images/logo.jpg', 'logo_width' => 65, 'back' => '../']); ?><!--//header-->
+<?php jp_page_header(['body_class' => '', 'toggle' => false, 'logo' => 'assets/images/logo.webp', 'logo_width' => 65, 'back' => '../']); ?><!--//header-->
 
 
     <div class="page-header theme-bg-dark py-5 text-center position-relative">
@@ -107,7 +107,7 @@ $search_results = $search_q !== '' ? jp_sr_search($search_q) : null;
                         <div class="card shadow-sm">
                             <div class="card-body">
                                 <h5 class="card-title mb-3">
-                                    <img loading="lazy" decoding="async" src="hiragana/pic/hiragana.jpg" width="60" height="60" class="rounded-circle" alt="آموزش هیراگانا ひらがな">
+                                    <img loading="lazy" decoding="async" src="hiragana/pic/hiragana.webp" width="60" height="60" class="rounded-circle" alt="آموزش هیراگانا ひらがな">
                                     <span class="card-title-text">Hiragana</span>
                                 </h5>
                                 <div class="card-text V rtl">
@@ -121,7 +121,7 @@ $search_results = $search_q !== '' ? jp_sr_search($search_q) : null;
                         <div class="card shadow-sm">
                             <div class="card-body">
                                 <h5 class="card-title mb-3">
-                                    <img loading="lazy" decoding="async" src="katakana/pic/katagana.jpg" width="60" height="60" class="rounded-circle" alt="آموزش کاتاکانا カタカナ">
+                                    <img loading="lazy" decoding="async" src="katakana/pic/katagana.webp" width="60" height="60" class="rounded-circle" alt="آموزش کاتاکانا カタカナ">
                                     <span class="card-title-text">Katakana</span>
                                 </h5>
                                 <div class="card-text V rtl">
@@ -135,7 +135,7 @@ $search_results = $search_q !== '' ? jp_sr_search($search_q) : null;
                         <div class="card shadow-sm">
                             <div class="card-body">
                                 <h5 class="card-title mb-3">
-                                    <img loading="lazy" decoding="async" src="kanji/pic/kanji.jpg" width="60" height="60" class="rounded-circle" alt="آموزش کانجی 漢字 با معنی فارسی">
+                                    <img loading="lazy" decoding="async" src="kanji/pic/kanji.webp" width="60" height="60" class="rounded-circle" alt="آموزش کانجی 漢字 با معنی فارسی">
                                     <span class="card-title-text">Kanji</span>
                                 </h5>
                                 <div class="card-text V rtl">
@@ -149,7 +149,7 @@ $search_results = $search_q !== '' ? jp_sr_search($search_q) : null;
                         <div class="card shadow-sm">
                             <div class="card-body">
                                 <h5 class="card-title mb-3">
-                                    <img loading="lazy" decoding="async" src="grammar/pic/grammar.jpg" width="60" height="60" class="rounded-circle" alt="آموزش گرامر زبان ژاپنی 文法">
+                                    <img loading="lazy" decoding="async" src="grammar/pic/grammar.webp" width="60" height="60" class="rounded-circle" alt="آموزش گرامر زبان ژاپنی 文法">
                                     <span class="card-title-text">Grammar</span>
                                 </h5>
                                 <div class="card-text V rtl">

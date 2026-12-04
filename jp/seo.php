@@ -121,7 +121,7 @@ function seo_head(array $o): void
         '@id'    => $home . '#organization',
         'name'   => 'MK70',
         'url'    => rtrim(seo_url(''), '/'),
-        'logo'   => seo_url('assets/images/logo.jpg'),
+        'logo'   => seo_url('assets/images/logo.webp'),
         'sameAs' => [
             'https://t.me/LearnKyokushin',
             'https://facebook.com/kmahdi70',

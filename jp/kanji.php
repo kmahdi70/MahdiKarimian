@@ -167,7 +167,7 @@ if (($_GET['chunk'] ?? '') === 'kanji') {
                         </div>
                         <div class="row justify-content-center">
                             <div class="col-12 col-md-6 text-center">
-                                <img loading="lazy" decoding="async" src="kanji/pic/kanji.jpg" class="figure-img img-fluid shadow rounded" alt="Kanji">
+                                <img loading="lazy" decoding="async" src="kanji/pic/kanji.webp" class="figure-img img-fluid shadow rounded" alt="Kanji">
                             </div>
                         </div>
                     </section>

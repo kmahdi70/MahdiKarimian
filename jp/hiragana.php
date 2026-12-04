@@ -59,32 +59,32 @@ include("hiragana/data.php");
                         </div>
                         <div class="simplelightbox-gallery row mb-3">
                             <div class="col-12 col-md-4 mb-3">
-                                <a href="hiragana/pic/hiragana1.jpg"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="hiragana/pic/hiragana1.jpg" alt="Hiragana"></a>
+                                <a href="hiragana/pic/hiragana1.webp"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="hiragana/pic/hiragana1.webp" alt="Hiragana"></a>
                             </div>
                             <div class="col-12 col-md-4 mb-3">
-                                <a href="hiragana/pic/hiragana2.jpg"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="hiragana/pic/hiragana2.jpg" alt="Hiragana"></a>
+                                <a href="hiragana/pic/hiragana2.webp"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="hiragana/pic/hiragana2.webp" alt="Hiragana"></a>
                             </div>
                             <div class="col-12 col-md-4 mb-3">
-                                <a href="hiragana/pic/hiragana3.jpg"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="hiragana/pic/hiragana3.jpg" alt="Hiragana"></a>
+                                <a href="hiragana/pic/hiragana3.webp"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="hiragana/pic/hiragana3.webp" alt="Hiragana"></a>
                             </div>
                             <div class="col-12 col-md-4 mb-3">
-                                <a href="hiragana/pic/hiragana4.png"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="hiragana/pic/hiragana4.png" alt="Hiragana"></a>
+                                <a href="hiragana/pic/hiragana4.webp"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="hiragana/pic/hiragana4.webp" alt="Hiragana"></a>
                             </div>
                             <div class="col-12 col-md-4 mb-3">
-                                <a href="hiragana/pic/hiragana5.jpg"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="hiragana/pic/hiragana5.jpg" alt="Hiragana"></a>
+                                <a href="hiragana/pic/hiragana5.webp"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="hiragana/pic/hiragana5.webp" alt="Hiragana"></a>
                             </div>
                             <div class="col-12 col-md-4 mb-3">
-                                <a href="hiragana/pic/hiragana6.jpg"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="hiragana/pic/hiragana6.jpg" alt="Hiragana"></a>
+                                <a href="hiragana/pic/hiragana6.webp"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="hiragana/pic/hiragana6.webp" alt="Hiragana"></a>
                             </div>
                             <div class="col-12 col-md-4 mb-3">
-                                <a href="hiragana/pic/hiragana8.jpg"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="hiragana/pic/hiragana8.jpg" alt="Hiragana"></a>
-                                <a href="hiragana/pic/gana.jpg"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="hiragana/pic/gana.jpg" alt="Hiragana"></a>
+                                <a href="hiragana/pic/hiragana8.webp"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="hiragana/pic/hiragana8.webp" alt="Hiragana"></a>
+                                <a href="hiragana/pic/gana.webp"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="hiragana/pic/gana.webp" alt="Hiragana"></a>
                             </div>
                             <div class="col-12 col-md-4 mb-3">
-                                <a href="hiragana/pic/hiragana7.jpg"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="hiragana/pic/hiragana7.jpg" alt="Hiragana"></a>
+                                <a href="hiragana/pic/hiragana7.webp"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="hiragana/pic/hiragana7.webp" alt="Hiragana"></a>
                             </div>
                             <div class="col-12 col-md-4 mb-3">
-                                <a href="hiragana/pic/katakana1.jpg"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="hiragana/pic/katakana1.jpg" alt="Hiragana"></a>
+                                <a href="hiragana/pic/katakana1.webp"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="hiragana/pic/katakana1.webp" alt="Hiragana"></a>
                             </div>
                         </div>
                     </section>
@@ -599,7 +599,7 @@ include("hiragana/data.php");
                                 </h4>
                                 <div class="row">
                                     <div class="col align-self-center mb-3">
-                                        <video preload="none" poster="hiragana/pic/poster.jpg" class="img-fluid w-100" controls>
+                                        <video preload="none" poster="hiragana/pic/poster.webp" class="img-fluid w-100" controls>
                                             <source src="hiragana/media/hiragana.mp4?v=2" type="video/mp4">
                                         </video>
                                     </div>
@@ -612,7 +612,7 @@ include("hiragana/data.php");
                                 </h4>
                                 <div class="row">
                                     <div class="col align-self-center mb-3">
-                                        <video preload="none" poster="hiragana/pic/poster1.jpg" class="img-fluid w-100" controls>
+                                        <video preload="none" poster="hiragana/pic/poster1.webp" class="img-fluid w-100" controls>
                                             <source src="hiragana/media/hiragana.webm" type="video/webm">
                                         </video>
                                     </div>
@@ -750,7 +750,7 @@ include("hiragana/data.php");
                             </table>
                         </div>
                         <div class="col-12 text-center">
-                            <img loading="lazy" decoding="async" src="hiragana/pic/vowels.jpg" class="img-thumbnail w-100" alt="vowels">
+                            <img loading="lazy" decoding="async" src="hiragana/pic/vowels.webp" class="img-thumbnail w-100" alt="vowels">
                         </div>
                     </header>
                     <section class="docs-section" id="item-2-1">
@@ -772,10 +772,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/a.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/a.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/a_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/a_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -798,10 +798,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/i.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/i.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/i_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/i_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -824,10 +824,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/u.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/u.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/u_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/u_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -850,10 +850,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/e.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/e.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/e_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/e_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -877,10 +877,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/o.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/o.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/o_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/o_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -1001,7 +1001,7 @@ include("hiragana/data.php");
                             </table>
                         </div>
                         <div class="col-12 text-center">
-                            <img loading="lazy" decoding="async" src="hiragana/pic/k_dakuten.jpg" class="img-thumbnail w-100" alt="k dakuten">
+                            <img loading="lazy" decoding="async" src="hiragana/pic/k_dakuten.webp" class="img-thumbnail w-100" alt="k dakuten">
                         </div>
                     </header>
                     <section class="docs-section" id="item-3-1">
@@ -1031,10 +1031,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/ka.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/ka.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/ka_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/ka_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                         <div class="row">
@@ -1044,7 +1044,7 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/ga.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/ga.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -1074,10 +1074,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/ki.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/ki.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/ki_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/ki_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                         <div class="row mb-3">
@@ -1087,7 +1087,7 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/gi.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/gi.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -1117,10 +1117,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/ku.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/ku.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/ku_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/ku_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                         <div class="row mb-3">
@@ -1130,7 +1130,7 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/gu.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/gu.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -1160,10 +1160,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/ke.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/ke.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/ke_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/ke_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                         <div class="row mb-3">
@@ -1173,7 +1173,7 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/ge.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/ge.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -1203,10 +1203,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/ko.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/ko.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/ko_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/ko_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                         <div class="row mb-3">
@@ -1216,7 +1216,7 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/go.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/go.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -1337,7 +1337,7 @@ include("hiragana/data.php");
                             </table>
                         </div>
                         <div class="col-12 text-center">
-                            <img loading="lazy" decoding="async" src="hiragana/pic/s_dakuten.jpg" class="img-thumbnail w-100" alt="s dakuten">
+                            <img loading="lazy" decoding="async" src="hiragana/pic/s_dakuten.webp" class="img-thumbnail w-100" alt="s dakuten">
                         </div>
                     </header>
                     <section class="docs-section" id="item-4-1">
@@ -1366,10 +1366,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/sa.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/sa.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/sa_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/sa_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                         <div class="row mb-3">
@@ -1379,7 +1379,7 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/ja.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/ja.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -1409,10 +1409,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/si.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/si.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/si_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/si_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                         <div class="row mb-3">
@@ -1422,7 +1422,7 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/ji.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/ji.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -1452,10 +1452,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/su.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/su.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/su_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/su_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                         <div class="row mb-3">
@@ -1465,7 +1465,7 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/ju.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/ju.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -1495,10 +1495,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/se.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/se.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/se_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/se_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                         <div class="row mb-3">
@@ -1508,7 +1508,7 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/je.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/je.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -1538,10 +1538,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/so.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/so.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/so_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/so_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                         <div class="row mb-3">
@@ -1551,7 +1551,7 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/jo.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/jo.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -1672,7 +1672,7 @@ include("hiragana/data.php");
                             </table>
                         </div>
                         <div class="col-12 text-center">
-                            <img loading="lazy" decoding="async" src="hiragana/pic/t_dakuten.jpg" class="img-thumbnail w-100" alt="t dakuten">
+                            <img loading="lazy" decoding="async" src="hiragana/pic/t_dakuten.webp" class="img-thumbnail w-100" alt="t dakuten">
                         </div>
                     </header>
                     <section class="docs-section" id="item-5-1">
@@ -1701,10 +1701,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/ta.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/ta.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/ta_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/ta_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                         <div class="row mb-3">
@@ -1714,7 +1714,7 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/da.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/da.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -1744,10 +1744,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/chi.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/chi.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/chi_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/chi_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                         <div class="row mb-3">
@@ -1757,7 +1757,7 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/dji.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/dji.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -1789,10 +1789,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/tsu.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/tsu.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/tsu_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/tsu_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                         <div class="row mb-3">
@@ -1802,7 +1802,7 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/dju.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/dju.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -1832,10 +1832,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/te.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/te.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/te_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/te_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                         <div class="row mb-3">
@@ -1845,7 +1845,7 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/de.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/de.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -1875,10 +1875,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/to.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/to.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/to_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/to_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                         <div class="row mb-3">
@@ -1888,7 +1888,7 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/do.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/do.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -1977,7 +1977,7 @@ include("hiragana/data.php");
                             </table>
                         </div>
                         <div class="col-12 text-center">
-                            <img loading="lazy" decoding="async" src="hiragana/pic/n_dakuten.jpg" class="img-thumbnail w-100" alt="n dakuten">
+                            <img loading="lazy" decoding="async" src="hiragana/pic/n_dakuten.webp" class="img-thumbnail w-100" alt="n dakuten">
                         </div>
                     </header>
                     <section class="docs-section" id="item-6-1">
@@ -1999,10 +1999,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/na.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/na.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/na_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/na_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -2025,10 +2025,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/ni.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/ni.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/ni_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/ni_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -2051,10 +2051,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/nu.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/nu.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/nu_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/nu_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -2077,10 +2077,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/ne.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/ne.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/ne_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/ne_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -2103,10 +2103,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/no.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/no.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/no_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/no_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -2259,7 +2259,7 @@ include("hiragana/data.php");
                             </table>
                         </div>
                         <div class="col-12 text-center">
-                            <img loading="lazy" decoding="async" src="hiragana/pic/h_dakuten.jpg" class="img-thumbnail w-100" alt="h dakuten">
+                            <img loading="lazy" decoding="async" src="hiragana/pic/h_dakuten.webp" class="img-thumbnail w-100" alt="h dakuten">
                         </div>
                     </header>
                     <section class="docs-section" id="item-7-1">
@@ -2295,10 +2295,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/ha.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/ha.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/ha_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/ha_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                         <div class="row mb-3">
@@ -2308,7 +2308,7 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/ba.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/ba.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                         <div class="row mb-3">
@@ -2318,7 +2318,7 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/pa.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/pa.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -2355,10 +2355,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/hi.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/hi.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/hi_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/hi_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                         <div class="row mb-3">
@@ -2368,7 +2368,7 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/bi.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/bi.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                         <div class="row mb-3">
@@ -2378,7 +2378,7 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/pi.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/pi.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -2415,10 +2415,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/hu.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/hu.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/hu_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/hu_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                         <div class="row mb-3">
@@ -2428,7 +2428,7 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/bu.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/bu.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                         <div class="row mb-3">
@@ -2438,7 +2438,7 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/pu.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/pu.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -2475,10 +2475,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/he.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/he.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/he_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/he_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                         <div class="row mb-3">
@@ -2488,7 +2488,7 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/be.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/be.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                         <div class="row mb-3">
@@ -2498,7 +2498,7 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/pe.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/pe.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -2535,20 +2535,20 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/ho.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/ho.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                         <div class="row mb-3">
                             <div class="col-6 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/ha-ho.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/ha-ho.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-6 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/ho1.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/ho1.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                         <div class="row mb-3">
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/ho_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/ho_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                         <div class="row mb-3">
@@ -2558,7 +2558,7 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/bo.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/bo.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                         <div class="row mb-3">
@@ -2568,7 +2568,7 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/po.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/po.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -2657,7 +2657,7 @@ include("hiragana/data.php");
                             </table>
                         </div>
                         <div class="col-12 text-center">
-                            <img loading="lazy" decoding="async" src="hiragana/pic/m_dakuten.jpg" class="img-thumbnail w-100" alt="m dakuten">
+                            <img loading="lazy" decoding="async" src="hiragana/pic/m_dakuten.webp" class="img-thumbnail w-100" alt="m dakuten">
                         </div>
                     </header>
                     <section class="docs-section" id="item-8-1">
@@ -2679,10 +2679,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/ma.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/ma.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/ma_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/ma_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -2705,10 +2705,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/mi.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/mi.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/mi_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/mi_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -2731,10 +2731,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/mu.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/mu.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/mu_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/mu_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -2757,10 +2757,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/me.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/me.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/me_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/me_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -2783,10 +2783,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/mo.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/mo.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/mo_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/mo_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -2875,7 +2875,7 @@ include("hiragana/data.php");
                             </table>
                         </div>
                         <div class="col-12 text-center">
-                            <img loading="lazy" decoding="async" src="hiragana/pic/r_dakuten.jpg" class="img-thumbnail w-100" alt="r dakuten">
+                            <img loading="lazy" decoding="async" src="hiragana/pic/r_dakuten.webp" class="img-thumbnail w-100" alt="r dakuten">
                         </div>
                     </header>
                     <section class="docs-section" id="item-9-1">
@@ -2897,10 +2897,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/ra.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/ra.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/ra_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/ra_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -2923,10 +2923,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/ri.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/ri.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/ri_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/ri_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -2949,10 +2949,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/ru.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/ru.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/ru_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/ru_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -2975,10 +2975,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/re.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/re.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/re_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/re_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -3001,10 +3001,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/ro.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/ro.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/ro_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/ro_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -3081,7 +3081,7 @@ include("hiragana/data.php");
                             </table>
                         </div>
                         <div class="col-12 text-center">
-                            <img loading="lazy" decoding="async" src="hiragana/pic/y_dakuten.jpg" class="img-thumbnail w-100" alt="y dakuten">
+                            <img loading="lazy" decoding="async" src="hiragana/pic/y_dakuten.webp" class="img-thumbnail w-100" alt="y dakuten">
                         </div>
                     </header>
                     <section class="docs-section" id="item-10-1">
@@ -3104,10 +3104,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/ya.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/ya.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/ya_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/ya_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -3131,10 +3131,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/yu.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/yu.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/yu_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/yu_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -3158,13 +3158,13 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/yo.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/yo.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/yo_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/yo_font.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/y_combinations.jpg" class="img-thumbnail w-100" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/y_combinations.webp" class="img-thumbnail w-100" alt="">
                             </div>
                         </div>
                     </section>
@@ -3241,7 +3241,7 @@ include("hiragana/data.php");
                             </table>
                         </div>
                         <div class="col-12 text-center">
-                            <img loading="lazy" decoding="async" src="hiragana/pic/w_dakuten.jpg" class="img-thumbnail w-100" alt="w dakuten">
+                            <img loading="lazy" decoding="async" src="hiragana/pic/w_dakuten.webp" class="img-thumbnail w-100" alt="w dakuten">
                         </div>
                     </header>
                     <section class="docs-section" id="item-11-1">
@@ -3263,13 +3263,13 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/wa.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/wa.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/wa_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/wa_font.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/similar.jpg" class="img-thumbnail w-100" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/similar.webp" class="img-thumbnail w-100" alt="">
                             </div>
                         </div>
                     </section>
@@ -3292,10 +3292,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/wo.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/wo.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/wo_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/wo_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -3318,10 +3318,10 @@ include("hiragana/data.php");
                                 </video>
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/n.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/n.webp" class="img-thumbnail" alt="">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="hiragana/pic/n_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="hiragana/pic/n_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>

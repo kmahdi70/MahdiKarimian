@@ -53,34 +53,34 @@ include("katakana/data.php");
                         </div>
                         <div class="simplelightbox-gallery row mb-3">
                             <div class="col-12 col-md-4 mb-3">
-                                <a href="katakana/pic/kata1.jpg"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="katakana/pic/kata1.jpg" alt="Katakana"></a>
+                                <a href="katakana/pic/kata1.webp"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="katakana/pic/kata1.webp" alt="Katakana"></a>
                             </div>
                             <div class="col-12 col-md-4 mb-3">
-                                <a href="katakana/pic/kata2.jpg"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="katakana/pic/kata2.jpg" alt="Katakana"></a>
+                                <a href="katakana/pic/kata2.webp"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="katakana/pic/kata2.webp" alt="Katakana"></a>
                             </div>
                             <div class="col-12 col-md-4 mb-3">
-                                <a href="katakana/pic/kata3.jpg"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="katakana/pic/kata3.jpg" alt="Katakana"></a>
+                                <a href="katakana/pic/kata3.webp"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="katakana/pic/kata3.webp" alt="Katakana"></a>
                             </div>
                             <div class="col-12 col-md-4 mb-3">
-                                <a href="katakana/pic/kata4.jpg"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="katakana/pic/kata4.jpg" alt="Katakana"></a>
+                                <a href="katakana/pic/kata4.webp"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="katakana/pic/kata4.webp" alt="Katakana"></a>
                             </div>
                             <div class="col-12 col-md-4 mb-3">
-                                <a href="katakana/pic/kata6.jpg"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="katakana/pic/kata6.jpg" alt="Katakana"></a>
+                                <a href="katakana/pic/kata6.webp"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="katakana/pic/kata6.webp" alt="Katakana"></a>
                             </div>
                             <div class="col-12 col-md-4 mb-3">
-                                <a href="katakana/pic/kata5.jpg"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="katakana/pic/kata5.jpg" alt="Katakana"></a>
+                                <a href="katakana/pic/kata5.webp"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="katakana/pic/kata5.webp" alt="Katakana"></a>
                             </div>
                             <div class="col-12 col-md-4 mb-3">
-                                <a href="katakana/pic/kata7.jpg"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="katakana/pic/kata7.jpg" alt="Katakana"></a>
+                                <a href="katakana/pic/kata7.webp"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="katakana/pic/kata7.webp" alt="Katakana"></a>
                             </div>
                             <div class="col-12 col-md-4 mb-3">
-                                <a href="katakana/pic/kata8.jpg"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="katakana/pic/kata8.jpg" alt="Katakana"></a>
+                                <a href="katakana/pic/kata8.webp"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="katakana/pic/kata8.webp" alt="Katakana"></a>
                             </div>
                             <div class="col-12 col-md-4 mb-3">
-                                <a href="katakana/pic/kata9.jpg"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="katakana/pic/kata9.jpg" alt="Katakana"></a>
+                                <a href="katakana/pic/kata9.webp"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="katakana/pic/kata9.webp" alt="Katakana"></a>
                             </div>
                             <div class="col-12">
-                                <a href="katakana/pic/kata_sounds.png"><img loading="lazy" class="figure-img img-fluid shadow rounded w-100" src="katakana/pic/kata_sounds.png" alt="Katakana"></a>
+                                <a href="katakana/pic/kata_sounds.webp"><img loading="lazy" class="figure-img img-fluid shadow rounded w-100" src="katakana/pic/kata_sounds.webp" alt="Katakana"></a>
                             </div>
                         </div>
                     </section>
@@ -595,7 +595,7 @@ include("katakana/data.php");
                                 </h4>
                                 <div class="row">
                                     <div class="col align-self-center mb-3">
-                                        <video preload="none" poster="katakana/pic/poster.jpg" class="img-fluid w-100" controls>
+                                        <video preload="none" poster="katakana/pic/poster.webp" class="img-fluid w-100" controls>
                                             <source src="katakana/media/katakana_write.mp4" type="video/mp4">
                                         </video>
                                     </div>
@@ -608,7 +608,7 @@ include("katakana/data.php");
                                 </h4>
                                 <div class="row">
                                     <div class="col align-self-center mb-3">
-                                        <video preload="none" poster="katakana/pic/poster1.jpg" class="img-fluid w-100" controls>
+                                        <video preload="none" poster="katakana/pic/poster1.webp" class="img-fluid w-100" controls>
                                             <source src="katakana/media/katakana.mp4" type="video/mp4">
                                         </video>
                                     </div>
@@ -754,10 +754,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ア.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ア.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/a_font.jpg" class="img-thumbnail" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/a_font.webp" class="img-thumbnail" alt="katakana">
                             </div>
                         </div>
                     </section>
@@ -774,10 +774,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/イ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/イ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/i_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="katakana/pic/i_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -795,10 +795,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ウ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ウ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/u_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="katakana/pic/u_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -815,10 +815,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/エ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/エ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/e_font.jpg" class="img-thumbnail" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/e_font.webp" class="img-thumbnail" alt="katakana">
                             </div>
                         </div>
                     </section>
@@ -836,10 +836,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/オ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/オ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/o_font.jpg" class="img-thumbnail" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/o_font.webp" class="img-thumbnail" alt="katakana">
                             </div>
                         </div>
                     </section>
@@ -977,10 +977,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/カ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/カ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/ka_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="katakana/pic/ka_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -1004,10 +1004,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/キ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/キ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/ki_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="katakana/pic/ki_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -1031,10 +1031,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ク.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ク.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/ku_font.jpg" class="img-thumbnail" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/ku_font.webp" class="img-thumbnail" alt="katakana">
                             </div>
                         </div>
                     </section>
@@ -1058,10 +1058,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ケ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ケ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/ke_font.jpg" class="img-thumbnail" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/ke_font.webp" class="img-thumbnail" alt="katakana">
                             </div>
                         </div>
                     </section>
@@ -1085,10 +1085,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/コ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/コ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/ko_font.jpg" class="img-thumbnail" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/ko_font.webp" class="img-thumbnail" alt="katakana">
                             </div>
                         </div>
                     </section>
@@ -1225,10 +1225,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/サ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/サ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/sa_font.jpg" class="img-thumbnail" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/sa_font.webp" class="img-thumbnail" alt="katakana">
                             </div>
                         </div>
                     </section>
@@ -1252,10 +1252,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/シ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/シ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/si_font.jpg" class="img-thumbnail" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/si_font.webp" class="img-thumbnail" alt="katakana">
                             </div>
                         </div>
                     </section>
@@ -1280,10 +1280,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ス.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ス.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/su_font.jpg" class="img-thumbnail" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/su_font.webp" class="img-thumbnail" alt="katakana">
                             </div>
                         </div>
                     </section>
@@ -1307,10 +1307,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/セ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/セ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/se_font.jpg" class="img-thumbnail" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/se_font.webp" class="img-thumbnail" alt="katakana">
                             </div>
                         </div>
                     </section>
@@ -1334,10 +1334,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ソ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ソ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/so_font.jpg" class="img-thumbnail" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/so_font.webp" class="img-thumbnail" alt="katakana">
                             </div>
                         </div>
                     </section>
@@ -1474,10 +1474,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/タ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/タ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/ta_font.jpg" class="img-thumbnail" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/ta_font.webp" class="img-thumbnail" alt="katakana">
                             </div>
                         </div>
                     </section>
@@ -1501,10 +1501,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/チ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/チ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/chi_font.jpg" class="img-thumbnail" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/chi_font.webp" class="img-thumbnail" alt="katakana">
                             </div>
                         </div>
                     </section>
@@ -1528,13 +1528,13 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ツ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ツ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/pic/tsu-shi.jpg" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/tsu-shi.webp" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/tsu_font.jpg" class="img-thumbnail" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/tsu_font.webp" class="img-thumbnail" alt="katakana">
                             </div>
                         </div>
                     </section>
@@ -1558,10 +1558,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/テ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/テ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/te_font.jpg" class="img-thumbnail" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/te_font.webp" class="img-thumbnail" alt="katakana">
                             </div>
                         </div>
                     </section>
@@ -1585,10 +1585,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ト.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ト.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/to_font.jpg" class="img-thumbnail" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/to_font.webp" class="img-thumbnail" alt="katakana">
                             </div>
                         </div>
                     </section>
@@ -1686,10 +1686,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ナ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ナ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/na_font.jpg" class="img-thumbnail" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/na_font.webp" class="img-thumbnail" alt="katakana">
                             </div>
                         </div>
                     </section>
@@ -1706,10 +1706,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ニ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ニ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/ni_font.jpg" class="img-thumbnail" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/ni_font.webp" class="img-thumbnail" alt="katakana">
                             </div>
                         </div>
                     </section>
@@ -1726,10 +1726,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ヌ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ヌ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/nu_font.jpg" class="img-thumbnail" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/nu_font.webp" class="img-thumbnail" alt="katakana">
                             </div>
                         </div>
                     </section>
@@ -1746,10 +1746,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ネ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ネ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/ne_font.jpg" class="img-thumbnail" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/ne_font.webp" class="img-thumbnail" alt="katakana">
                             </div>
                         </div>
                     </section>
@@ -1766,10 +1766,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ノ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ノ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/no_font.jpg" class="img-thumbnail" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/no_font.webp" class="img-thumbnail" alt="katakana">
                             </div>
                         </div>
                     </section>
@@ -1945,10 +1945,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ハ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ハ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/ha_font.jpg" class="img-thumbnail" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/ha_font.webp" class="img-thumbnail" alt="katakana">
                             </div>
                         </div>
                     </section>
@@ -1979,10 +1979,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ヒ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ヒ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/hi_font.jpg" class="img-thumbnail" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/hi_font.webp" class="img-thumbnail" alt="katakana">
                             </div>
                         </div>
                     </section>
@@ -2013,10 +2013,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/フ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/フ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/hu_font.jpg" class="img-thumbnail" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/hu_font.webp" class="img-thumbnail" alt="katakana">
                             </div>
                         </div>
                     </section>
@@ -2048,10 +2048,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ヘ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ヘ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/he_font.jpg" class="img-thumbnail" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/he_font.webp" class="img-thumbnail" alt="katakana">
                             </div>
                         </div>
                     </section>
@@ -2082,10 +2082,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ホ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ホ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/ho_font.jpg" class="img-thumbnail" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/ho_font.webp" class="img-thumbnail" alt="katakana">
                             </div>
                         </div>
                     </section>
@@ -2183,10 +2183,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/マ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/マ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/ma_font.jpg" class="img-thumbnail" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/ma_font.webp" class="img-thumbnail" alt="katakana">
                             </div>
                         </div>
                     </section>
@@ -2203,10 +2203,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ミ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ミ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/mi_font.jpg" class="img-thumbnail" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/mi_font.webp" class="img-thumbnail" alt="katakana">
                             </div>
                         </div>
                     </section>
@@ -2223,10 +2223,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ム.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ム.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/mu_font.jpg" class="img-thumbnail" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/mu_font.webp" class="img-thumbnail" alt="katakana">
                             </div>
                         </div>
                     </section>
@@ -2243,10 +2243,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/メ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/メ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/me_font.jpg" class="img-thumbnail" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/me_font.webp" class="img-thumbnail" alt="katakana">
                             </div>
                         </div>
                     </section>
@@ -2263,10 +2263,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/モ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/モ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/mo_font.jpg" class="img-thumbnail" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/mo_font.webp" class="img-thumbnail" alt="katakana">
                             </div>
                         </div>
                     </section>
@@ -2364,10 +2364,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ラ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ラ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/ra_font.jpg" class="img-thumbnail" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/ra_font.webp" class="img-thumbnail" alt="katakana">
                             </div>
                         </div>
                     </section>
@@ -2385,10 +2385,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/リ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/リ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/ri_font.jpg" class="img-thumbnail" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/ri_font.webp" class="img-thumbnail" alt="katakana">
                             </div>
                         </div>
                     </section>
@@ -2405,10 +2405,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ル.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ル.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/ru_font.jpg" class="img-thumbnail" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/ru_font.webp" class="img-thumbnail" alt="katakana">
                             </div>
                         </div>
                     </section>
@@ -2425,10 +2425,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/レ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/レ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/re_font.jpg" class="img-thumbnail" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/re_font.webp" class="img-thumbnail" alt="katakana">
                             </div>
                         </div>
                     </section>
@@ -2445,10 +2445,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ロ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ロ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/ro_font.jpg" class="img-thumbnail" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/ro_font.webp" class="img-thumbnail" alt="katakana">
                             </div>
                         </div>
                     </section>
@@ -2535,10 +2535,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ヤ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ヤ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/ya_font.jpg" class="img-thumbnail" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/ya_font.webp" class="img-thumbnail" alt="katakana">
                             </div>
                         </div>
                     </section>
@@ -2556,10 +2556,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ユ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ユ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/yu_font.jpg" class="img-thumbnail" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/yu_font.webp" class="img-thumbnail" alt="katakana">
                             </div>
                         </div>
                     </section>
@@ -2577,13 +2577,13 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ヨ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ヨ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/yo_font.jpg" class="img-thumbnail" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/yo_font.webp" class="img-thumbnail" alt="katakana">
                             </div>
                             <div class="col-12 pl-0 mt-3">
-                                <img loading="lazy" decoding="async" src="katakana/pic/y.jpg" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/y.webp" class="img-thumbnail w-100" alt="katakana">
                             </div>
                         </div>
                     </section>
@@ -2669,10 +2669,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ワ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ワ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/wa_font.jpg" class="img-thumbnail" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/wa_font.webp" class="img-thumbnail" alt="katakana">
                             </div>
                         </div>
                     </section>
@@ -2689,10 +2689,10 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ヲ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ヲ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/wo_font.jpg" class="img-thumbnail" alt="">
+                                <img loading="lazy" decoding="async" src="katakana/pic/wo_font.webp" class="img-thumbnail" alt="">
                             </div>
                         </div>
                     </section>
@@ -2710,13 +2710,13 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ン.gif?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ン.webp?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-7 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/pic/dakuten.jpg" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/dakuten.webp" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
-                                <img loading="lazy" decoding="async" src="katakana/pic/n_font.jpg" class="img-thumbnail" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/pic/n_font.webp" class="img-thumbnail" alt="katakana">
                             </div>
                         </div>
                     </section>

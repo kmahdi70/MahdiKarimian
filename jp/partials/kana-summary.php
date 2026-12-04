@@ -62,11 +62,11 @@ function jp_kana_summary(string $key): string
 <?php list($glyph, $label) = $item; ?>
                                 <li>
 <?php if ($column['link']) : ?>
-                                    <a href="javascript:void(0)" data-bs-toggle="modal" data-bs-target="#Video" onclick="Play('<?= $romaji ?>')"><img loading="lazy" decoding="async" src="<?= $media ?>/site/<?= $romaji ?>.png?v=2" alt="<?= jp_h($glyph) ?>"></a>
+                                    <a href="javascript:void(0)" data-bs-toggle="modal" data-bs-target="#Video" onclick="Play('<?= $romaji ?>')"><img loading="lazy" decoding="async" src="<?= $media ?>/site/<?= $romaji ?>.webp?v=2" alt="<?= jp_h($glyph) ?>"></a>
 <?php else : ?>
-                                    <span><img loading="lazy" decoding="async" src="<?= $media ?>/site/<?= $romaji ?>.png?v=2" alt="<?= jp_h($glyph) ?>"></span>
+                                    <span><img loading="lazy" decoding="async" src="<?= $media ?>/site/<?= $romaji ?>.webp?v=2" alt="<?= jp_h($glyph) ?>"></span>
 <?php endif; ?>
-                                    <button class="PlayBtn"><img loading="lazy" decoding="async" src="<?= $media ?>/pic/icon_sounds.png" alt=""><?= jp_h($label) ?></button>
+                                    <button class="PlayBtn"><img loading="lazy" decoding="async" src="<?= $media ?>/pic/icon_sounds.webp" alt=""><?= jp_h($label) ?></button>
                                     <audio preload="none">
                                         <source src="<?= $media ?>/site/<?= $romaji ?>.mp3?v=2" type="audio/mp3">
                                     </audio>
