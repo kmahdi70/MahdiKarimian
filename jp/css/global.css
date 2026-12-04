@@ -573,3 +573,10 @@ video[data-src]:hover {
 .kata-noaudio {
     color: #adb4c0;
 }
+
+/* لنگرهای بخش‌ها با هدر ثابت هم‌تراز بمانند، حتی وقتی مرورگر مستقیم به لنگر می‌پرد */
+.docs-article [id^="item-"],
+.docs-article [id^="section-"],
+.docs-article [id^="part-"] {
+    scroll-margin-top: 69px;
+}

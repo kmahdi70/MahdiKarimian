@@ -74,7 +74,26 @@ function scrollToSection(element) {
     var frames = 0;
     var maxFrames = 400;
     var passes = 0;
-    var maxPasses = 6;
+    var maxPasses = 12;
+    /* اگر تا این زمان بخش جابه‌جا شود، دوباره تا خودش می‌رویم */
+    var deadline = performance.now() + 3000;
+    var interrupted = false;
+
+    /* اسکرول خودکار با کوچک‌ترین حرکت کاربر کنار می‌رود */
+    function stopOnUserInput() {
+        interrupted = true;
+        releaseInput();
+    }
+
+    function releaseInput() {
+        window.removeEventListener('wheel', stopOnUserInput);
+        window.removeEventListener('touchstart', stopOnUserInput);
+        window.removeEventListener('keydown', stopOnUserInput);
+    }
+
+    window.addEventListener('wheel', stopOnUserInput, { passive: true });
+    window.addEventListener('touchstart', stopOnUserInput, { passive: true });
+    window.addEventListener('keydown', stopOnUserInput);
 
     function maxScroll() {
         return Math.max(0, root.scrollHeight - window.innerHeight);
@@ -87,6 +106,7 @@ function scrollToSection(element) {
 
     function finish() {
         root.style.scrollBehavior = previousBehavior;
+        releaseInput();
     }
 
     function snap() {
@@ -125,14 +145,19 @@ function scrollToSection(element) {
        (ردیف‌های تازه بالای آن اضافه شده باشند) یک دور دیگر تا خودش می‌رویم. */
     function settle() {
         window.setTimeout(function () {
-            if (Math.abs(destination() - window.pageYOffset) > 2 && passes < maxPasses) {
+            if (interrupted) {
+                finish();
+                return;
+            }
+            if (Math.abs(destination() - window.pageYOffset) > 2 &&
+                passes < maxPasses && performance.now() < deadline) {
                 passes++;
                 frames = 0;
                 window.requestAnimationFrame(step);
                 return;
             }
             finish();
-        }, 350);
+        }, 250);
     }
 
     function step() {
@@ -157,13 +182,16 @@ document.querySelectorAll('#docs-sidebar a[href^="#"]').forEach((sidebarLink) =>
 
 	sidebarLink.addEventListener('click', (e) => {
 
-		e.preventDefault();
-
 		var target = (sidebarLink.getAttribute("href") || '').replace('#', '');
 		if (!target) return;
 
 		var section = document.getElementById(target);
-		if (!section) return;
+		if (!section) {
+			/* این صفحه چنین بخشی ندارد؛ بگذار مرورگر خودش پرش لنگر را انجام دهد */
+			return;
+		}
+
+		e.preventDefault();
 
         scrollToSection(section);
 
@@ -193,13 +221,13 @@ var spy = new Gumshoe('#docs-nav a', {
 
 var lightbox = new SimpleLightbox('.simplelightbox-gallery a', {/* options */});
 
-
-
-
-
-
-
-
-
-
-
+/* اگر صفحه با لنگر باز شود، مرورگر پیش از ساخته‌شدن ردیف‌ها و تصویرها می‌پرد؛
+   پس از load یک بار دقیق‌تر می‌رویم تا مقصد درست زیر هدر بایستد. */
+window.addEventListener('load', function () {
+    var id = (window.location.hash || '').replace('#', '');
+    if (!id) return;
+    var element = document.getElementById(id);
+    if (element) {
+        scrollToSection(element);
+    }
+});
