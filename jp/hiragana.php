@@ -59,32 +59,32 @@ include("hiragana/data.php");
                         </div>
                         <div class="simplelightbox-gallery row mb-3">
                             <div class="col-12 col-md-4 mb-3">
-                                <a href="hiragana/pic/hiragana1.webp"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="hiragana/pic/hiragana1.webp" alt="Hiragana"></a>
+                                <a href="hiragana/pic/hiragana1.webp"><img loading="lazy" decoding="async" class="figure-img img-fluid shadow rounded" src="hiragana/pic/hiragana1.webp" alt="Hiragana"></a>
                             </div>
                             <div class="col-12 col-md-4 mb-3">
-                                <a href="hiragana/pic/hiragana2.webp"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="hiragana/pic/hiragana2.webp" alt="Hiragana"></a>
+                                <a href="hiragana/pic/hiragana2.webp"><img loading="lazy" decoding="async" class="figure-img img-fluid shadow rounded" src="hiragana/pic/hiragana2.webp" alt="Hiragana"></a>
                             </div>
                             <div class="col-12 col-md-4 mb-3">
-                                <a href="hiragana/pic/hiragana3.webp"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="hiragana/pic/hiragana3.webp" alt="Hiragana"></a>
+                                <a href="hiragana/pic/hiragana3.webp"><img loading="lazy" decoding="async" class="figure-img img-fluid shadow rounded" src="hiragana/pic/hiragana3.webp" alt="Hiragana"></a>
                             </div>
                             <div class="col-12 col-md-4 mb-3">
-                                <a href="hiragana/pic/hiragana4.webp"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="hiragana/pic/hiragana4.webp" alt="Hiragana"></a>
+                                <a href="hiragana/pic/hiragana4.webp"><img loading="lazy" decoding="async" class="figure-img img-fluid shadow rounded" src="hiragana/pic/hiragana4.webp" alt="Hiragana"></a>
                             </div>
                             <div class="col-12 col-md-4 mb-3">
-                                <a href="hiragana/pic/hiragana5.webp"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="hiragana/pic/hiragana5.webp" alt="Hiragana"></a>
+                                <a href="hiragana/pic/hiragana5.webp"><img loading="lazy" decoding="async" class="figure-img img-fluid shadow rounded" src="hiragana/pic/hiragana5.webp" alt="Hiragana"></a>
                             </div>
                             <div class="col-12 col-md-4 mb-3">
-                                <a href="hiragana/pic/hiragana6.webp"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="hiragana/pic/hiragana6.webp" alt="Hiragana"></a>
+                                <a href="hiragana/pic/hiragana6.webp"><img loading="lazy" decoding="async" class="figure-img img-fluid shadow rounded" src="hiragana/pic/hiragana6.webp" alt="Hiragana"></a>
                             </div>
                             <div class="col-12 col-md-4 mb-3">
-                                <a href="hiragana/pic/hiragana8.webp"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="hiragana/pic/hiragana8.webp" alt="Hiragana"></a>
-                                <a href="hiragana/pic/gana.webp"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="hiragana/pic/gana.webp" alt="Hiragana"></a>
+                                <a href="hiragana/pic/hiragana8.webp"><img loading="lazy" decoding="async" class="figure-img img-fluid shadow rounded" src="hiragana/pic/hiragana8.webp" alt="Hiragana"></a>
+                                <a href="hiragana/pic/gana.webp"><img loading="lazy" decoding="async" class="figure-img img-fluid shadow rounded" src="hiragana/pic/gana.webp" alt="Hiragana"></a>
                             </div>
                             <div class="col-12 col-md-4 mb-3">
-                                <a href="hiragana/pic/hiragana7.webp"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="hiragana/pic/hiragana7.webp" alt="Hiragana"></a>
+                                <a href="hiragana/pic/hiragana7.webp"><img loading="lazy" decoding="async" class="figure-img img-fluid shadow rounded" src="hiragana/pic/hiragana7.webp" alt="Hiragana"></a>
                             </div>
                             <div class="col-12 col-md-4 mb-3">
-                                <a href="hiragana/pic/katakana1.webp"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="hiragana/pic/katakana1.webp" alt="Hiragana"></a>
+                                <a href="hiragana/pic/katakana1.webp"><img loading="lazy" decoding="async" class="figure-img img-fluid shadow rounded" src="hiragana/pic/katakana1.webp" alt="Hiragana"></a>
                             </div>
                         </div>
                     </section>

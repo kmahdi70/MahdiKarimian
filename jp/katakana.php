@@ -53,34 +53,34 @@ include("katakana/data.php");
                         </div>
                         <div class="simplelightbox-gallery row mb-3">
                             <div class="col-12 col-md-4 mb-3">
-                                <a href="katakana/pic/kata1.webp"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="katakana/pic/kata1.webp" alt="Katakana"></a>
+                                <a href="katakana/pic/kata1.webp"><img loading="lazy" decoding="async" class="figure-img img-fluid shadow rounded" src="katakana/pic/kata1.webp" alt="Katakana"></a>
                             </div>
                             <div class="col-12 col-md-4 mb-3">
-                                <a href="katakana/pic/kata2.webp"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="katakana/pic/kata2.webp" alt="Katakana"></a>
+                                <a href="katakana/pic/kata2.webp"><img loading="lazy" decoding="async" class="figure-img img-fluid shadow rounded" src="katakana/pic/kata2.webp" alt="Katakana"></a>
                             </div>
                             <div class="col-12 col-md-4 mb-3">
-                                <a href="katakana/pic/kata3.webp"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="katakana/pic/kata3.webp" alt="Katakana"></a>
+                                <a href="katakana/pic/kata3.webp"><img loading="lazy" decoding="async" class="figure-img img-fluid shadow rounded" src="katakana/pic/kata3.webp" alt="Katakana"></a>
                             </div>
                             <div class="col-12 col-md-4 mb-3">
-                                <a href="katakana/pic/kata4.webp"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="katakana/pic/kata4.webp" alt="Katakana"></a>
+                                <a href="katakana/pic/kata4.webp"><img loading="lazy" decoding="async" class="figure-img img-fluid shadow rounded" src="katakana/pic/kata4.webp" alt="Katakana"></a>
                             </div>
                             <div class="col-12 col-md-4 mb-3">
-                                <a href="katakana/pic/kata6.webp"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="katakana/pic/kata6.webp" alt="Katakana"></a>
+                                <a href="katakana/pic/kata6.webp"><img loading="lazy" decoding="async" class="figure-img img-fluid shadow rounded" src="katakana/pic/kata6.webp" alt="Katakana"></a>
                             </div>
                             <div class="col-12 col-md-4 mb-3">
-                                <a href="katakana/pic/kata5.webp"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="katakana/pic/kata5.webp" alt="Katakana"></a>
+                                <a href="katakana/pic/kata5.webp"><img loading="lazy" decoding="async" class="figure-img img-fluid shadow rounded" src="katakana/pic/kata5.webp" alt="Katakana"></a>
                             </div>
                             <div class="col-12 col-md-4 mb-3">
-                                <a href="katakana/pic/kata7.webp"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="katakana/pic/kata7.webp" alt="Katakana"></a>
+                                <a href="katakana/pic/kata7.webp"><img loading="lazy" decoding="async" class="figure-img img-fluid shadow rounded" src="katakana/pic/kata7.webp" alt="Katakana"></a>
                             </div>
                             <div class="col-12 col-md-4 mb-3">
-                                <a href="katakana/pic/kata8.webp"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="katakana/pic/kata8.webp" alt="Katakana"></a>
+                                <a href="katakana/pic/kata8.webp"><img loading="lazy" decoding="async" class="figure-img img-fluid shadow rounded" src="katakana/pic/kata8.webp" alt="Katakana"></a>
                             </div>
                             <div class="col-12 col-md-4 mb-3">
-                                <a href="katakana/pic/kata9.webp"><img loading="lazy" class="figure-img img-fluid shadow rounded" src="katakana/pic/kata9.webp" alt="Katakana"></a>
+                                <a href="katakana/pic/kata9.webp"><img loading="lazy" decoding="async" class="figure-img img-fluid shadow rounded" src="katakana/pic/kata9.webp" alt="Katakana"></a>
                             </div>
                             <div class="col-12">
-                                <a href="katakana/pic/kata_sounds.webp"><img loading="lazy" class="figure-img img-fluid shadow rounded w-100" src="katakana/pic/kata_sounds.webp" alt="Katakana"></a>
+                                <a href="katakana/pic/kata_sounds.webp"><img loading="lazy" decoding="async" class="figure-img img-fluid shadow rounded w-100" src="katakana/pic/kata_sounds.webp" alt="Katakana"></a>
                             </div>
                         </div>
                     </section>
