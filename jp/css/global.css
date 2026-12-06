@@ -575,24 +575,47 @@ video[data-src]:hover {
     scroll-margin-top: 69px;
 }
 
+/* هدر: خودِ کادر سفید ۶۹px ردیف flex است و همهٔ آیتم‌ها (لوگو، همبرگری، دکمهٔ
+   بازگشت، کمبوی زبان) را وسط می‌گذارد؛ پس هیچ padding-top یا top مخصوص
+   بریک‌پوینت لازم نیست و در هر عرض/زوم/اندازهٔ فونت درست می‌ماند. */
+.docs-branding .container-fluid {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    /* همان ارتفاع ثابت هدر (body: padding-top:69px) */
+    min-height: 69px;
+}
+
+.docs-branding .docs-top-utilities {
+    gap: 5px;
+    /* ۴px قالب ردیف را از مرکز بالا می‌برد */
+    padding-top: 0;
+    flex: 0 0 auto;
+}
+
 /* دکمهٔ بازگشت دقیقاً ۵ پیکسل کنار کمبوی زبان، در همهٔ صفحه‌ها */
 .docs-branding .top-search-box {
     width: auto;
 }
 
-.docs-branding .docs-top-utilities {
-    gap: 5px;
+/* لوگو کل ارتفاع هدر را می‌گیرد و محتوایش را وسط‌چین می‌کند؛ پس نه transform
+   لازم است و نه به ارتفاع ردیف (که با اندازهٔ دکمه‌ها عوض می‌شود) وابسته است */
+.docs-branding .docs-logo-wrapper {
+    top: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
 }
 
-/* تا عرض ۱۲۰۰px (هرجا منوی همبرگری دیده می‌شود) ردیف هدر و منو روی یک خط */
-@media (max-width: 1199.98px) {
-    .docs-branding .docs-top-utilities {
-        padding-top: 5px;
-    }
+/* آیکون و متن لوگو هم در یک خط وسط‌چین شوند، نه روی خط پایه */
+.docs-branding .site-logo .navbar-brand {
+    display: flex;
+    align-items: center;
+}
 
-    .docs-branding .docs-sidebar-toggler {
-        top: 4px;
-    }
+/* منو آیتم همان ردیف است؛ فقط top قالب غیرفعال می‌شود */
+.docs-branding .docs-sidebar-toggler {
+    position: static;
 }
 
 /* موبایل: لوگو کمی جمع‌وجورتر می‌شود تا دکمهٔ بازگشت کنار کمبوی زبان جا شود */
@@ -600,23 +623,7 @@ video[data-src]:hover {
     .docs-branding .top-search-box .btn {
         padding: 0.25rem 0.55rem;
         font-size: 0.78rem;
-        line-height: 1.5;
         white-space: nowrap;
-    }
-
-    .docs-branding .docs-top-utilities {
-        /* ردیف دکمه و کمبوی زبان در وسط ارتفاع هدر بنشیند */
-        padding-top: 12px;
-    }
-
-    /* لوگو هم‌تراز همان خط شود */
-    .docs-branding .docs-logo-wrapper {
-        top: 0.3rem;
-    }
-
-    /* منوی همبرگری هم‌تراز مرکز کمبوی زبان */
-    .docs-branding .docs-sidebar-toggler {
-        top: 7px;
     }
 
     .docs-branding .logo-icon {
