@@ -129,11 +129,7 @@ function podcast_fa_num($value)
                             <ul class="conv-list">
                                 <li>
                                     <button class="conv-audio" type="button" onclick="Speak(this)" title="پخش تلفظ" aria-label="پخش تلفظ جمله">
-                                        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                                            <polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon>
-                                            <path d="M17 8.5a5 5 0 0 1 0 7"></path>
-                                            <path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path>
-                                        </svg>
+                                        <i class="fas fa-volume-high" aria-hidden="true"></i>
                                     </button>
                                     <span class="conv-jp">すみません、駅はどこですか。</span>
                                     <span class="conv-romaji">sumimasen, eki wa doko desu ka.</span>
@@ -185,10 +181,7 @@ function podcast_fa_num($value)
                         <h2 class="section-heading V rtl">جستجو در کل جملات صفحه</h2>
                         <div class="conv-tools conv-tools-all">
                             <div class="conv-search">
-                                <svg class="conv-search-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                                    <circle cx="11" cy="11" r="7"></circle>
-                                    <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
-                                </svg>
+                                <i class="conv-search-icon fas fa-magnifying-glass" aria-hidden="true"></i>
                                 <input type="text" id="convFilterAll" class="form-control conv-filter conv-filter-all" placeholder="عبارت را بنویسید (ژاپنی، روماجی یا معنی)..." oninput="FilterAllSentences(this)" aria-label="جستجو در کل جملات صفحه">
                             </div>
                             <span id="convCountAll" class="conv-count"><?= $podcast_total ?> / <?= $podcast_total ?></span>
@@ -205,10 +198,7 @@ function podcast_fa_num($value)
                             <p class="text-justify"><?= $sec['desc'] ?></p>
                             <div class="conv-tools">
                                 <div class="conv-search">
-                                    <svg class="conv-search-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                                        <circle cx="11" cy="11" r="7"></circle>
-                                        <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
-                                    </svg>
+                                    <i class="conv-search-icon fas fa-magnifying-glass" aria-hidden="true"></i>
                                     <input type="text" id="convFilter-<?= $pi ?>" class="form-control conv-filter" placeholder="جست‌وجو در این بخش (ژاپنی، روماجی یا معنی)..." oninput="FilterSentences(this, 'convList-<?= $pi ?>', 'convCount-<?= $pi ?>')">
                                 </div>
                                 <span id="convCount-<?= $pi ?>" class="conv-count"><?= $n ?> / <?= $n ?></span>
@@ -217,11 +207,7 @@ function podcast_fa_num($value)
                                 <?php foreach ($sec['items'] as $item): ?>
                                     <li data-ja="<?= htmlspecialchars($item[0], ENT_QUOTES, 'UTF-8') ?>">
                                         <button class="conv-audio" type="button" onclick="Speak(this)" title="پخش تلفظ" aria-label="پخش تلفظ جمله">
-                                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                                                <polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon>
-                                                <path d="M17 8.5a5 5 0 0 1 0 7"></path>
-                                                <path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path>
-                                            </svg>
+                                            <i class="fas fa-volume-high" aria-hidden="true"></i>
                                         </button>
                                         <span class="conv-jp CP" onclick="Copy(this)"><?= htmlspecialchars($item[0], ENT_QUOTES, 'UTF-8') ?></span>
                                         <span class="conv-romaji"><?= htmlspecialchars($item[1], ENT_QUOTES, 'UTF-8') ?></span>
@@ -245,7 +231,7 @@ function podcast_fa_num($value)
     <script src="assets/plugins/gumshoe/gumshoe.polyfills.min.js"></script>
     <script src="assets/js/docs.js?20261204a"></script>
     <script src="js/functions.js"></script>
-    <script src="js/search-clear.js?20261130a"></script>
+    <script src="js/search-clear.js?20261206a"></script>
     <script>
         /* فیلتر سطرهای یک فهرست؛ تعداد سطرهای مانده را برمی‌گرداند */
         function FilterRows(rows, q) {

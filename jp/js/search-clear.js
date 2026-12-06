@@ -64,10 +64,7 @@
         btn.className = 'search-clear';
         btn.setAttribute('aria-label', label());
         btn.title = btn.getAttribute('aria-label');
-        btn.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">' +
-            '<line x1="6" y1="6" x2="18" y2="18"></line>' +
-            '<line x1="18" y1="6" x2="6" y2="18"></line>' +
-            '</svg>';
+        btn.innerHTML = '<i class="fas fa-xmark" aria-hidden="true"></i>';
         host.appendChild(btn);
 
         var record = {

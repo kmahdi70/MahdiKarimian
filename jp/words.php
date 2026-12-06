@@ -21,7 +21,7 @@ function jp_word_rows(array $words): string
         $spoken = $w[0] !== '' ? $w[0] : $w[1];
         $out .= '<li><button type="button" class="word-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="SpeakJa(this, '
             . htmlspecialchars(json_encode($spoken, JSON_UNESCAPED_UNICODE), ENT_QUOTES) . ')">'
-            . '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button>'
+            . '<i class="fas fa-volume-high" aria-hidden="true"></i></button>'
             . '<span class="jp" onclick="Copy(this)">' . $spoken . '</span>'
             . '<span class="kana">' . $w[1] . '</span>'
             . '<span class="romaji">' . $w[2] . '</span>'
@@ -120,8 +120,8 @@ if (($_GET['chunk'] ?? '') === 'words') {
                                 <span class="wh-meaning">معنی فارسی</span>
                             </div>
                             <ul class="word-list">
-                                <li><button type="button" class="word-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="SpeakJa(this, '会う')"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button><span class="jp" onclick="Copy(this)">会う</span><span class="kana">あう</span><span class="romaji">au</span><span class="meaning">ملاقات کردن، دیدن</span></li>
-                                <li><button type="button" class="word-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="SpeakJa(this, 'ごはん')"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button><span class="jp" onclick="Copy(this)">ごはん</span><span class="kana">ごはん</span><span class="romaji">gohan</span><span class="meaning">برنج، غذا</span></li>
+                                <li><button type="button" class="word-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="SpeakJa(this, '会う')"><i class="fas fa-volume-high" aria-hidden="true"></i></button><span class="jp" onclick="Copy(this)">会う</span><span class="kana">あう</span><span class="romaji">au</span><span class="meaning">ملاقات کردن، دیدن</span></li>
+                                <li><button type="button" class="word-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="SpeakJa(this, 'ごはん')"><i class="fas fa-volume-high" aria-hidden="true"></i></button><span class="jp" onclick="Copy(this)">ごはん</span><span class="kana">ごはん</span><span class="romaji">gohan</span><span class="meaning">برنج، غذا</span></li>
                             </ul>
                         </div>
                         <table class="table table-bordered table-sm mt-4">
@@ -167,10 +167,7 @@ if (($_GET['chunk'] ?? '') === 'words') {
                         <p class="text-justify">با نوشتن عبارت در کادر زیر، همهٔ پانزده بخش یک‌جا جست‌وجو می‌شوند: کانجی، کانا، روماجی و معنی فارسی. بخش‌هایی که موردی ندارند پنهان می‌شوند و شمارنده تعداد واژه‌های پیدا‌شده را نشان می‌دهد.</p>
                         <div class="word-tools word-tools-all">
                             <div class="word-search">
-                                <svg class="word-search-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                                    <circle cx="11" cy="11" r="7"></circle>
-                                    <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
-                                </svg>
+                                <i class="word-search-icon fas fa-magnifying-glass" aria-hidden="true"></i>
                                 <input type="text" id="wordFilterAll" class="form-control word-filter word-filter-all" placeholder="عبارت را بنویسید (کانجی، کانا، روماجی یا معنی)..." oninput="FilterAllWords(this)" aria-label="جستجو در کل واژه‌های صفحه">
                             </div>
                             <span id="wordCountAll" class="word-count"><?= $words_total ?> / <?= $words_total ?></span>
@@ -202,10 +199,7 @@ if (($_GET['chunk'] ?? '') === 'words') {
                             <p class="text-justify"><?= $sec['desc'] ?></p>
                             <div class="word-tools">
                                 <div class="word-search">
-                                    <svg class="word-search-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                                        <circle cx="11" cy="11" r="7"></circle>
-                                        <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
-                                    </svg>
+                                    <i class="word-search-icon fas fa-magnifying-glass" aria-hidden="true"></i>
                                     <input type="text" id="wordFilter-<?= $wi ?>" class="form-control word-filter" placeholder="جست‌وجو در این بخش (کانجی، کانا، روماجی یا معنی)..." oninput="FilterWords(this, 'wordList-<?= $wi ?>', 'wordCount-<?= $wi ?>')">
                                 </div>
                                 <span id="wordCount-<?= $wi ?>" class="word-count"><?= $n ?> / <?= $n ?></span>
@@ -245,7 +239,7 @@ if (($_GET['chunk'] ?? '') === 'words') {
     <script src="assets/js/docs.js?20261204a"></script>
     <script src="js/functions.js"></script>
     <script src="js/chunks.js?20261121h"></script>
-    <script src="js/search-clear.js?20261130a"></script>
+    <script src="js/search-clear.js?20261206a"></script>
     <script>
 
 

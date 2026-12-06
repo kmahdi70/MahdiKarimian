@@ -244,13 +244,8 @@ span.Note {
     top: 50%;
     right: 0.8rem;
     transform: translateY(-50%);
-    width: 1rem;
-    height: 1rem;
+    font-size: 1rem;
     color: #6f7d94;
-    fill: none;
-    stroke: currentColor;
-    stroke-width: 2;
-    stroke-linecap: round;
     pointer-events: none;
 }
 
@@ -326,16 +321,11 @@ span.Note {
     color: #ffffff !important;
 }
 
-.word-play svg,
-.conv-audio svg,
-.kata-play svg {
-    width: 0.95rem;
-    height: 0.95rem;
-    fill: none;
-    stroke: currentColor;
-    stroke-width: 2;
-    stroke-linecap: round;
-    stroke-linejoin: round;
+.word-play i,
+.conv-audio i,
+.kata-play i {
+    font-size: 0.95rem;
+    line-height: 1;
 }
 
 /* ---------- جعبهٔ جست‌وجوی سراسری: پس‌زمینهٔ سبز روشن ---------- */
@@ -521,20 +511,12 @@ video[data-src]:hover {
     border-radius: 50%;
     background: #e6ebf2;
     color: #55617a;
+    font-size: 0.95rem;
     line-height: 1;
     cursor: pointer;
     z-index: 3;
     -webkit-appearance: none;
     appearance: none;
-}
-
-.search-clear svg {
-    width: 0.95rem;
-    height: 0.95rem;
-    fill: none;
-    stroke: currentColor;
-    stroke-width: 2.4;
-    stroke-linecap: round;
 }
 
 .search-clear:hover,

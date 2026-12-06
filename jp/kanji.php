@@ -263,10 +263,7 @@ if (($_GET['chunk'] ?? '') === 'kanji') {
                         <p class="text-justify">با نوشتن عبارت در کادر زیر، همهٔ جدول‌های کانجی یک‌جا جست‌وجو می‌شوند: خود کانجی، کونیومی، اونیومی، معنی فارسی و معنی انگلیسی. جدول‌هایی که موردی ندارند پنهان می‌شوند و شمارنده تعداد کانجی‌های پیدا‌شده را نشان می‌دهد.</p>
                         <div class="joyo-tools joyo-tools-all">
                             <div class="joyo-search">
-                                <svg class="joyo-search-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                                    <circle cx="11" cy="11" r="7"></circle>
-                                    <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
-                                </svg>
+                                <i class="joyo-search-icon fas fa-magnifying-glass" aria-hidden="true"></i>
                                 <input type="text" id="kanjiFilterAll" class="form-control kanji-filter-all" placeholder="عبارت را بنویسید (کانجی، خواندن یا معنی)..." oninput="FilterAllKanji(this)" aria-label="جستجو در کل کانجی‌های صفحه">
                             </div>
                             <span id="kanjiCountAll" class="joyo-count"><?= $kanji_total ?> / <?= $kanji_total ?></span>
@@ -288,10 +285,7 @@ if (($_GET['chunk'] ?? '') === 'kanji') {
                         <section class="docs-section" id="item-<?= $i ?>-1">
                             <div class="joyo-tools">
                                 <div class="joyo-search">
-                                    <svg class="joyo-search-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                                        <circle cx="11" cy="11" r="7"></circle>
-                                        <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
-                                    </svg>
+                                    <i class="joyo-search-icon fas fa-magnifying-glass" aria-hidden="true"></i>
                                     <input type="text" id="kanjiFilter-<?= $i ?>" class="form-control kanji-table-filter" placeholder="جست‌وجو در این جدول..." oninput="FilterKanjiTable(this, 'kanjiTable-<?= $i ?>', 'kanjiCount-<?= $i ?>')">
                                 </div>
                                 <span id="kanjiCount-<?= $i ?>" class="joyo-count"><?= count($cat['items']) ?> / <?= count($cat['items']) ?></span>
@@ -377,7 +371,7 @@ if (($_GET['chunk'] ?? '') === 'kanji') {
     <script src="assets/js/docs.js?20261204a"></script>
     <script src="js/functions.js"></script>
     <script src="js/chunks.js?20261121h"></script>
-    <script src="js/search-clear.js?20261130a"></script>
+    <script src="js/search-clear.js?20261206a"></script>
     <script src="js/jquery-3.5.1.min.js"></script>
     <script>
         /* ترتیب نوشتن: برای هر کاراکتر GIF مربوط را از پوشهٔ kanji/media نشان می‌دهد

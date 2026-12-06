@@ -697,10 +697,7 @@ include("hiragana/data.php");
                         <p class="text-justify">با نوشتن عبارت در کادر زیر، همهٔ واژه‌های بخش‌ها یک‌جا جست‌وجو می‌شوند: کانا، روماجی، معنی انگلیسی و ترجمهٔ فارسی. بخش‌هایی که موردی ندارند پنهان می‌شوند و شمارنده تعداد واژه‌های پیدا‌شده را نشان می‌دهد.</p>
                         <div class="kata-tools">
                             <div class="kata-search">
-                                <svg class="kata-search-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                                    <circle cx="11" cy="11" r="7"></circle>
-                                    <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
-                                </svg>
+                                <i class="kata-search-icon fas fa-magnifying-glass" aria-hidden="true"></i>
                                 <input type="text" id="kanaFilterAll" class="form-control kana-filter-all" placeholder="عبارت را بنویسید (کانا، روماجی یا معنی)..." oninput="FilterAllKanaWords(this)" aria-label="جستجو در کل واژه‌های صفحه">
                             </div>
                             <span id="kanaCountAll" class="kata-count"><?= count($words) ?> / <?= count($words) ?></span>
@@ -759,7 +756,7 @@ include("hiragana/data.php");
                             <li><strong class="me-1">تلفظ:</strong> بین صدای آ و ـَ تلفظ میشود</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> کاراکتر A داخل آن دیده میشود و همچنین قیافه این علامت شبیه سیب میباشد</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> Play
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> Play
                                 <audio preload="none">
                                     <source src="hiragana/media/a.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -785,7 +782,7 @@ include("hiragana/data.php");
                             <li><strong class="me-1">تلفظ:</strong> ایـ تلفظ میشود</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه به مارماهی (eel) است که میتوانید از تلفظ ایل، آنرا به خاطر بسپارید</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> Play
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> Play
                                 <audio preload="none">
                                     <source src="hiragana/media/i.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -811,7 +808,7 @@ include("hiragana/data.php");
                             <li><strong class="me-1">تلفظ:</strong> برای تلفظ او نباید لبها کاملأ به حالت غنچه در بیاید در حد 30% کافی است و همچنین باید کوتاه ادا شود، زمان تلفظ باید کوتاه باشد</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> شبیه کاراکتر U انگلیسی میباشد که مقداری چرخیده است</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> Play
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> Play
                                 <audio preload="none">
                                     <source src="hiragana/media/u.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -837,7 +834,7 @@ include("hiragana/data.php");
                             <li><strong class="me-1">تلفظ:</strong> بصورت ـِ تلفظ میشود</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه یک مرغ میباشد که تخم میگذارد پس با کلمه تخم مرغ (egg) این علامت را بخاطر میسپاریم</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> Play
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> Play
                                 <audio preload="none">
                                     <source src="hiragana/media/e.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -864,7 +861,7 @@ include("hiragana/data.php");
                             <li><strong class="me-1">نکته گرامری:</strong> در ابتدای کلمات قرار میگیرد برای نشان دادن ادب</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه دو حرف OO در انگلیسی میباشد </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> Play
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> Play
                                 <audio preload="none">
                                     <source src="hiragana/media/o.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -908,7 +905,7 @@ include("hiragana/data.php");
                                             <th scope="row"><?= $i++ ?>.</th>
                                             <td>
                                                 <?php if ($has_audio) { ?>
-                                                <button type="button" class="kata-play" title="Play" aria-label="Play" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button>
+                                                <button type="button" class="kata-play" title="Play" aria-label="Play" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button>
                                                 <audio preload="none">
                                                     <source src="hiragana/media/<?= $v['ro'] ?>.mp3?v=2" type="audio/mpeg">
                                                 </audio>
@@ -1012,13 +1009,13 @@ include("hiragana/data.php");
                             <li><strong class="me-1">کاراکتر مشابه:</strong> علامتی به نام داکوتن یا تن‌تن که مانند کوتیشن است به کا اضافه میشود و حرف گا را میسازد</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه یک پشه میباشد که اتفاقأ معنی کلمه کا هم در ژاپنی پشه است</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> か
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> か
                                 <audio preload="none">
                                     <source src="hiragana/media/ka.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> が
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> が
                                 <audio preload="none">
                                     <source src="hiragana/media/ga.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -1055,13 +1052,13 @@ include("hiragana/data.php");
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با داکوتن حرف گی ساخته میشود</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه یک کلید میباشد که در انگلیسی به آن کی (Key) میگویند</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> き
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> き
                                 <audio preload="none">
                                     <source src="hiragana/media/ki.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ぎ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ぎ
                                 <audio preload="none">
                                     <source src="hiragana/media/gi.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -1098,13 +1095,13 @@ include("hiragana/data.php");
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با داکوتن حرف گو ساخته میشود</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه پرنده کوکو میباشد</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> く
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> く
                                 <audio preload="none">
                                     <source src="hiragana/media/ku.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ぐ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ぐ
                                 <audio preload="none">
                                     <source src="hiragana/media/gu.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -1141,13 +1138,13 @@ include("hiragana/data.php");
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با داکوتن حرف گـِ ساخته میشود</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه خزه یا جلبک دریایی (Kelp) میباشد</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> け
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> け
                                 <audio preload="none">
                                     <source src="hiragana/media/ke.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> げ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> げ
                                 <audio preload="none">
                                     <source src="hiragana/media/ge.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -1184,13 +1181,13 @@ include("hiragana/data.php");
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با داکوتن حرف گـُ ساخته میشود</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه دو کرم است که پارتنر هستند و با هم همزیستی دارند (cohabitating) دارند</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> こ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> こ
                                 <audio preload="none">
                                     <source src="hiragana/media/ko.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ご
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ご
                                 <audio preload="none">
                                     <source src="hiragana/media/go.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -1244,7 +1241,7 @@ include("hiragana/data.php");
                                             <th scope="row"><?= $i++ ?>.</th>
                                             <td>
                                                 <?php if ($has_audio) { ?>
-                                                <button type="button" class="kata-play" title="Play" aria-label="Play" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button>
+                                                <button type="button" class="kata-play" title="Play" aria-label="Play" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button>
                                                 <audio preload="none">
                                                     <source src="hiragana/media/<?= $v['ro'] ?>.mp3?v=2" type="audio/mpeg">
                                                 </audio>
@@ -1347,13 +1344,13 @@ include("hiragana/data.php");
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با داکوتن حرف جا (زا) ساخته میشود</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه قاشق سالاد است (Salad)</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> さ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> さ
                                 <audio preload="none">
                                     <source src="hiragana/media/sa.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ざ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ざ
                                 <audio preload="none">
                                     <source src="hiragana/media/ja.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -1390,13 +1387,13 @@ include("hiragana/data.php");
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با داکوتن حرف جی ساخته میشود</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه قلاب ماهیگیری است که یک سیل (Seal) فک آبی در آن گیر افتاده</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> し
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> し
                                 <audio preload="none">
                                     <source src="hiragana/media/si.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> じ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> じ
                                 <audio preload="none">
                                     <source src="hiragana/media/ji.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -1433,13 +1430,13 @@ include("hiragana/data.php");
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با داکوتن حرف جو ساخته میشود</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه یک تاب سوینگ (Swing) میباشد</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> す
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> す
                                 <audio preload="none">
                                     <source src="hiragana/media/su.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ず
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ず
                                 <audio preload="none">
                                     <source src="hiragana/media/ju.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -1476,13 +1473,13 @@ include("hiragana/data.php");
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با داکوتن حرف جـِ ساخته میشود</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه دندان دراکولا میباشد که خیلی سکسی (Sexy) است یا مشابه شخصی که دهان خود را باز کرده و در حال گفتن (Say) چیزی است</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> せ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> せ
                                 <audio preload="none">
                                     <source src="hiragana/media/se.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ぜ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ぜ
                                 <audio preload="none">
                                     <source src="hiragana/media/je.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -1519,13 +1516,13 @@ include("hiragana/data.php");
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با داکوتن حرف جـُ ساخته میشود</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه فردی است که در حال نوشیدن سودا (Soda) میباشد</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> そ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> そ
                                 <audio preload="none">
                                     <source src="hiragana/media/so.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ぞ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ぞ
                                 <audio preload="none">
                                     <source src="hiragana/media/jo.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -1579,7 +1576,7 @@ include("hiragana/data.php");
                                             <th scope="row"><?= $i++ ?>.</th>
                                             <td>
                                                 <?php if ($has_audio) { ?>
-                                                <button type="button" class="kata-play" title="Play" aria-label="Play" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button>
+                                                <button type="button" class="kata-play" title="Play" aria-label="Play" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button>
                                                 <audio preload="none">
                                                     <source src="hiragana/media/<?= $v['ro'] ?>.mp3?v=2" type="audio/mpeg">
                                                 </audio>
@@ -1682,13 +1679,13 @@ include("hiragana/data.php");
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با داکوتن حرف دا ساخته میشود</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه ta است </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> た
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> た
                                 <audio preload="none">
                                     <source src="hiragana/media/ta.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> だ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> だ
                                 <audio preload="none">
                                     <source src="hiragana/media/da.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -1725,13 +1722,13 @@ include("hiragana/data.php");
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با داکوتن حرف جی ساخته میشود</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه چیرلیدر(Cheer Leader) میباشد</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ち
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ち
                                 <audio preload="none">
                                     <source src="hiragana/media/chi.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ぢ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ぢ
                                 <audio preload="none">
                                     <source src="hiragana/media/dji.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -1770,13 +1767,13 @@ include("hiragana/data.php");
                             <li><strong class="me-1">کاراکتر مشابه:</strong> این علامت اگر در پایان یک کلمه قرار بگیرد، بصورت ساکن یا توقف صدای آن کلمه ادا میشود و کشیده نمیشود</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه سونامی (Tsunami) میباشد</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> つ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> つ
                                 <audio preload="none">
                                     <source src="hiragana/media/tsu.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> づ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> づ
                                 <audio preload="none">
                                     <source src="hiragana/media/dju.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -1813,13 +1810,13 @@ include("hiragana/data.php");
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با داکوتن حرف دِ ساخته میشود</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه تلسکوپ(Telescope) است</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> て
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> て
                                 <audio preload="none">
                                     <source src="hiragana/media/te.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> で
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> で
                                 <audio preload="none">
                                     <source src="hiragana/media/de.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -1856,13 +1853,13 @@ include("hiragana/data.php");
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با داکوتن حرف دُ ساخته میشود</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه انگشتی(Toe) است که خاری در آن رفته</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> と
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> と
                                 <audio preload="none">
                                     <source src="hiragana/media/to.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ど
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ど
                                 <audio preload="none">
                                     <source src="hiragana/media/do.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -1916,7 +1913,7 @@ include("hiragana/data.php");
                                             <th scope="row"><?= $i++ ?>.</th>
                                             <td>
                                                 <?php if ($has_audio) { ?>
-                                                <button type="button" class="kata-play" title="Play" aria-label="Play" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button>
+                                                <button type="button" class="kata-play" title="Play" aria-label="Play" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button>
                                                 <audio preload="none">
                                                     <source src="hiragana/media/<?= $v['ro'] ?>.mp3?v=2" type="audio/mpeg">
                                                 </audio>
@@ -1986,7 +1983,7 @@ include("hiragana/data.php");
                             <li><strong class="me-1">تلفظ:</strong> بصورت نا تلفظ میشود</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه گره(Knot) است</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> な
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> な
                                 <audio preload="none">
                                     <source src="hiragana/media/na.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -2012,7 +2009,7 @@ include("hiragana/data.php");
                             <li><strong class="me-1">تلفظ:</strong> بصورت نی تلفظ میشود </li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه سوزن یا نیدل(Needle) میباشد</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> に
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> に
                                 <audio preload="none">
                                     <source src="hiragana/media/ni.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -2038,7 +2035,7 @@ include("hiragana/data.php");
                             <li><strong class="me-1">تلفظ:</strong> بصورت نو تلفظ میشود</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه نودل(Noodle) میباشد</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ぬ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ぬ
                                 <audio preload="none">
                                     <source src="hiragana/media/nu.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -2064,7 +2061,7 @@ include("hiragana/data.php");
                             <li><strong class="me-1">تلفظ:</strong> بصورت نـِ تلفظ میشود</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه گربه یا نکو است</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ね
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ね
                                 <audio preload="none">
                                     <source src="hiragana/media/ne.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -2090,7 +2087,7 @@ include("hiragana/data.php");
                             <li><strong class="me-1">تلفظ:</strong> بصورت نـُ تلفظ میشود</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه علامت ورود ممنوع (No) یا بینی(Nose) است</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> の
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> の
                                 <audio preload="none">
                                     <source src="hiragana/media/no.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -2134,7 +2131,7 @@ include("hiragana/data.php");
                                             <th scope="row"><?= $i++ ?>.</th>
                                             <td>
                                                 <?php if ($has_audio) { ?>
-                                                <button type="button" class="kata-play" title="Play" aria-label="Play" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button>
+                                                <button type="button" class="kata-play" title="Play" aria-label="Play" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button>
                                                 <audio preload="none">
                                                     <source src="hiragana/media/<?= $v['ro'] ?>.mp3?v=2" type="audio/mpeg">
                                                 </audio>
@@ -2270,19 +2267,19 @@ include("hiragana/data.php");
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با هان داکوتن حرف پا ساخته میشود</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه Ha است </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> は
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> は
                                 <audio preload="none">
                                     <source src="hiragana/media/ha.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ば
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ば
                                 <audio preload="none">
                                     <source src="hiragana/media/ba.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ぱ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ぱ
                                 <audio preload="none">
                                     <source src="hiragana/media/pa.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -2330,19 +2327,19 @@ include("hiragana/data.php");
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با هان داکوتن حرف پی ساخته میشود</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه مرد دماغ گنده است(He has a big nose) است </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ひ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ひ
                                 <audio preload="none">
                                     <source src="hiragana/media/hi.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> び
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> び
                                 <audio preload="none">
                                     <source src="hiragana/media/bi.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ぴ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ぴ
                                 <audio preload="none">
                                     <source src="hiragana/media/pi.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -2390,19 +2387,19 @@ include("hiragana/data.php");
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با هان داکوتن حرف پو ساخته میشود</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه دختر عربی است(Hula) که بلی دنس میرقصد و همینطور حلقه کمر(Hoola Hoop)، اگر با فو تلفظ کنید مانند کوه فوجی(Fuji) است </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ふ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ふ
                                 <audio preload="none">
                                     <source src="hiragana/media/hu.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ぶ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ぶ
                                 <audio preload="none">
                                     <source src="hiragana/media/bu.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ぷ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ぷ
                                 <audio preload="none">
                                     <source src="hiragana/media/pu.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -2450,19 +2447,19 @@ include("hiragana/data.php");
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با هان داکوتن حرف پـِ ساخته میشود</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه کوه است، شخصی که در کوه کمک(Help) میخواهد </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> へ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> へ
                                 <audio preload="none">
                                     <source src="hiragana/media/he.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> べ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> べ
                                 <audio preload="none">
                                     <source src="hiragana/media/be.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ぺ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ぺ
                                 <audio preload="none">
                                     <source src="hiragana/media/pe.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -2510,19 +2507,19 @@ include("hiragana/data.php");
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با هان داکوتن حرف پـُ ساخته میشود</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه یک موجود بی‌سر است که صدای هوهوهو(Ho Ho Ho) در‌می‌آورد</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ほ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ほ
                                 <audio preload="none">
                                     <source src="hiragana/media/ho.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ぼ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ぼ
                                 <audio preload="none">
                                     <source src="hiragana/media/bo.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ぽ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ぽ
                                 <audio preload="none">
                                     <source src="hiragana/media/po.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -2596,7 +2593,7 @@ include("hiragana/data.php");
                                             <th scope="row"><?= $i++ ?>.</th>
                                             <td>
                                                 <?php if ($has_audio) { ?>
-                                                <button type="button" class="kata-play" title="Play" aria-label="Play" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button>
+                                                <button type="button" class="kata-play" title="Play" aria-label="Play" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button>
                                                 <audio preload="none">
                                                     <source src="hiragana/media/<?= $v['ro'] ?>.mp3?v=2" type="audio/mpeg">
                                                 </audio>
@@ -2666,7 +2663,7 @@ include("hiragana/data.php");
                             <li><strong class="me-1">تلفظ:</strong> بصورت ما تلفظ میشود</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه جادویی(Magic) است که سر یک مارمورلک را قطع کرده، یا شبیه یک ماسک(Mask) میباشد </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ま
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ま
                                 <audio preload="none">
                                     <source src="hiragana/media/ma.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -2692,7 +2689,7 @@ include("hiragana/data.php");
                             <li><strong class="me-1">تلفظ:</strong> بصورت می تلفظ میشود </li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه عدد شانس 21 در پاسور میباشد، کی برنده است؟ من(Me)، همچنین مانند نت می در موسیقی است</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> み
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> み
                                 <audio preload="none">
                                     <source src="hiragana/media/mi.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -2718,7 +2715,7 @@ include("hiragana/data.php");
                             <li><strong class="me-1">تلفظ:</strong> بصورت مو تلفظ میشود</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه یک گاو میباشد که صدای موووو در میاورد</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> む
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> む
                                 <audio preload="none">
                                     <source src="hiragana/media/mu.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -2744,7 +2741,7 @@ include("hiragana/data.php");
                             <li><strong class="me-1">تلفظ:</strong> بصورت مـِ تلفظ میشود</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه چشم است که به ژاپنی هم مه تلفظ میشود</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> め
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> め
                                 <audio preload="none">
                                     <source src="hiragana/media/me.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -2770,7 +2767,7 @@ include("hiragana/data.php");
                             <li><strong class="me-1">تلفظ:</strong> بصورت مـُ تلفظ میشود</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> اگر میخواهید ماهی بیشتری(More Fish) بگیرید کرم بیشتری بذارید توی قلاب، همچنین این شکل شبیه مارمولک(Monitor) میباشد</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> も
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> も
                                 <audio preload="none">
                                     <source src="hiragana/media/mo.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -2814,7 +2811,7 @@ include("hiragana/data.php");
                                             <th scope="row"><?= $i++ ?>.</th>
                                             <td>
                                                 <?php if ($has_audio) { ?>
-                                                <button type="button" class="kata-play" title="Play" aria-label="Play" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button>
+                                                <button type="button" class="kata-play" title="Play" aria-label="Play" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button>
                                                 <audio preload="none">
                                                     <source src="hiragana/media/<?= $v['ro'] ?>.mp3?v=2" type="audio/mpeg">
                                                 </audio>
@@ -2884,7 +2881,7 @@ include("hiragana/data.php");
                             <li><strong class="me-1">تلفظ:</strong> بصورت را تلفظ میشود</li>
                             <li><strong class="me-1">نشانه گذاری:</strong>این علامت شبیه خرگوش(Rabbit) میباشد</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ら
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ら
                                 <audio preload="none">
                                     <source src="hiragana/media/ra.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -2910,7 +2907,7 @@ include("hiragana/data.php");
                             <li><strong class="me-1">تلفظ:</strong> بصورت ری تلفظ میشود </li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه نی(Reed) میباشد، همچنین مشابه رودخانه(River) است</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> り
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> り
                                 <audio preload="none">
                                     <source src="hiragana/media/ri.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -2936,7 +2933,7 @@ include("hiragana/data.php");
                             <li><strong class="me-1">تلفظ:</strong> بصورت رو تلفظ میشود</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه دست کسی است که یک یاقوت در مشت خود دارد، همچنین مانند مسیر(Route) میباشد </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> る
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> る
                                 <audio preload="none">
                                     <source src="hiragana/media/ru.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -2962,7 +2959,7 @@ include("hiragana/data.php");
                             <li><strong class="me-1">تلفظ:</strong> بصورت رِ تلفظ میشود</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه کسی است که در حال آروغ زدن(Retch) است، همچنین مانند گوزن شاخدار(Reindeer) است</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> れ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> れ
                                 <audio preload="none">
                                     <source src="hiragana/media/re.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -2988,7 +2985,7 @@ include("hiragana/data.php");
                             <li><strong class="me-1">تلفظ:</strong> بصورت رُ تلفظ میشود</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه دست کسی است که یاقوت را از دستش دزدیده‌اند(Rubbed)</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ろ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ろ
                                 <audio preload="none">
                                     <source src="hiragana/media/ro.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -3032,7 +3029,7 @@ include("hiragana/data.php");
                                             <th scope="row"><?= $i++ ?>.</th>
                                             <td>
                                                 <?php if ($has_audio) { ?>
-                                                <button type="button" class="kata-play" title="Play" aria-label="Play" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button>
+                                                <button type="button" class="kata-play" title="Play" aria-label="Play" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button>
                                                 <audio preload="none">
                                                     <source src="hiragana/media/<?= $v['ro'] ?>.mp3?v=2" type="audio/mpeg">
                                                 </audio>
@@ -3091,7 +3088,7 @@ include("hiragana/data.php");
                             <li><strong class="me-1">کاراکتر مشابه:</strong> علامت کوچک یا به منظور مخفف کردن تلفظ مورد استفاده قرار میگیرد き + ゃ → KIYA → KYA</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه گاومیش(Yak) است، همچنین مثل قایق تفریحی(Yacht) نیز هست</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> や
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> や
                                 <audio preload="none">
                                     <source src="hiragana/media/ya.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -3118,7 +3115,7 @@ include("hiragana/data.php");
                             <li><strong class="me-1">کاراکتر مشابه:</strong> علامت کوچک یو به منظور مخفف کردن تلفظ مورد استفاده قرار میگیرد き + ゅ → KIYU → KYU</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه یونیکورن(Unicorn) و همچنین شبیه ماهی یونیک(Unique) میباشد</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ゆ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ゆ
                                 <audio preload="none">
                                     <source src="hiragana/media/yu.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -3145,7 +3142,7 @@ include("hiragana/data.php");
                             <li><strong class="me-1">کاراکتر مشابه:</strong> علامت کوچک یـُ به منظور مخفف کردن تلفظ مورد استفاده قرار میگیرد じ + ょ → JIYO → JYO</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه یویو(YoYo) میباشد</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> よ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> よ
                                 <audio preload="none">
                                     <source src="hiragana/media/yo.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -3192,7 +3189,7 @@ include("hiragana/data.php");
                                             <th scope="row"><?= $i++ ?>.</th>
                                             <td>
                                                 <?php if ($has_audio) { ?>
-                                                <button type="button" class="kata-play" title="Play" aria-label="Play" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button>
+                                                <button type="button" class="kata-play" title="Play" aria-label="Play" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button>
                                                 <audio preload="none">
                                                     <source src="hiragana/media/<?= $v['ro'] ?>.mp3?v=2" type="audio/mpeg">
                                                 </audio>
@@ -3250,7 +3247,7 @@ include("hiragana/data.php");
                             <li><strong class="me-1">تلفظ:</strong> بصورت وا تلفظ میشود</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه قوی سپید(White Swan) میباشد، همچنین شبیه زنبور(Wasp) میباشد</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> わ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> わ
                                 <audio preload="none">
                                     <source src="hiragana/media/wa.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -3279,7 +3276,7 @@ include("hiragana/data.php");
                             <li><strong class="me-1">تلفظ:</strong> بصورت وُ یا اُ تلفظ میشود </li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شکل کسی است که بومرنگ به صورتش اصابت کرده و این صدا را میدهد، همچننی مانند یک دیوار(Wall) شکسته است</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> を
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> を
                                 <audio preload="none">
                                     <source src="hiragana/media/wo.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -3305,7 +3302,7 @@ include("hiragana/data.php");
                             <li><strong class="me-1">تلفظ:</strong> بصورت ن یا م یا انگ(ng) تلفظ میشود</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت مانند n میباشد</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ん
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ん
                                 <audio preload="none">
                                     <source src="hiragana/media/n.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -3349,7 +3346,7 @@ include("hiragana/data.php");
                                             <th scope="row"><?= $i++ ?>.</th>
                                             <td>
                                                 <?php if ($has_audio) { ?>
-                                                <button type="button" class="kata-play" title="Play" aria-label="Play" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button>
+                                                <button type="button" class="kata-play" title="Play" aria-label="Play" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button>
                                                 <audio preload="none">
                                                     <source src="hiragana/media/<?= $v['ro'] ?>.mp3?v=2" type="audio/mpeg">
                                                 </audio>
@@ -3382,7 +3379,7 @@ include("hiragana/data.php");
     <script src="assets/plugins/gumshoe/gumshoe.polyfills.min.js"></script>
     <script src="assets/js/docs.js?20261204a"></script>
     <script src="js/functions.js"></script>
-    <script src="js/search-clear.js?20261130a"></script>
+    <script src="js/search-clear.js?20261206a"></script>
     <script src="js/video-autoplay.js?20261125a"></script>
     <script src="js/jquery-3.5.1.min.js"></script>
     <script src="js/ui-common.js?20261203b"></script>

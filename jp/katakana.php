@@ -688,10 +688,7 @@ include("katakana/data.php");
                         <p class="text-justify">با نوشتن عبارت در کادر زیر، همهٔ واژه‌های بخش‌ها یک‌جا جست‌وجو می‌شوند: کانا، روماجی، معنی انگلیسی و ترجمهٔ فارسی. بخش‌هایی که موردی ندارند پنهان می‌شوند و شمارنده تعداد واژه‌های پیدا‌شده را نشان می‌دهد.</p>
                         <div class="kata-tools">
                             <div class="kata-search">
-                                <svg class="kata-search-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                                    <circle cx="11" cy="11" r="7"></circle>
-                                    <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
-                                </svg>
+                                <i class="kata-search-icon fas fa-magnifying-glass" aria-hidden="true"></i>
                                 <input type="text" id="kanaFilterAll" class="form-control kana-filter-all" placeholder="عبارت را بنویسید (کاتاکانا، روماجی یا معنی)..." oninput="FilterAllKanaWords(this)" aria-label="جستجو در کل واژه‌های صفحه">
                             </div>
                             <span id="kanaCountAll" class="kata-count"><?= count($kata_words) ?> / <?= count($kata_words) ?></span>
@@ -746,7 +743,7 @@ include("katakana/data.php");
                         <ul class="rtl V">
                             <li><strong class="me-1">تلفظ:</strong> بین صدای آ و ـَ تلفظ میشود</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> Play
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> Play
                                 <audio preload="none">
                                     <source src="hiragana/media/a.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -754,7 +751,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ア.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ア.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/a_font.webp" class="img-thumbnail" alt="katakana">
@@ -766,7 +763,7 @@ include("katakana/data.php");
                         <ul class="rtl V">
                             <li><strong class="me-1">تلفظ:</strong> ایـ تلفظ میشود</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> Play
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> Play
                                 <audio preload="none">
                                     <source src="hiragana/media/i.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -774,7 +771,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/イ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/イ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/i_font.webp" class="img-thumbnail" alt="">
@@ -787,7 +784,7 @@ include("katakana/data.php");
                             <li><strong class="me-1">تلفظ:</strong> برای تلفظ او نباید لبها کاملأ به حالت غنچه در بیاید در حد 30% کافی است و همچنین باید کوتاه ادا شود، زمان تلفظ باید کوتاه باشد</li>
                             <li><strong class="me-1">کاراکتر مشابه:</strong> علامت داکوتن به او اضافه میشود و حرف وو را میسازد</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> Play
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> Play
                                 <audio preload="none">
                                     <source src="hiragana/media/u.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -795,7 +792,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ウ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ウ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/u_font.webp" class="img-thumbnail" alt="">
@@ -807,7 +804,7 @@ include("katakana/data.php");
                         <ul class="rtl V">
                             <li><strong class="me-1">تلفظ:</strong> بصورت ـِ تلفظ میشود</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> Play
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> Play
                                 <audio preload="none">
                                     <source src="hiragana/media/e.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -815,7 +812,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/エ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/エ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/e_font.webp" class="img-thumbnail" alt="katakana">
@@ -828,7 +825,7 @@ include("katakana/data.php");
                             <li><strong class="me-1">تلفظ:</strong> بصورت اُ - ـُ تلفظ میشود</li>
                             <li><strong class="me-1">نکته گرامری:</strong> در ابتدای کلمات قرار میگیرد برای نشان دادن ادب</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> Play
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> Play
                                 <audio preload="none">
                                     <source src="hiragana/media/o.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -836,7 +833,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/オ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/オ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/o_font.webp" class="img-thumbnail" alt="katakana">
@@ -866,7 +863,7 @@ include("katakana/data.php");
                                             <th scope="row"><?= $i++ ?>.</th>
                                             <td>
                                                 <button type="button" class="kata-play" title="Play" aria-label="Play" onclick="SpeakJa(this, <?= htmlspecialchars(json_encode($v['jp'], JSON_UNESCAPED_UNICODE), ENT_QUOTES) ?>)">
-                                                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg>
+                                                    <i class="fas fa-volume-high" aria-hidden="true"></i>
                                                 </button>
                                             </td>
                                             <td><span onclick="Copy(this)"><?= $v['jp'] ?></span></td>
@@ -963,13 +960,13 @@ include("katakana/data.php");
                             <li><strong class="me-1">نکته گرامری:</strong> در اغلب موارد در انتهای جمله نشانه سوالی بودن جمله است</li>
                             <li><strong class="me-1">کاراکتر مشابه:</strong> علامتی به نام داکوتن یا تن‌تن که مانند کوتیشن است به کا اضافه میشود و حرف گا را میسازد</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> カ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> カ
                                 <audio preload="none">
                                     <source src="hiragana/media/ka.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ガ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ガ
                                 <audio preload="none">
                                     <source src="hiragana/media/ga.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -977,7 +974,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/カ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/カ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/ka_font.webp" class="img-thumbnail" alt="">
@@ -990,13 +987,13 @@ include("katakana/data.php");
                             <li><strong class="me-1">تلفظ:</strong> بصورت کی تلفظ میشود</li>
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با داکوتن حرف گی ساخته میشود</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> キ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> キ
                                 <audio preload="none">
                                     <source src="hiragana/media/ki.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ギ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ギ
                                 <audio preload="none">
                                     <source src="hiragana/media/gi.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -1004,7 +1001,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/キ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/キ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/ki_font.webp" class="img-thumbnail" alt="">
@@ -1017,13 +1014,13 @@ include("katakana/data.php");
                             <li><strong class="me-1">تلفظ:</strong> بصورت کو تلفظ میشود</li>
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با داکوتن حرف گو ساخته میشود</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ク
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ク
                                 <audio preload="none">
                                     <source src="hiragana/media/ku.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> グ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> グ
                                 <audio preload="none">
                                     <source src="hiragana/media/gu.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -1031,7 +1028,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ク.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ク.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/ku_font.webp" class="img-thumbnail" alt="katakana">
@@ -1044,13 +1041,13 @@ include("katakana/data.php");
                             <li><strong class="me-1">تلفظ:</strong> بصورت کـِ تلفظ میشود</li>
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با داکوتن حرف گـِ ساخته میشود</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ケ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ケ
                                 <audio preload="none">
                                     <source src="hiragana/media/ke.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ゲ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ゲ
                                 <audio preload="none">
                                     <source src="hiragana/media/ge.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -1058,7 +1055,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ケ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ケ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/ke_font.webp" class="img-thumbnail" alt="katakana">
@@ -1071,13 +1068,13 @@ include("katakana/data.php");
                             <li><strong class="me-1">تلفظ:</strong> بصورت کـُ تلفظ میشود</li>
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با داکوتن حرف گـُ ساخته میشود</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> コ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> コ
                                 <audio preload="none">
                                     <source src="hiragana/media/ko.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ゴ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ゴ
                                 <audio preload="none">
                                     <source src="hiragana/media/go.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -1085,7 +1082,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/コ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/コ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/ko_font.webp" class="img-thumbnail" alt="katakana">
@@ -1115,7 +1112,7 @@ include("katakana/data.php");
                                             <th scope="row"><?= $i++ ?>.</th>
                                             <td>
                                                 <button type="button" class="kata-play" title="Play" aria-label="Play" onclick="SpeakJa(this, <?= htmlspecialchars(json_encode($v['jp'], JSON_UNESCAPED_UNICODE), ENT_QUOTES) ?>)">
-                                                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg>
+                                                    <i class="fas fa-volume-high" aria-hidden="true"></i>
                                                 </button>
                                             </td>
                                             <td><span onclick="Copy(this)"><?= $v['jp'] ?></span></td>
@@ -1211,13 +1208,13 @@ include("katakana/data.php");
                             <li><strong class="me-1">تلفظ:</strong> بصورت سا تلفظ میشود</li>
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با داکوتن حرف جا (زا) ساخته میشود</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> サ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> サ
                                 <audio preload="none">
                                     <source src="hiragana/media/sa.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ザ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ザ
                                 <audio preload="none">
                                     <source src="hiragana/media/ja.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -1225,7 +1222,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/サ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/サ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/sa_font.webp" class="img-thumbnail" alt="katakana">
@@ -1238,13 +1235,13 @@ include("katakana/data.php");
                             <li><strong class="me-1">تلفظ:</strong> بصورت سی یا شی تلفظ میشود البته بصورت دقیق حالتی بین س و ش ادا میشود </li>
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با داکوتن حرف جی ساخته میشود</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> シ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> シ
                                 <audio preload="none">
                                     <source src="hiragana/media/si.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ジ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ジ
                                 <audio preload="none">
                                     <source src="hiragana/media/ji.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -1252,7 +1249,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/シ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/シ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/si_font.webp" class="img-thumbnail" alt="katakana">
@@ -1266,13 +1263,13 @@ include("katakana/data.php");
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با داکوتن حرف جو ساخته میشود</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه یک تاب سوینگ (Swing) میباشد</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ス
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ス
                                 <audio preload="none">
                                     <source src="hiragana/media/su.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ズ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ズ
                                 <audio preload="none">
                                     <source src="hiragana/media/ju.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -1280,7 +1277,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ス.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ス.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/su_font.webp" class="img-thumbnail" alt="katakana">
@@ -1293,13 +1290,13 @@ include("katakana/data.php");
                             <li><strong class="me-1">تلفظ:</strong> بصورت سـِ تلفظ میشود</li>
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با داکوتن حرف جـِ ساخته میشود</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> セ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> セ
                                 <audio preload="none">
                                     <source src="hiragana/media/se.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ゼ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ゼ
                                 <audio preload="none">
                                     <source src="hiragana/media/je.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -1307,7 +1304,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/セ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/セ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/se_font.webp" class="img-thumbnail" alt="katakana">
@@ -1320,13 +1317,13 @@ include("katakana/data.php");
                             <li><strong class="me-1">تلفظ:</strong> بصورت سـُ تلفظ میشود</li>
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با داکوتن حرف جـُ ساخته میشود</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ソ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ソ
                                 <audio preload="none">
                                     <source src="hiragana/media/so.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ゾ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ゾ
                                 <audio preload="none">
                                     <source src="hiragana/media/jo.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -1334,7 +1331,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ソ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ソ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/so_font.webp" class="img-thumbnail" alt="katakana">
@@ -1364,7 +1361,7 @@ include("katakana/data.php");
                                             <th scope="row"><?= $i++ ?>.</th>
                                             <td>
                                                 <button type="button" class="kata-play" title="Play" aria-label="Play" onclick="SpeakJa(this, <?= htmlspecialchars(json_encode($v['jp'], JSON_UNESCAPED_UNICODE), ENT_QUOTES) ?>)">
-                                                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg>
+                                                    <i class="fas fa-volume-high" aria-hidden="true"></i>
                                                 </button>
                                             </td>
                                             <td><span onclick="Copy(this)"><?= $v['jp'] ?></span></td>
@@ -1460,13 +1457,13 @@ include("katakana/data.php");
                             <li><strong class="me-1">تلفظ:</strong> بصورت تا تلفظ میشود</li>
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با داکوتن حرف دا ساخته میشود</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> タ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> タ
                                 <audio preload="none">
                                     <source src="hiragana/media/ta.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ダ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ダ
                                 <audio preload="none">
                                     <source src="hiragana/media/da.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -1474,7 +1471,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/タ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/タ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/ta_font.webp" class="img-thumbnail" alt="katakana">
@@ -1487,13 +1484,13 @@ include("katakana/data.php");
                             <li><strong class="me-1">تلفظ:</strong> بصورت چی تلفظ میشود </li>
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با داکوتن حرف جی ساخته میشود</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> チ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> チ
                                 <audio preload="none">
                                     <source src="hiragana/media/chi.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ヂ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ヂ
                                 <audio preload="none">
                                     <source src="hiragana/media/dji.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -1501,7 +1498,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/チ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/チ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/chi_font.webp" class="img-thumbnail" alt="katakana">
@@ -1514,13 +1511,13 @@ include("katakana/data.php");
                             <li><strong class="me-1">تلفظ:</strong> بصورت چو(تسو) تلفظ میشود</li>
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با داکوتن حرف جو ساخته میشود</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ツ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ツ
                                 <audio preload="none">
                                     <source src="hiragana/media/tsu.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ヅ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ヅ
                                 <audio preload="none">
                                     <source src="hiragana/media/dju.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -1528,7 +1525,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ツ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ツ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-7 mb-3">
                                 <img loading="lazy" decoding="async" src="katakana/pic/tsu-shi.webp" class="img-thumbnail w-100" alt="katakana">
@@ -1544,13 +1541,13 @@ include("katakana/data.php");
                             <li><strong class="me-1">تلفظ:</strong> بصورت تـِ تلفظ میشود</li>
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با داکوتن حرف دِ ساخته میشود</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> テ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> テ
                                 <audio preload="none">
                                     <source src="hiragana/media/te.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> デ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> デ
                                 <audio preload="none">
                                     <source src="hiragana/media/de.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -1558,7 +1555,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/テ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/テ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/te_font.webp" class="img-thumbnail" alt="katakana">
@@ -1571,13 +1568,13 @@ include("katakana/data.php");
                             <li><strong class="me-1">تلفظ:</strong> بصورت تـُ تلفظ میشود</li>
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با داکوتن حرف دُ ساخته میشود</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ト
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ト
                                 <audio preload="none">
                                     <source src="hiragana/media/to.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ド
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ド
                                 <audio preload="none">
                                     <source src="hiragana/media/do.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -1585,7 +1582,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ト.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ト.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/to_font.webp" class="img-thumbnail" alt="katakana">
@@ -1615,7 +1612,7 @@ include("katakana/data.php");
                                             <th scope="row"><?= $i++ ?>.</th>
                                             <td>
                                                 <button type="button" class="kata-play" title="Play" aria-label="Play" onclick="SpeakJa(this, <?= htmlspecialchars(json_encode($v['jp'], JSON_UNESCAPED_UNICODE), ENT_QUOTES) ?>)">
-                                                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg>
+                                                    <i class="fas fa-volume-high" aria-hidden="true"></i>
                                                 </button>
                                             </td>
                                             <td><span onclick="Copy(this)"><?= $v['jp'] ?></span></td>
@@ -1678,7 +1675,7 @@ include("katakana/data.php");
                         <ul class="rtl V">
                             <li><strong class="me-1">تلفظ:</strong> بصورت نا تلفظ میشود</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ナ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ナ
                                 <audio preload="none">
                                     <source src="hiragana/media/na.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -1686,7 +1683,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ナ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ナ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/na_font.webp" class="img-thumbnail" alt="katakana">
@@ -1698,7 +1695,7 @@ include("katakana/data.php");
                         <ul class="rtl V">
                             <li><strong class="me-1">تلفظ:</strong> بصورت نی تلفظ میشود </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ニ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ニ
                                 <audio preload="none">
                                     <source src="hiragana/media/ni.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -1706,7 +1703,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ニ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ニ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/ni_font.webp" class="img-thumbnail" alt="katakana">
@@ -1718,7 +1715,7 @@ include("katakana/data.php");
                         <ul class="rtl V">
                             <li><strong class="me-1">تلفظ:</strong> بصورت نو تلفظ میشود</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ヌ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ヌ
                                 <audio preload="none">
                                     <source src="hiragana/media/nu.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -1726,7 +1723,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ヌ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ヌ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/nu_font.webp" class="img-thumbnail" alt="katakana">
@@ -1738,7 +1735,7 @@ include("katakana/data.php");
                         <ul class="rtl V">
                             <li><strong class="me-1">تلفظ:</strong> بصورت نـِ تلفظ میشود</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ネ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ネ
                                 <audio preload="none">
                                     <source src="hiragana/media/ne.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -1746,7 +1743,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ネ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ネ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/ne_font.webp" class="img-thumbnail" alt="katakana">
@@ -1758,7 +1755,7 @@ include("katakana/data.php");
                         <ul class="rtl V">
                             <li><strong class="me-1">تلفظ:</strong> بصورت نـُ تلفظ میشود</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ノ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ノ
                                 <audio preload="none">
                                     <source src="hiragana/media/no.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -1766,7 +1763,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ノ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ノ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/no_font.webp" class="img-thumbnail" alt="katakana">
@@ -1796,7 +1793,7 @@ include("katakana/data.php");
                                             <th scope="row"><?= $i++ ?>.</th>
                                             <td>
                                                 <button type="button" class="kata-play" title="Play" aria-label="Play" onclick="SpeakJa(this, <?= htmlspecialchars(json_encode($v['jp'], JSON_UNESCAPED_UNICODE), ENT_QUOTES) ?>)">
-                                                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg>
+                                                    <i class="fas fa-volume-high" aria-hidden="true"></i>
                                                 </button>
                                             </td>
                                             <td><span onclick="Copy(this)"><?= $v['jp'] ?></span></td>
@@ -1925,19 +1922,19 @@ include("katakana/data.php");
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با داکوتن حرف با ساخته میشود</li>
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با هان داکوتن حرف پا ساخته میشود</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ハ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ハ
                                 <audio preload="none">
                                     <source src="hiragana/media/ha.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> バ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> バ
                                 <audio preload="none">
                                     <source src="hiragana/media/ba.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> パ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> パ
                                 <audio preload="none">
                                     <source src="hiragana/media/pa.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -1945,7 +1942,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ハ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ハ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/ha_font.webp" class="img-thumbnail" alt="katakana">
@@ -1959,19 +1956,19 @@ include("katakana/data.php");
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با داکوتن حرف بی ساخته میشود</li>
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با هان داکوتن حرف پی ساخته میشود</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ヒ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ヒ
                                 <audio preload="none">
                                     <source src="hiragana/media/hi.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ビ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ビ
                                 <audio preload="none">
                                     <source src="hiragana/media/bi.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ピ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ピ
                                 <audio preload="none">
                                     <source src="hiragana/media/pi.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -1979,7 +1976,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ヒ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ヒ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/hi_font.webp" class="img-thumbnail" alt="katakana">
@@ -1993,19 +1990,19 @@ include("katakana/data.php");
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با داکوتن حرف بو ساخته میشود</li>
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با هان داکوتن حرف پو ساخته میشود</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> フ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> フ
                                 <audio preload="none">
                                     <source src="hiragana/media/hu.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ブ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ブ
                                 <audio preload="none">
                                     <source src="hiragana/media/bu.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> プ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> プ
                                 <audio preload="none">
                                     <source src="hiragana/media/pu.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -2013,7 +2010,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/フ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/フ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/hu_font.webp" class="img-thumbnail" alt="katakana">
@@ -2028,19 +2025,19 @@ include("katakana/data.php");
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با هان داکوتن حرف پـِ ساخته میشود</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه کوه است، شخصی که در کوه کمک(Help) میخواهد </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> へ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> へ
                                 <audio preload="none">
                                     <source src="hiragana/media/he.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> べ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> べ
                                 <audio preload="none">
                                     <source src="hiragana/media/be.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ぺ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ぺ
                                 <audio preload="none">
                                     <source src="hiragana/media/pe.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -2048,7 +2045,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ヘ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ヘ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/he_font.webp" class="img-thumbnail" alt="katakana">
@@ -2062,19 +2059,19 @@ include("katakana/data.php");
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با داکوتن حرف بـُ ساخته میشود</li>
                             <li><strong class="me-1">کاراکتر مشابه:</strong> با هان داکوتن حرف پـُ ساخته میشود</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ホ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ホ
                                 <audio preload="none">
                                     <source src="hiragana/media/ho.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ボ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ボ
                                 <audio preload="none">
                                     <source src="hiragana/media/bo.mp3?v=2" type="audio/mpeg">
                                 </audio>
                             </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ポ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ポ
                                 <audio preload="none">
                                     <source src="hiragana/media/po.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -2082,7 +2079,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ホ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ホ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/ho_font.webp" class="img-thumbnail" alt="katakana">
@@ -2112,7 +2109,7 @@ include("katakana/data.php");
                                             <th scope="row"><?= $i++ ?>.</th>
                                             <td>
                                                 <button type="button" class="kata-play" title="Play" aria-label="Play" onclick="SpeakJa(this, <?= htmlspecialchars(json_encode($v['jp'], JSON_UNESCAPED_UNICODE), ENT_QUOTES) ?>)">
-                                                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg>
+                                                    <i class="fas fa-volume-high" aria-hidden="true"></i>
                                                 </button>
                                             </td>
                                             <td><span onclick="Copy(this)"><?= $v['jp'] ?></span></td>
@@ -2175,7 +2172,7 @@ include("katakana/data.php");
                         <ul class="rtl V">
                             <li><strong class="me-1">تلفظ:</strong> بصورت ما تلفظ میشود</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> マ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> マ
                                 <audio preload="none">
                                     <source src="hiragana/media/ma.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -2183,7 +2180,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/マ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/マ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/ma_font.webp" class="img-thumbnail" alt="katakana">
@@ -2195,7 +2192,7 @@ include("katakana/data.php");
                         <ul class="rtl V">
                             <li><strong class="me-1">تلفظ:</strong> بصورت می تلفظ میشود </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ミ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ミ
                                 <audio preload="none">
                                     <source src="hiragana/media/mi.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -2203,7 +2200,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ミ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ミ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/mi_font.webp" class="img-thumbnail" alt="katakana">
@@ -2215,7 +2212,7 @@ include("katakana/data.php");
                         <ul class="rtl V">
                             <li><strong class="me-1">تلفظ:</strong> بصورت مو تلفظ میشود</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ム
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ム
                                 <audio preload="none">
                                     <source src="hiragana/media/mu.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -2223,7 +2220,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ム.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ム.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/mu_font.webp" class="img-thumbnail" alt="katakana">
@@ -2235,7 +2232,7 @@ include("katakana/data.php");
                         <ul class="rtl V">
                             <li><strong class="me-1">تلفظ:</strong> بصورت مـِ تلفظ میشود</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> メ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> メ
                                 <audio preload="none">
                                     <source src="hiragana/media/me.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -2243,7 +2240,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/メ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/メ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/me_font.webp" class="img-thumbnail" alt="katakana">
@@ -2255,7 +2252,7 @@ include("katakana/data.php");
                         <ul class="rtl V">
                             <li><strong class="me-1">تلفظ:</strong> بصورت مـُ تلفظ میشود</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> モ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> モ
                                 <audio preload="none">
                                     <source src="hiragana/media/mo.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -2263,7 +2260,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/モ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/モ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/mo_font.webp" class="img-thumbnail" alt="katakana">
@@ -2293,7 +2290,7 @@ include("katakana/data.php");
                                             <th scope="row"><?= $i++ ?>.</th>
                                             <td>
                                                 <button type="button" class="kata-play" title="Play" aria-label="Play" onclick="SpeakJa(this, <?= htmlspecialchars(json_encode($v['jp'], JSON_UNESCAPED_UNICODE), ENT_QUOTES) ?>)">
-                                                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg>
+                                                    <i class="fas fa-volume-high" aria-hidden="true"></i>
                                                 </button>
                                             </td>
                                             <td><span onclick="Copy(this)"><?= $v['jp'] ?></span></td>
@@ -2356,7 +2353,7 @@ include("katakana/data.php");
                         <ul class="rtl V">
                             <li><strong class="me-1">تلفظ:</strong> بصورت را تلفظ میشود</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ラ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ラ
                                 <audio preload="none">
                                     <source src="hiragana/media/ra.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -2364,7 +2361,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ラ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ラ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/ra_font.webp" class="img-thumbnail" alt="katakana">
@@ -2377,7 +2374,7 @@ include("katakana/data.php");
                             <li><strong class="me-1">تلفظ:</strong> بصورت ری تلفظ میشود </li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت شبیه نی(Reed) میباشد، همچنین مشابه رودخانه(River) است</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> リ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> リ
                                 <audio preload="none">
                                     <source src="hiragana/media/ri.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -2385,7 +2382,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/リ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/リ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/ri_font.webp" class="img-thumbnail" alt="katakana">
@@ -2397,7 +2394,7 @@ include("katakana/data.php");
                         <ul class="rtl V">
                             <li><strong class="me-1">تلفظ:</strong> بصورت رو تلفظ میشود</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ル
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ル
                                 <audio preload="none">
                                     <source src="hiragana/media/ru.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -2405,7 +2402,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ル.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ル.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/ru_font.webp" class="img-thumbnail" alt="katakana">
@@ -2417,7 +2414,7 @@ include("katakana/data.php");
                         <ul class="rtl V">
                             <li><strong class="me-1">تلفظ:</strong> بصورت رِ تلفظ میشود</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> レ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> レ
                                 <audio preload="none">
                                     <source src="hiragana/media/re.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -2425,7 +2422,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/レ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/レ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/re_font.webp" class="img-thumbnail" alt="katakana">
@@ -2437,7 +2434,7 @@ include("katakana/data.php");
                         <ul class="rtl V">
                             <li><strong class="me-1">تلفظ:</strong> بصورت رُ تلفظ میشود</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ロ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ロ
                                 <audio preload="none">
                                     <source src="hiragana/media/ro.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -2445,7 +2442,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ロ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ロ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/ro_font.webp" class="img-thumbnail" alt="katakana">
@@ -2475,7 +2472,7 @@ include("katakana/data.php");
                                             <th scope="row"><?= $i++ ?>.</th>
                                             <td>
                                                 <button type="button" class="kata-play" title="Play" aria-label="Play" onclick="SpeakJa(this, <?= htmlspecialchars(json_encode($v['jp'], JSON_UNESCAPED_UNICODE), ENT_QUOTES) ?>)">
-                                                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg>
+                                                    <i class="fas fa-volume-high" aria-hidden="true"></i>
                                                 </button>
                                             </td>
                                             <td><span onclick="Copy(this)"><?= $v['jp'] ?></span></td>
@@ -2527,7 +2524,7 @@ include("katakana/data.php");
                             <li><strong class="me-1">تلفظ:</strong> بصورت یا تلفظ میشود</li>
                             <li><strong class="me-1">کاراکتر مشابه:</strong> علامت کوچک یا به منظور مخفف کردن تلفظ مورد استفاده قرار میگیرد</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ヤ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ヤ
                                 <audio preload="none">
                                     <source src="hiragana/media/ya.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -2535,7 +2532,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ヤ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ヤ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/ya_font.webp" class="img-thumbnail" alt="katakana">
@@ -2548,7 +2545,7 @@ include("katakana/data.php");
                             <li><strong class="me-1">تلفظ:</strong> بصورت یو تلفظ میشود </li>
                             <li><strong class="me-1">کاراکتر مشابه:</strong> علامت کوچک یو به منظور مخفف کردن تلفظ مورد استفاده قرار میگیرد</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ユ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ユ
                                 <audio preload="none">
                                     <source src="hiragana/media/yu.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -2556,7 +2553,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ユ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ユ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/yu_font.webp" class="img-thumbnail" alt="katakana">
@@ -2569,7 +2566,7 @@ include("katakana/data.php");
                             <li><strong class="me-1">تلفظ:</strong> بصورت یـُ تلفظ میشود</li>
                             <li><strong class="me-1">کاراکتر مشابه:</strong> علامت کوچک یـُ به منظور مخفف کردن تلفظ مورد استفاده قرار میگیرد</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> よ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> よ
                                 <audio preload="none">
                                     <source src="hiragana/media/yo.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -2577,7 +2574,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ヨ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ヨ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/yo_font.webp" class="img-thumbnail" alt="katakana">
@@ -2610,7 +2607,7 @@ include("katakana/data.php");
                                             <th scope="row"><?= $i++ ?>.</th>
                                             <td>
                                                 <button type="button" class="kata-play" title="Play" aria-label="Play" onclick="SpeakJa(this, <?= htmlspecialchars(json_encode($v['jp'], JSON_UNESCAPED_UNICODE), ENT_QUOTES) ?>)">
-                                                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg>
+                                                    <i class="fas fa-volume-high" aria-hidden="true"></i>
                                                 </button>
                                             </td>
                                             <td><span onclick="Copy(this)"><?= $v['jp'] ?></span></td>
@@ -2661,7 +2658,7 @@ include("katakana/data.php");
                         <ul class="rtl V">
                             <li><strong class="me-1">تلفظ:</strong> بصورت وا تلفظ میشود</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ワ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ワ
                                 <audio preload="none">
                                     <source src="hiragana/media/wa.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -2669,7 +2666,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ワ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ワ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/wa_font.webp" class="img-thumbnail" alt="katakana">
@@ -2681,7 +2678,7 @@ include("katakana/data.php");
                         <ul class="rtl V">
                             <li><strong class="me-1">تلفظ:</strong> بصورت وُ یا اُ تلفظ میشود </li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ヲ
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ヲ
                                 <audio preload="none">
                                     <source src="hiragana/media/wo.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -2689,7 +2686,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ヲ.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ヲ.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-12 pl-0">
                                 <img loading="lazy" decoding="async" src="katakana/pic/wo_font.webp" class="img-thumbnail" alt="">
@@ -2702,7 +2699,7 @@ include("katakana/data.php");
                             <li><strong class="me-1">تلفظ:</strong> بصورت ن یا م یا انگ(ng) تلفظ میشود</li>
                             <li><strong class="me-1">نشانه گذاری:</strong> این علامت مانند n میباشد</li>
                             <li>
-                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg></button> ン
+                                <button type="button" class="kata-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="PlayMp3(this)"><i class="fas fa-volume-high" aria-hidden="true"></i></button> ン
                                 <audio preload="none">
                                     <source src="hiragana/media/n.mp3?v=2" type="audio/mpeg">
                                 </audio>
@@ -2710,7 +2707,7 @@ include("katakana/data.php");
                         </ul>
                         <div class="row mb-3 rtl">
                             <div class="col-5 mb-3">
-                                <img loading="lazy" decoding="async" src="katakana/media/ン.webp?v=2" class="img-thumbnail w-100" alt="katakana">
+                                <img loading="lazy" decoding="async" src="katakana/media/ン.gif?v=2" class="img-thumbnail w-100" alt="katakana">
                             </div>
                             <div class="col-7 mb-3">
                                 <img loading="lazy" decoding="async" src="katakana/pic/dakuten.webp" class="img-thumbnail w-100" alt="katakana">
@@ -2743,7 +2740,7 @@ include("katakana/data.php");
                                             <th scope="row"><?= $i++ ?>.</th>
                                             <td>
                                                 <button type="button" class="kata-play" title="Play" aria-label="Play" onclick="SpeakJa(this, <?= htmlspecialchars(json_encode($v['jp'], JSON_UNESCAPED_UNICODE), ENT_QUOTES) ?>)">
-                                                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4 9 8 9 13 5 13 19 8 15 4 15"></polygon><path d="M17 8.5a5 5 0 0 1 0 7"></path><path d="M19.5 6a8.5 8.5 0 0 1 0 12"></path></svg>
+                                                    <i class="fas fa-volume-high" aria-hidden="true"></i>
                                                 </button>
                                             </td>
                                             <td><span onclick="Copy(this)"><?= $v['jp'] ?></span></td>
@@ -2773,7 +2770,7 @@ include("katakana/data.php");
     <script src="assets/plugins/gumshoe/gumshoe.polyfills.min.js"></script>
     <script src="assets/js/docs.js?20261204a"></script>
     <script src="js/functions.js"></script>
-    <script src="js/search-clear.js?20261130a"></script>
+    <script src="js/search-clear.js?20261206a"></script>
     <script src="js/jquery-3.5.1.min.js"></script>
     <script src="js/ui-common.js?20261203b"></script>
     <script>
