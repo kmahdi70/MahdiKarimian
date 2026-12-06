@@ -381,7 +381,8 @@ span.Note {
     display: inline-flex;
     align-items: center;
     gap: .35rem;
-    margin-inline-start: .75rem;
+    /* فاصله تا دکمهٔ بازگشت فقط از gap ردیف هدر می‌آید (۵ پیکسل) */
+    margin-inline-start: 0;
 }
 
 .jp-lang-form .jp-lang-select {
@@ -395,13 +396,6 @@ span.Note {
     .jp-lang-form .jp-lang-select {
         min-width: 6rem;
     }
-}
-
-/* دکمهٔ بازگشت کامل در سمت راست بنشیند؛ باکس جست‌وجوی قالب عرض ۳۰۰px می‌داد و دکمه را وسط می‌گذاشت */
-.docs-top-utilities .top-search-box.d-none.d-lg-flex {
-    width: auto;
-    min-width: 0;
-    justify-content: flex-end;
 }
 
 /* ---------- حالت انگلیسی: متن‌ها LTR و چپ‌چین ---------- */
@@ -579,4 +573,72 @@ video[data-src]:hover {
 .docs-article [id^="section-"],
 .docs-article [id^="part-"] {
     scroll-margin-top: 69px;
+}
+
+/* دکمهٔ بازگشت دقیقاً ۵ پیکسل کنار کمبوی زبان، در همهٔ صفحه‌ها */
+.docs-branding .top-search-box {
+    width: auto;
+}
+
+.docs-branding .docs-top-utilities {
+    gap: 5px;
+}
+
+/* تا عرض ۱۲۰۰px (هرجا منوی همبرگری دیده می‌شود) ردیف هدر و منو روی یک خط */
+@media (max-width: 1199.98px) {
+    .docs-branding .docs-top-utilities {
+        padding-top: 5px;
+    }
+
+    .docs-branding .docs-sidebar-toggler {
+        top: 4px;
+    }
+}
+
+/* موبایل: لوگو کمی جمع‌وجورتر می‌شود تا دکمهٔ بازگشت کنار کمبوی زبان جا شود */
+@media (max-width: 767.98px) {
+    .docs-branding .top-search-box .btn {
+        padding: 0.25rem 0.55rem;
+        font-size: 0.78rem;
+        line-height: 1.5;
+        white-space: nowrap;
+    }
+
+    .docs-branding .docs-top-utilities {
+        /* ردیف دکمه و کمبوی زبان در وسط ارتفاع هدر بنشیند */
+        padding-top: 12px;
+    }
+
+    /* لوگو هم‌تراز همان خط شود */
+    .docs-branding .docs-logo-wrapper {
+        top: 0.3rem;
+    }
+
+    /* منوی همبرگری هم‌تراز مرکز کمبوی زبان */
+    .docs-branding .docs-sidebar-toggler {
+        top: 7px;
+    }
+
+    .docs-branding .logo-icon {
+        width: 34px;
+        height: 34px;
+    }
+
+    /* صفحهٔ اصلی به‌جای SVG لوگوی عکس دارد */
+    body:not(.docs-page) .docs-branding .logo-icon {
+        width: 52px;
+        height: auto;
+    }
+
+    .docs-branding .logo-text {
+        font-size: 0.9rem;
+    }
+}
+
+/* عرض‌های خیلی کم: فقط آیکون لوگو می‌ماند تا دکمهٔ بازگشت روی کمبوی زبان
+   و لوگو نیفتد */
+@media (max-width: 374.98px) {
+    .docs-branding .logo-text {
+        display: none;
+    }
 }

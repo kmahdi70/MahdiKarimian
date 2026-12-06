@@ -227,7 +227,7 @@ function jp_translate_fragment(string $fragment): string
  */
 function jp_header_actions(string $backHref = './'): string
 {
-    return '<div class="top-search-box d-none d-lg-flex">'
+    return '<div class="top-search-box d-flex">'
         . '<a class="btn btn-success V" href="' . htmlspecialchars($backHref, ENT_QUOTES, 'UTF-8') . '">بازگشت</a>'
         . '</div>' . jp_lang_switch();
 }
@@ -240,9 +240,8 @@ function jp_lang_switch(): string
 {
     $label = htmlspecialchars(jp_t('انتخاب زبان'), ENT_QUOTES, 'UTF-8');
     $html = '<form method="get" action="" class="jp-lang-form">'
-        . '<label class="sr-only" for="jp-lang">' . $label . '</label>'
         . '<select name="lang" id="jp-lang" class="form-select form-select-sm jp-lang-select"'
-        . ' aria-label="' . $label . '" title="' . $label . '" onchange="this.form.submit();">';
+        . ' aria-label="' . $label . '" onchange="this.form.submit();">';
     /* زبان جاری صفحه گزینهٔ انتخاب‌شده است؛ زبان‌های دیگر برای تغییر زبان می‌مانند */
     $current_lang = jp_lang();
     foreach (JP_LANGS as $code => $name) {

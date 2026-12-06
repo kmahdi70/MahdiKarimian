@@ -30,7 +30,7 @@ foreach (['data-n5', 'data-n4', 'data-ref'] as $grammar_data) {
     'icons' => ['dir' => 'grammar/favicon', 'set' => 'web'],
     'manifest' => 'grammar/favicon/site.webmanifest',
     'app_title' => 'Jrammar',
-    'global_css' => 'css/global.css?20261204a',
+    'global_css' => 'css/global.css?20261206m',
     'css' => ['0' => 'css/grammar.css'],
 ]); ?>
 

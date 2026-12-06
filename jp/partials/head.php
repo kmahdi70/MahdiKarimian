@@ -102,7 +102,7 @@ function jp_page_head(array $o): void
             echo '    <link rel="stylesheet" href="' . $o['global_css'] . "\">\n";
         }
     } else {
-        echo "    <link rel=\"stylesheet\" href=\"css/global.css?20261204a\">\n";
+        echo "    <link rel=\"stylesheet\" href=\"css/global.css?20261206m\">\n";
     }
 
     foreach (($o['css'] ?? []) as $href) {
