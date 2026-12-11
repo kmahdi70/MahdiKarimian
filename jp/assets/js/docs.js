@@ -211,7 +211,7 @@ document.querySelectorAll('#docs-sidebar a[href^="#"]').forEach((sidebarLink) =>
 /* ===== Gumshoe SrollSpy ===== */
 /* Ref: https://github.com/cferdinandi/gumshoe  */
 // Initialize Gumshoe
-var spy = new Gumshoe('#docs-nav a', {
+var spy = new Gumshoe('#docs-nav a[href^="#"]:not([href="#"])', {
 	offset: 69, //sticky header height
 });
 

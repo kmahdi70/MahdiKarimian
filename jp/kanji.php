@@ -368,7 +368,7 @@ if (($_GET['chunk'] ?? '') === 'kanji') {
     <script src="assets/plugins/smoothscroll.min.js"></script>
     <script src="assets/plugins/simplelightbox/simple-lightbox.min.js"></script>
     <script src="assets/plugins/gumshoe/gumshoe.polyfills.min.js"></script>
-    <script src="assets/js/docs.js?20261204a"></script>
+    <script src="assets/js/docs.js?20261206a"></script>
     <script src="js/functions.js"></script>
     <script src="js/chunks.js?20261121h"></script>
     <script src="js/search-clear.js?20261206a"></script>

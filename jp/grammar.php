@@ -847,7 +847,7 @@ foreach (['data-n5', 'data-n4', 'data-ref'] as $grammar_data) {
     <script src="assets/plugins/smoothscroll.min.js"></script>
     <script src="assets/plugins/simplelightbox/simple-lightbox.min.js"></script>
     <script src="assets/plugins/gumshoe/gumshoe.polyfills.min.js"></script>
-    <script src="assets/js/docs.js?20261204a"></script>
+    <script src="assets/js/docs.js?20261206a"></script>
     <script src="js/functions.js"></script>
     <script>
 

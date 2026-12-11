@@ -18,11 +18,14 @@ function jp_word_rows(array $words): string
 {
     $out = '';
     foreach ($words as $w) {
-        $spoken = $w[0] !== '' ? $w[0] : $w[1];
+        /* نمایش: کانجی اگر هست، وگرنه کانا. تلفظ: همیشه کانا، تا صدا با روماجی
+           یکی باشد؛ موتور گفتار یک کانجی تنها را گاهی با خوانشی دیگر می‌خواند. */
+        $display = $w[0] !== '' ? $w[0] : $w[1];
+        $spoken  = $w[1] !== '' ? $w[1] : $display;
         $out .= '<li><button type="button" class="word-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="SpeakJa(this, '
             . htmlspecialchars(json_encode($spoken, JSON_UNESCAPED_UNICODE), ENT_QUOTES) . ')">'
             . '<i class="fas fa-volume-high" aria-hidden="true"></i></button>'
-            . '<span class="jp" onclick="Copy(this)">' . $spoken . '</span>'
+            . '<span class="jp" onclick="Copy(this)">' . $display . '</span>'
             . '<span class="kana">' . $w[1] . '</span>'
             . '<span class="romaji">' . $w[2] . '</span>'
             . '<span class="meaning">' . $w[3] . '</span></li>';
@@ -120,7 +123,7 @@ if (($_GET['chunk'] ?? '') === 'words') {
                                 <span class="wh-meaning">معنی فارسی</span>
                             </div>
                             <ul class="word-list">
-                                <li><button type="button" class="word-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="SpeakJa(this, '会う')"><i class="fas fa-volume-high" aria-hidden="true"></i></button><span class="jp" onclick="Copy(this)">会う</span><span class="kana">あう</span><span class="romaji">au</span><span class="meaning">ملاقات کردن، دیدن</span></li>
+                                <li><button type="button" class="word-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="SpeakJa(this, 'あう')"><i class="fas fa-volume-high" aria-hidden="true"></i></button><span class="jp" onclick="Copy(this)">会う</span><span class="kana">あう</span><span class="romaji">au</span><span class="meaning">ملاقات کردن، دیدن</span></li>
                                 <li><button type="button" class="word-play" title="پخش تلفظ" aria-label="پخش تلفظ" onclick="SpeakJa(this, 'ごはん')"><i class="fas fa-volume-high" aria-hidden="true"></i></button><span class="jp" onclick="Copy(this)">ごはん</span><span class="kana">ごはん</span><span class="romaji">gohan</span><span class="meaning">برنج، غذا</span></li>
                             </ul>
                         </div>
@@ -236,7 +239,7 @@ if (($_GET['chunk'] ?? '') === 'words') {
     <script src="assets/plugins/smoothscroll.min.js"></script>
     <script src="assets/plugins/simplelightbox/simple-lightbox.min.js"></script>
     <script src="assets/plugins/gumshoe/gumshoe.polyfills.min.js"></script>
-    <script src="assets/js/docs.js?20261204a"></script>
+    <script src="assets/js/docs.js?20261206a"></script>
     <script src="js/functions.js"></script>
     <script src="js/chunks.js?20261121h"></script>
     <script src="js/search-clear.js?20261206a"></script>
